@@ -1,6 +1,17 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.3 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C, 5D.4, 5D.5 y 5D.6 siguen pendientes.
+Actualizado al cerrar la Fase 5D.4 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C, 5D.5 y 5D.6 siguen pendientes.
+
+## Fase 5D.4 - ARK, MONOGRAPH y AETHER
+
+- **ARK** (ciberseguridad futurista): mapa hexagonal de 37 nodos dibujado en Canvas 2D con arcos de ataque y barrido de radar, terminal interactiva (`help`, `status`, `scan`, `threats`, `isolate`, `restore`, historial) y dashboard simulado. Los tres comparten un reducer; todo es simulación local, declarada así.
+- **MONOGRAPH** (fotografía editorial): ocho fotografías reales CC0 de Wikimedia Commons en `public/showcase/monograph/`, con licencia verificada vía API y créditos y enlaces a la fuente en la propia página. Cabecera sobreimpresa, tres pliegos con composiciones distintas, muro filtrable y visor con `dialog` nativo, flechas de teclado y selección local.
+- **AETHER** (IA inmersiva): escenario WebGL con `three` y shaders propios, hasta 14 000 partículas (6 500 en pantallas pequeñas) con morfado entre seis formas, empuje del puntero y paleta/energía, más un playground simulado por tabla de palabras clave ES/EN (sin modelo, declarado). Fallback SVG con las mismas formas.
+- Registro: industrias `cybersecurity`/`photography`/`ai` y estilo `immersive` añadidos; galería, caso, metadatos y miniaturas actualizados. `tests/experiences.spec.ts` ajustado a diez experiencias (no ejecutado).
+- Sin dependencias nuevas.
+- Resultados: `pnpm typecheck` correcto; `pnpm build` correcto, 73 páginas estáticas.
+- No ejecutado por la regla de fase: lint, E2E, capturas, navegador, Lighthouse. El comportamiento visual, de accesibilidad y de rendimiento (en especial WebGL y canvas) queda sin verificar hasta 5D.6.
+- No hubo push ni despliegue.
 
 ## Fase 5D.3 — ORIGEN, WANDER y ELEVATE
 

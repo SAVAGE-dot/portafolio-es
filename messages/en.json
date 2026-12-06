@@ -589,7 +589,10 @@
       "creative-agency": "Creative agency",
       "hospitality": "Hospitality",
       "tourism": "Tourism",
-      "education": "Education"
+      "education": "Education",
+      "security": "Cybersecurity",
+      "photography": "Photography",
+      "ai": "Artificial intelligence"
     },
     "styles": {
       "editorial": "Editorial",
@@ -601,7 +604,8 @@
       "luxury": "Luxury",
       "brutalist": "Neo-brutalist",
       "retro": "Retro",
-      "creative": "Creative"
+      "creative": "Creative",
+      "immersive": "Immersive"
     },
     "paletteNames": {
       "paper": "Paper",
@@ -638,7 +642,22 @@
       "inkblue": "Ink blue",
       "lilac": "Lilac",
       "lime": "Lime",
-      "coral": "Coral"
+      "coral": "Coral",
+      "voidblack": "Void black",
+      "panelnavy": "Panel navy",
+      "signal": "Signal cyan",
+      "alert": "Alert red",
+      "warning": "Warning amber",
+      "newsprint": "Newsprint",
+      "darkroom": "Darkroom",
+      "ash": "Ash",
+      "silver": "Silver",
+      "vermilion": "Vermilion",
+      "voidviolet": "Void violet",
+      "aurora": "Aurora violet",
+      "plasma": "Plasma pink",
+      "icecyan": "Ice cyan",
+      "mist": "Mist"
     },
     "card": {
       "industry": "Industry",
@@ -882,6 +901,96 @@
           "motion": "Ticker, spins and bounces run only when motion is allowed. With reduced motion everything stays still and complete.",
           "performance": "No animation libraries or bitmap images. SVG illustrations, a single-stroke ring and client code only where there is interaction.",
           "seo": "Own metadata and language alternates, all eight courses and syllabi in the server HTML and continuous headings."
+        }
+      },
+      "ark": {
+        "tagline": "Futuristic cybersecurity: a threat map, a terminal and a live dashboard",
+        "description": "Website for an imaginary security platform with a hexagonal threat map drawn on canvas, an interactive terminal and a simulated dashboard that share one state.",
+        "brief": "A design exercise for a fictional cybersecurity product. The challenge: make something invisible feel tangible. A network that reacts, a console that answers and numbers that move, all driven by a local simulation with no real data.",
+        "artDirection": "Command-center aesthetic: near-black void, cyan signal, alert red and amber, HUD corners, monospace data and a hexagonal map instead of a world map. Angular clipped buttons and a scanning line replace the soft shapes of the other studies.",
+        "interactions": {
+          "first": {
+            "title": "Threat map on canvas",
+            "body": "Thirty-seven nodes in a hexagonal network. Simulated attacks arrive as arcs, nodes change state and you can select one to isolate or restore it."
+          },
+          "second": {
+            "title": "Interactive terminal",
+            "body": "Commands such as status, scan, threats and isolate answer from the same state as the map, with history on the arrow keys."
+          },
+          "third": {
+            "title": "Simulated dashboard",
+            "body": "Blocked events, critical nodes, a load chart, a breakdown by type and a feed update with every simulated event, or on demand."
+          },
+          "fourth": {
+            "title": "One shared state",
+            "body": "Isolating a node in the terminal repaints it on the map and in the counters. Nothing is stored and nothing leaves the browser."
+          }
+        },
+        "quality": {
+          "accessibility": "The canvas has a text summary and an equivalent list of nodes you can operate with a keyboard. The terminal is a labelled log with a real input, and every control keeps visible focus and a 44-pixel target.",
+          "motion": "Arcs, the radar sweep and the glitch only run when motion is allowed. With reduced motion the map is drawn still, the simulation starts paused and the visitor can turn it on.",
+          "performance": "Canvas 2D with no extra dependency, a pixel ratio capped at two and no drawing while the loop is stopped. The terminal and dashboard are plain DOM.",
+          "seo": "Own metadata and language alternates, the headline, sections and principles in the server HTML, and the demo clearly labelled as simulated."
+        }
+      },
+      "monograph": {
+        "tagline": "Editorial photography: asymmetric spreads and an immersive gallery",
+        "description": "Website for an imaginary photography publication, built on real CC0 photographs, with overlapping spreads, a filterable wall and a full-screen viewer.",
+        "brief": "A design exercise for a fictional photography publication. The challenge: let the photographs lead, with a composition that behaves like a printed spread and a gallery that feels like walking into a dark room. The images are real, public domain and credited on the page.",
+        "artDirection": "Printed-page aesthetic: newsprint paper, darkroom black and a single vermilion mark. A giant serif masthead overprints the photographs, plates overlap and step out of the grid, and each of the three series has its own composition.",
+        "interactions": {
+          "first": {
+            "title": "Overprinted masthead",
+            "body": "The title blends with the photograph beneath it, and the images drift at different speeds as you scroll where the browser supports it."
+          },
+          "second": {
+            "title": "Three spreads, three compositions",
+            "body": "Mass, Void and Edge each place their plates differently: offset, overlapping or full width."
+          },
+          "third": {
+            "title": "Gallery wall and viewer",
+            "body": "Filter by series, open any photograph in a full-screen viewer and move through it with the arrow keys or buttons."
+          },
+          "fourth": {
+            "title": "A selection of your own",
+            "body": "Mark photographs from the viewer and they gather in a contact strip. The demo stores nothing."
+          }
+        },
+        "quality": {
+          "accessibility": "Descriptive alt text on every photograph, a native dialog viewer with Escape and arrow keys, filters with pressed state, visible focus and 44-pixel targets.",
+          "motion": "Reveals, zooms and drifting only run when motion is allowed. With reduced motion every plate is shown at once and still.",
+          "performance": "Photographs served through the Next.js image optimizer with explicit dimensions, the first two prioritised and the rest lazy. The viewer is a native dialog with no library.",
+          "seo": "Own metadata and language alternates, all headings, captions and credits in the server HTML, and a link to the source and license of every photograph."
+        }
+      },
+      "aether": {
+        "tagline": "Artificial intelligence as light: a WebGL particle playground",
+        "description": "Website for an imaginary AI studio with a full-width stage of 3D particles driven by custom shaders and a simulated playground that turns a sentence into a scene.",
+        "brief": "A design exercise for a fictional artificial intelligence studio. The challenge: show what an AI interface could feel like without faking a model. A sentence goes in, a rule table reads it and fourteen thousand particles reshape themselves, with the page saying plainly that nothing is learning.",
+        "artDirection": "Immersive aesthetic: a deep violet void, aurora gradients, glass controls floating over the stage and round, soft shapes. The hero is not a picture of the product but the product itself, a particle cloud you can disturb with the pointer.",
+        "interactions": {
+          "first": {
+            "title": "Particles in WebGL",
+            "body": "Up to fourteen thousand particles drawn with three.js and custom vertex and fragment shaders, additive blending and a pointer that pushes them aside."
+          },
+          "second": {
+            "title": "A sentence becomes a scene",
+            "body": "Write an idea or use an example. A keyword table in English and Spanish picks the shape, the palette and the energy, and shows which words decided it."
+          },
+          "third": {
+            "title": "Manual controls",
+            "body": "Change shape, palette and energy yourself. Particles morph between shapes with staggered timing instead of cutting."
+          },
+          "fourth": {
+            "title": "A study gallery",
+            "body": "Six ready-made scenes, each previewed with the same generator that drives the canvas, loaded into the playground in one click."
+          }
+        },
+        "quality": {
+          "accessibility": "The stage has a text description that follows the scene, every control is a real form element with visible focus, and all the content works without looking at the canvas.",
+          "motion": "With reduced motion there is no continuous loop: morphs are instant and the scene only redraws when you change it. The canvas also stops rendering while it is off screen.",
+          "performance": "The WebGL code loads only on this page. Particle count drops on small screens, the pixel ratio is capped and a static render stands in until the canvas is ready or if it fails.",
+          "seo": "Own metadata and language alternates, the headline, explanation and studies in the server HTML, and the playground clearly labelled as a simulation."
         }
       }
     },
@@ -2177,6 +2286,416 @@
     },
     "footer": {
       "note": "ELEVATE is a fictional platform created as a design and development exercise. There are no real courses, students, certificates or commercial results, and the catalog is a sample.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Ark": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: ARK is a fictional product created for this portfolio. Nodes, threats and numbers are generated by a local simulation. Nothing is monitored, scanned or blocked.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "ARK, home",
+      "open": "Open menu",
+      "close": "Close menu",
+      "map": "Map",
+      "terminal": "Terminal",
+      "dashboard": "Dashboard",
+      "approach": "Approach"
+    },
+    "hero": {
+      "kicker": "Imaginary security platform",
+      "title": "See the attack <em>before</em> it lands",
+      "lede": "A network drawn as a living map, a terminal that answers and a dashboard that explains it. Everything you see here is simulated.",
+      "ctaMap": "Open the map",
+      "ctaTerminal": "Try the terminal",
+      "chips": {
+        "nodes": "37 simulated nodes",
+        "threats": "4 threat types",
+        "simulated": "No real data"
+      },
+      "caption": "Frozen frame of the map: two nodes critical, four at warning."
+    },
+    "map": {
+      "label": "Live map",
+      "title": "A network that reacts",
+      "intro": "Attacks come in from the edge. Select a node on the map or in the list to inspect it, and isolate it to cut it off from the network.",
+      "canvasLabel": "Hexagonal threat map of 37 simulated nodes: {ok} healthy, {warn} at warning, {crit} critical, {isolated} isolated.",
+      "hint": "Click a node to select it.",
+      "legend": {
+        "label": "Node status",
+        "ok": "Healthy",
+        "warn": "Warning",
+        "crit": "Critical",
+        "isolated": "Isolated"
+      },
+      "rings": {
+        "core": "Core",
+        "gateway": "Gateway",
+        "service": "Service",
+        "edge": "Edge"
+      },
+      "node": {
+        "title": "Selected node",
+        "none": "No node selected. Pick one on the map or in the list.",
+        "ring": "Layer",
+        "status": "Status",
+        "isolate": "Isolate node",
+        "restore": "Restore node"
+      },
+      "list": {
+        "summary": "All nodes as a list"
+      }
+    },
+    "terminal": {
+      "label": "Console",
+      "title": "Ask the network",
+      "intro": "A small console wired to the same state as the map. Commands are in English. Type help to start.",
+      "barTitle": "ark-console",
+      "inputLabel": "Command",
+      "logLabel": "Terminal output",
+      "welcome": "ARK console (simulation). Type help to list the commands.",
+      "placeholder": "help, status, scan, threats, isolate N07",
+      "run": "Run",
+      "quickLabel": "Example commands",
+      "threat": {
+        "phishing": "phishing",
+        "ddos": "ddos",
+        "malware": "malware",
+        "brute": "brute-force"
+      },
+      "severity": {
+        "low": "low",
+        "high": "high"
+      },
+      "out": {
+        "help": "Commands:\n  status          network summary\n  scan            list nodes that need attention\n  threats         last simulated events\n  isolate N07     cut a node off\n  restore N07     bring it back\n  clear           empty the screen",
+        "status": "Healthy nodes: {healthy}% ({ok} ok, {warn} warning, {crit} critical, {isolated} isolated). Simulated events blocked: {blocked}.",
+        "scanClean": "Scan finished: every node is healthy.",
+        "scanFound": "Scan finished: {count, plural, one {# node needs} other {# nodes need}} attention: {nodes}.",
+        "threatsNone": "No events yet. Wait a few seconds or press Simulate event in the dashboard.",
+        "missingNode": "{command} needs a node, for example: {command} N07.",
+        "unknownNode": "{node} is not a node. Use N01 to N37.",
+        "isolated": "{node} isolated. It no longer receives simulated events.",
+        "alreadyIsolated": "{node} is already isolated.",
+        "restored": "{node} restored to healthy.",
+        "notIsolated": "{node} is not isolated.",
+        "unknown": "Unknown command: {command}. Type help."
+      }
+    },
+    "dashboard": {
+      "label": "Dashboard",
+      "title": "Numbers that explain it",
+      "intro": "The same simulation as a control panel. It generates an event every few seconds, or whenever you ask for one.",
+      "simulate": "Simulate event",
+      "auto": "Generate events automatically",
+      "reducedNote": "Reduced motion is on: the simulation starts paused.",
+      "kpi": {
+        "blocked": "Events blocked",
+        "critical": "Critical nodes",
+        "healthy": "Healthy",
+        "isolated": "Isolated"
+      },
+      "load": {
+        "title": "Event load",
+        "label": "Line chart of the last simulated events. The peak is {peak}.",
+        "note": "Last 24 simulated intervals."
+      },
+      "types": {
+        "title": "By threat type",
+        "phishing": "Phishing",
+        "ddos": "DDoS",
+        "malware": "Malware",
+        "brute": "Brute force"
+      },
+      "feed": {
+        "title": "Recent events",
+        "empty": "No events yet.",
+        "severity": {
+          "low": "Low",
+          "high": "High"
+        }
+      }
+    },
+    "approach": {
+      "label": "Approach",
+      "title": "How this product would think",
+      "items": {
+        "detect": {
+          "title": "Detect",
+          "body": "Show the network as a shape, not a table, so what is out of place stands out at a glance."
+        },
+        "contain": {
+          "title": "Contain",
+          "body": "One action isolates a node, and the interface says what changed and how to undo it."
+        },
+        "explain": {
+          "title": "Explain",
+          "body": "Every number has a plain sentence next to it: what happened, where and how serious."
+        }
+      }
+    },
+    "footer": {
+      "note": "ARK is a fictional product created for this portfolio. All data is simulated in your browser and nothing is sent anywhere.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Monograph": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: MONOGRAPH is a fictional publication created for this portfolio. The photographs are real and public domain (CC0), credited in the Credits section.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "MONOGRAPH, home",
+      "open": "Menu",
+      "close": "Close",
+      "series": "Series",
+      "gallery": "Gallery",
+      "credits": "Credits"
+    },
+    "hero": {
+      "issue": "Issue 01 · Imaginary publication",
+      "title": "Images that <em>take a while</em> to leave",
+      "lede": "Three series of photographs on mass, emptiness and edges. Fewer pictures, more time with each one.",
+      "ctaSeries": "See the series",
+      "ctaGallery": "Open the gallery"
+    },
+    "series": {
+      "label": "Series",
+      "title": "Three ways of looking",
+      "mass": {
+        "name": "Mass",
+        "kicker": "Concrete and weight",
+        "body": "Architecture reduced to surface and shadow. The photograph stops being about a building and becomes about its weight."
+      },
+      "void": {
+        "name": "Void",
+        "kicker": "Sand, ridge and silence",
+        "body": "Landscapes with almost nothing in them. The empty space is the subject, and the eye has to decide where to rest."
+      },
+      "edge": {
+        "name": "Edge",
+        "kicker": "Where one thing stops",
+        "body": "Water against city, forest against sky, light against dark. The line between two worlds, and everything that happens there."
+      }
+    },
+    "photos": {
+      "slab": {
+        "title": "Concrete slab",
+        "alt": "Architecture in raw concrete: a massive slab with clean horizontal lines.",
+        "caption": "A slab that looks as if it were carved, not built."
+      },
+      "rough": {
+        "title": "Rough concrete",
+        "alt": "Tall building with a rough concrete facade.",
+        "caption": "The texture is what remains once the shape has been forgotten."
+      },
+      "dunes": {
+        "title": "Dunes",
+        "alt": "Sand dunes with a sharp line between light and shadow.",
+        "caption": "One crest decides where the light ends."
+      },
+      "sand": {
+        "title": "Open desert",
+        "alt": "Wide view of desert dunes.",
+        "caption": "A horizon with room to breathe."
+      },
+      "ridge": {
+        "title": "Ridge in the fog",
+        "alt": "Mountain ridge shrouded in fog.",
+        "caption": "The fog edits the mountain better than any frame."
+      },
+      "docks": {
+        "title": "City from the docks",
+        "alt": "City skyline seen from the docks at night.",
+        "caption": "The city seen from where it stops."
+      },
+      "forest": {
+        "title": "Forest in black and white",
+        "alt": "Conifer forest in black and white.",
+        "caption": "Without color, the forest becomes pattern."
+      },
+      "sea": {
+        "title": "Overcast sea",
+        "alt": "Ocean waves on an overcast day.",
+        "caption": "Gray water, gray sky and a line you have to look for."
+      }
+    },
+    "gallery": {
+      "label": "Gallery",
+      "title": "The dark room",
+      "intro": "Eight photographs, one at a time. Open any of them to see it large, move with the arrow keys and keep the ones you like.",
+      "filterLabel": "Filter by series",
+      "all": "All",
+      "open": "Open {title} in the viewer",
+      "picks": {
+        "title": "Your selection ({count})",
+        "empty": "No photographs selected. Open one and use Add to selection.",
+        "clear": "Clear selection",
+        "note": "Demo: the selection is kept only while you stay on this page. Nothing is saved or sent."
+      },
+      "credit": "Photograph: {author}.",
+      "source": "Source",
+      "prev": "Previous",
+      "next": "Next",
+      "counter": "{current} of {total}",
+      "pick": "Add to selection",
+      "unpick": "Remove from selection",
+      "close": "Close"
+    },
+    "credits": {
+      "label": "Credits",
+      "title": "Who made these photographs",
+      "intro": "Every photograph on this page is released under <license>CC0 1.0</license>, a public domain dedication, and was obtained from Wikimedia Commons. We credit the photographers anyway.",
+      "source": "Commons file page"
+    },
+    "footer": {
+      "note": "MONOGRAPH is a fictional publication created for this portfolio. The photographs belong to their authors and are used under CC0 1.0; they are not work by Ernesto Silva.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Aether": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: AETHER is a fictional studio created for this portfolio. The playground is a simulation: there is no artificial intelligence model behind it.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "AETHER, home",
+      "open": "Menu",
+      "close": "Close",
+      "playground": "Playground",
+      "how": "How it works",
+      "gallery": "Studies"
+    },
+    "hero": {
+      "kicker": "Imaginary AI studio",
+      "title": "Describe it. Watch it <em>take shape</em>",
+      "lede": "Write an idea and a cloud of light rearranges itself to answer. Move the pointer over it and it moves away."
+    },
+    "playground": {
+      "stage": {
+        "label": "Particle visualization. Current scene: {shape}, {palette} palette.",
+        "fallback": "Your device could not start the 3D view. The playground still works, but the scene below is a still image.",
+        "hint": "Move the pointer over the particles"
+      },
+      "form": {
+        "label": "Describe a scene",
+        "placeholder": "A calm nebula, an ocean storm, a living DNA...",
+        "submit": "Generate"
+      },
+      "presets": {
+        "label": "Examples",
+        "nebula": {
+          "label": "Calm nebula",
+          "prompt": "A calm nebula in the night"
+        },
+        "planet": {
+          "label": "Lava planet",
+          "prompt": "A planet of lava"
+        },
+        "storm": {
+          "label": "Ocean storm",
+          "prompt": "A storm in the ocean"
+        },
+        "bloom": {
+          "label": "Living DNA",
+          "prompt": "A forest growing like DNA"
+        }
+      },
+      "reading": {
+        "title": "Simulated reading",
+        "scene": "Shape: {shape}. Palette: {palette}. Energy: {energy}%.",
+        "matched": "Keywords found: {words}.",
+        "improvised": "No keyword matched, so the scene was improvised from the text itself.",
+        "idle": "Generate a scene or adjust the controls below."
+      },
+      "controls": {
+        "shape": "Shape",
+        "palette": "Palette",
+        "energy": "Energy: {value}%"
+      },
+      "shapes": {
+        "sphere": "Sphere",
+        "torus": "Ring",
+        "helix": "Helix",
+        "galaxy": "Galaxy",
+        "lattice": "Lattice",
+        "wave": "Wave"
+      },
+      "palettes": {
+        "aurora": "Aurora",
+        "ember": "Ember",
+        "tide": "Tide",
+        "moss": "Moss"
+      },
+      "notice": "Simulation: no model reads your text. A small table of keywords in English and Spanish chooses the scene, and anything it does not know is improvised. Nothing you type is stored or sent."
+    },
+    "how": {
+      "label": "How it works",
+      "title": "Three steps, none of them magic",
+      "intro": "This is what actually happens between pressing Generate and seeing the particles move.",
+      "steps": {
+        "read": {
+          "title": "Read",
+          "body": "The text is lowercased, stripped of accents and split into words. Those words are looked up in a table of shapes, palettes and moods."
+        },
+        "shape": {
+          "title": "Shape",
+          "body": "Each shape is a function that places every particle in 3D. When the target changes, particles leave their position with staggered timing."
+        },
+        "render": {
+          "title": "Render",
+          "body": "The GPU draws every particle as a soft point. A shader adds turbulence, a slow rotation and the push of your pointer."
+        }
+      },
+      "facts": {
+        "particles": "14,000 particles on desktop, 6,500 on small screens",
+        "shaders": "Custom vertex and fragment shaders",
+        "model": "No AI model: keyword rules, declared as such"
+      }
+    },
+    "studies": {
+      "label": "Studies",
+      "title": "Six scenes to start from",
+      "intro": "Each preview is drawn with the same generator as the canvas. Load one into the playground and keep adjusting it.",
+      "load": "Load in the playground",
+      "loaded": "Loaded",
+      "sphere": {
+        "name": "Moss sphere",
+        "body": "A calm planet, almost still, in living green."
+      },
+      "torus": {
+        "name": "Aurora ring",
+        "body": "A portal turning on itself with a lot of energy."
+      },
+      "helix": {
+        "name": "Ember helix",
+        "body": "Two strands with rungs, warm like a filament."
+      },
+      "galaxy": {
+        "name": "Blue galaxy",
+        "body": "Three spiral arms that rotate slowly in cold light."
+      },
+      "lattice": {
+        "name": "Crystal lattice",
+        "body": "A cube made of points snapped to a grid, very quiet."
+      },
+      "wave": {
+        "name": "Lava wave",
+        "body": "A surface that rolls hard in orange and gold."
+      }
+    },
+    "footer": {
+      "note": "AETHER is a fictional studio created for this portfolio. The playground is a simulation that runs in your browser: no AI model is involved and nothing is sent anywhere.",
       "back": "Back to the case in the portfolio"
     }
   }

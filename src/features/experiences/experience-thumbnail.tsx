@@ -1,7 +1,10 @@
 import type { ExperienceSlug } from "@/content/experiences";
 import { AurenHeroArt } from "@/showcases/auren/auren-art";
 import { NoraHeroArt } from "@/showcases/nora/nora-art";
+import { AetherHeroArt } from "@/showcases/aether/aether-art";
+import { ArkHeroArt } from "@/showcases/ark/ark-art";
 import { ElevateHeroArt } from "@/showcases/elevate/elevate-art";
+import { MonographHeroArt } from "@/showcases/monograph/monograph-art";
 import { OrbitHeroArt } from "@/showcases/orbit/orbit-art";
 import { OrigenHeroArt } from "@/showcases/origen/origen-art";
 import { WanderHeroArt } from "@/showcases/wander/wander-art";
@@ -13,8 +16,9 @@ type ExperienceThumbnailProps = {
 };
 
 /**
- * Pure SVG preview of each experience's main composition. It imports art only,
- * never a showcase stylesheet or font, so the gallery stays free of brand code.
+ * Preview of each experience's main composition: SVG art, plus a photo collage
+ * for MONOGRAPH. It imports art only, never a showcase stylesheet or font, so
+ * the gallery stays free of brand code.
  */
 export function ExperienceThumbnail({
   slug,
@@ -35,6 +39,12 @@ export function ExperienceThumbnail({
       return <WanderHeroArt className={className} />;
     case "elevate":
       return <ElevateHeroArt className={className} />;
+    case "ark":
+      return <ArkHeroArt className={className} />;
+    case "monograph":
+      return <MonographHeroArt className={className} />;
+    case "aether":
+      return <AetherHeroArt className={className} />;
     default: {
       const unhandled: never = slug;
       return unhandled;

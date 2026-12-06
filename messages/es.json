@@ -589,7 +589,10 @@
       "creative-agency": "Agencia creativa",
       "hospitality": "Hotelería",
       "tourism": "Turismo",
-      "education": "Educación"
+      "education": "Educación",
+      "security": "Ciberseguridad",
+      "photography": "Fotografía",
+      "ai": "Inteligencia artificial"
     },
     "styles": {
       "editorial": "Editorial",
@@ -601,7 +604,8 @@
       "luxury": "Lujo",
       "brutalist": "Neobrutalista",
       "retro": "Retro",
-      "creative": "Creativo"
+      "creative": "Creativo",
+      "immersive": "Inmersivo"
     },
     "paletteNames": {
       "paper": "Papel",
@@ -638,7 +642,22 @@
       "inkblue": "Azul tinta",
       "lilac": "Lila",
       "lime": "Lima",
-      "coral": "Coral"
+      "coral": "Coral",
+      "voidblack": "Negro vacío",
+      "panelnavy": "Azul panel",
+      "signal": "Cian señal",
+      "alert": "Rojo alerta",
+      "warning": "Ámbar aviso",
+      "newsprint": "Papel prensa",
+      "darkroom": "Cuarto oscuro",
+      "ash": "Ceniza",
+      "silver": "Plata",
+      "vermilion": "Bermellón",
+      "voidviolet": "Violeta vacío",
+      "aurora": "Violeta aurora",
+      "plasma": "Rosa plasma",
+      "icecyan": "Cian hielo",
+      "mist": "Bruma"
     },
     "card": {
       "industry": "Industria",
@@ -882,6 +901,96 @@
           "motion": "Rótulo, giros y rebotes solo con movimiento permitido. Con movimiento reducido todo queda quieto y completo.",
           "performance": "Sin librerías de animación ni imágenes de mapa de bits. Ilustraciones en SVG, anillo con un solo trazo y cliente solo donde hay interacción.",
           "seo": "Metadatos y alternativas de idioma propios, los ocho cursos y sus temarios en el HTML del servidor y encabezados continuos."
+        }
+      },
+      "ark": {
+        "tagline": "Ciberseguridad futurista: mapa de amenazas, terminal y dashboard en vivo",
+        "description": "Sitio de una plataforma de seguridad imaginaria con un mapa hexagonal de amenazas dibujado en canvas, una terminal interactiva y un dashboard simulado que comparten un mismo estado.",
+        "brief": "Ejercicio de diseño para un producto ficticio de ciberseguridad. El reto: volver tangible algo invisible. Una red que reacciona, una consola que responde y cifras que se mueven, todo impulsado por una simulación local sin datos reales.",
+        "artDirection": "Estética de centro de mando: vacío casi negro, señal cian, rojo de alerta y ámbar, esquinas HUD, datos en monoespaciada y un mapa hexagonal en lugar de un mapamundi. Botones angulares y una línea de escaneo sustituyen las formas suaves de los otros estudios.",
+        "interactions": {
+          "first": {
+            "title": "Mapa de amenazas en canvas",
+            "body": "Treinta y siete nodos en una red hexagonal. Los ataques simulados llegan como arcos, los nodos cambian de estado y puedes seleccionar uno para aislarlo o restaurarlo."
+          },
+          "second": {
+            "title": "Terminal interactiva",
+            "body": "Comandos como status, scan, threats e isolate responden desde el mismo estado que el mapa, con historial en las flechas del teclado."
+          },
+          "third": {
+            "title": "Dashboard simulado",
+            "body": "Eventos bloqueados, nodos críticos, una gráfica de carga, el desglose por tipo y un registro se actualizan con cada evento simulado o bajo demanda."
+          },
+          "fourth": {
+            "title": "Un solo estado compartido",
+            "body": "Aislar un nodo en la terminal lo repinta en el mapa y en los contadores. No se guarda nada y nada sale del navegador."
+          }
+        },
+        "quality": {
+          "accessibility": "El canvas tiene un resumen en texto y una lista equivalente de nodos operable con teclado. La terminal es un registro etiquetado con un input real, y cada control conserva foco visible y un área de 44 píxeles.",
+          "motion": "Los arcos, el barrido del radar y el glitch solo corren si el movimiento está permitido. Con movimiento reducido el mapa se dibuja quieto, la simulación arranca en pausa y el visitante puede activarla.",
+          "performance": "Canvas 2D sin dependencias extra, densidad de píxeles limitada a dos y sin dibujar mientras el bucle está detenido. La terminal y el dashboard son DOM simple.",
+          "seo": "Metadatos y alternativas de idioma propios, titular, secciones y principios en el HTML del servidor, y la demo rotulada con claridad como simulada."
+        }
+      },
+      "monograph": {
+        "tagline": "Fotografía editorial: composiciones asimétricas y una galería inmersiva",
+        "description": "Sitio de una publicación fotográfica imaginaria, construido con fotografías reales CC0, con composiciones que se superponen, un muro filtrable y un visor a pantalla completa.",
+        "brief": "Ejercicio de diseño para una publicación fotográfica ficticia. El reto: que mande la fotografía, con una composición que se comporte como un pliego impreso y una galería que se sienta como entrar a un cuarto oscuro. Las imágenes son reales, de dominio público y están acreditadas en la página.",
+        "artDirection": "Estética de página impresa: papel prensa, negro de cuarto oscuro y una sola marca bermellón. Una cabecera serif gigante se sobreimprime sobre las fotografías, las láminas se superponen y se salen de la cuadrícula, y cada una de las tres series tiene su propia composición.",
+        "interactions": {
+          "first": {
+            "title": "Cabecera sobreimpresa",
+            "body": "El título se mezcla con la fotografía que tiene debajo y las imágenes se desplazan a distinta velocidad al hacer scroll donde el navegador lo soporta."
+          },
+          "second": {
+            "title": "Tres pliegos, tres composiciones",
+            "body": "Masa, Vacío y Borde colocan sus láminas de forma distinta: desplazadas, superpuestas o a todo el ancho."
+          },
+          "third": {
+            "title": "Muro de galería y visor",
+            "body": "Filtra por serie, abre cualquier fotografía en un visor a pantalla completa y recórrelo con las flechas del teclado o con botones."
+          },
+          "fourth": {
+            "title": "Una selección propia",
+            "body": "Marca fotografías desde el visor y se reúnen en una tira de contactos. La demo no guarda nada."
+          }
+        },
+        "quality": {
+          "accessibility": "Texto alternativo descriptivo en cada fotografía, visor con dialog nativo con Escape y flechas, filtros con estado pulsado, foco visible y áreas de 44 píxeles.",
+          "motion": "Las revelaciones, zooms y desplazamientos solo corren si el movimiento está permitido. Con movimiento reducido cada lámina se muestra de una vez y quieta.",
+          "performance": "Fotografías servidas por el optimizador de imágenes de Next.js con dimensiones explícitas, las dos primeras con prioridad y el resto en carga diferida. El visor es un dialog nativo sin librerías.",
+          "seo": "Metadatos y alternativas de idioma propios, todos los títulos, pies de foto y créditos en el HTML del servidor, y un enlace a la fuente y la licencia de cada fotografía."
+        }
+      },
+      "aether": {
+        "tagline": "Inteligencia artificial como luz: un playground de partículas en WebGL",
+        "description": "Sitio de un estudio de IA imaginario con un escenario a todo el ancho de partículas 3D movidas por shaders propios y un playground simulado que convierte una frase en una escena.",
+        "brief": "Ejercicio de diseño para un estudio ficticio de inteligencia artificial. El reto: mostrar cómo podría sentirse una interfaz de IA sin fingir un modelo. Entra una frase, una tabla de reglas la lee y catorce mil partículas se reacomodan, mientras la página dice con claridad que nada está aprendiendo.",
+        "artDirection": "Estética inmersiva: un vacío violeta profundo, degradados de aurora, controles de vidrio flotando sobre el escenario y formas redondas y suaves. El hero no es una imagen del producto sino el producto mismo, una nube de partículas que puedes perturbar con el puntero.",
+        "interactions": {
+          "first": {
+            "title": "Partículas en WebGL",
+            "body": "Hasta catorce mil partículas dibujadas con three.js y shaders de vértice y fragmento propios, mezcla aditiva y un puntero que las empuja a un lado."
+          },
+          "second": {
+            "title": "Una frase se vuelve escena",
+            "body": "Escribe una idea o usa un ejemplo. Una tabla de palabras clave en español e inglés elige la forma, la paleta y la energía, y muestra qué palabras lo decidieron."
+          },
+          "third": {
+            "title": "Controles manuales",
+            "body": "Cambia tú mismo la forma, la paleta y la energía. Las partículas se transforman entre formas con tiempos escalonados en lugar de saltar."
+          },
+          "fourth": {
+            "title": "Una galería de estudios",
+            "body": "Seis escenas listas, cada una previsualizada con el mismo generador que mueve el canvas, que se cargan en el playground con un clic."
+          }
+        },
+        "quality": {
+          "accessibility": "El escenario tiene una descripción en texto que sigue a la escena, cada control es un elemento de formulario real con foco visible, y todo el contenido funciona sin mirar el canvas.",
+          "motion": "Con movimiento reducido no hay bucle continuo: las transformaciones son instantáneas y la escena solo se redibuja cuando la cambias. El canvas además deja de renderizar cuando está fuera de pantalla.",
+          "performance": "El código de WebGL se carga solo en esta página. La cantidad de partículas baja en pantallas pequeñas, la densidad de píxeles tiene tope y una imagen estática lo reemplaza hasta que el canvas esté listo o si falla.",
+          "seo": "Metadatos y alternativas de idioma propios, titular, explicación y estudios en el HTML del servidor, y el playground rotulado con claridad como simulación."
         }
       }
     },
@@ -2177,6 +2286,416 @@
     },
     "footer": {
       "note": "ELEVATE es una plataforma ficticia creada como ejercicio de diseño y desarrollo. No hay cursos reales, estudiantes, certificados ni resultados comerciales, y el catálogo es de ejemplo.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Ark": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: ARK es un producto ficticio creado para este portafolio. Los nodos, amenazas y cifras los genera una simulación local. No se monitorea, escanea ni bloquea nada.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "language": "Idioma",
+      "home": "ARK, inicio",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "map": "Mapa",
+      "terminal": "Terminal",
+      "dashboard": "Dashboard",
+      "approach": "Enfoque"
+    },
+    "hero": {
+      "kicker": "Plataforma de seguridad imaginaria",
+      "title": "Ve el ataque <em>antes</em> de que llegue",
+      "lede": "Una red dibujada como un mapa vivo, una terminal que responde y un dashboard que lo explica. Todo lo que ves aquí es simulado.",
+      "ctaMap": "Abrir el mapa",
+      "ctaTerminal": "Probar la terminal",
+      "chips": {
+        "nodes": "37 nodos simulados",
+        "threats": "4 tipos de amenaza",
+        "simulated": "Sin datos reales"
+      },
+      "caption": "Fotograma congelado del mapa: dos nodos críticos y cuatro en aviso."
+    },
+    "map": {
+      "label": "Mapa en vivo",
+      "title": "Una red que reacciona",
+      "intro": "Los ataques entran por el borde. Selecciona un nodo en el mapa o en la lista para inspeccionarlo y aíslalo para cortarlo de la red.",
+      "canvasLabel": "Mapa hexagonal de amenazas con 37 nodos simulados: {ok} sanos, {warn} en aviso, {crit} críticos, {isolated} aislados.",
+      "hint": "Haz clic en un nodo para seleccionarlo.",
+      "legend": {
+        "label": "Estado de los nodos",
+        "ok": "Sano",
+        "warn": "Aviso",
+        "crit": "Crítico",
+        "isolated": "Aislado"
+      },
+      "rings": {
+        "core": "Núcleo",
+        "gateway": "Pasarela",
+        "service": "Servicio",
+        "edge": "Borde"
+      },
+      "node": {
+        "title": "Nodo seleccionado",
+        "none": "Ningún nodo seleccionado. Elige uno en el mapa o en la lista.",
+        "ring": "Capa",
+        "status": "Estado",
+        "isolate": "Aislar nodo",
+        "restore": "Restaurar nodo"
+      },
+      "list": {
+        "summary": "Todos los nodos en lista"
+      }
+    },
+    "terminal": {
+      "label": "Consola",
+      "title": "Pregúntale a la red",
+      "intro": "Una consola pequeña conectada al mismo estado que el mapa. Los comandos están en inglés. Escribe help para empezar.",
+      "barTitle": "ark-console",
+      "inputLabel": "Comando",
+      "logLabel": "Salida de la terminal",
+      "welcome": "Consola ARK (simulación). Escribe help para ver los comandos.",
+      "placeholder": "help, status, scan, threats, isolate N07",
+      "run": "Ejecutar",
+      "quickLabel": "Comandos de ejemplo",
+      "threat": {
+        "phishing": "phishing",
+        "ddos": "ddos",
+        "malware": "malware",
+        "brute": "fuerza bruta"
+      },
+      "severity": {
+        "low": "baja",
+        "high": "alta"
+      },
+      "out": {
+        "help": "Comandos:\n  status          resumen de la red\n  scan            lista los nodos que requieren atención\n  threats         últimos eventos simulados\n  isolate N07     corta un nodo de la red\n  restore N07     lo devuelve\n  clear           vacía la pantalla",
+        "status": "Nodos sanos: {healthy}% ({ok} ok, {warn} en aviso, {crit} críticos, {isolated} aislados). Eventos simulados bloqueados: {blocked}.",
+        "scanClean": "Escaneo terminado: todos los nodos están sanos.",
+        "scanFound": "Escaneo terminado: {count, plural, one {# nodo requiere} other {# nodos requieren}} atención: {nodes}.",
+        "threatsNone": "Aún no hay eventos. Espera unos segundos o pulsa Simular evento en el dashboard.",
+        "missingNode": "{command} necesita un nodo, por ejemplo: {command} N07.",
+        "unknownNode": "{node} no es un nodo. Usa de N01 a N37.",
+        "isolated": "{node} aislado. Ya no recibe eventos simulados.",
+        "alreadyIsolated": "{node} ya está aislado.",
+        "restored": "{node} restaurado a sano.",
+        "notIsolated": "{node} no está aislado.",
+        "unknown": "Comando desconocido: {command}. Escribe help."
+      }
+    },
+    "dashboard": {
+      "label": "Dashboard",
+      "title": "Cifras que lo explican",
+      "intro": "La misma simulación como panel de control. Genera un evento cada pocos segundos, o cuando tú lo pidas.",
+      "simulate": "Simular evento",
+      "auto": "Generar eventos automáticamente",
+      "reducedNote": "El movimiento reducido está activo: la simulación arranca en pausa.",
+      "kpi": {
+        "blocked": "Eventos bloqueados",
+        "critical": "Nodos críticos",
+        "healthy": "Sanos",
+        "isolated": "Aislados"
+      },
+      "load": {
+        "title": "Carga de eventos",
+        "label": "Gráfica de línea de los últimos eventos simulados. El pico es {peak}.",
+        "note": "Últimos 24 intervalos simulados."
+      },
+      "types": {
+        "title": "Por tipo de amenaza",
+        "phishing": "Phishing",
+        "ddos": "DDoS",
+        "malware": "Malware",
+        "brute": "Fuerza bruta"
+      },
+      "feed": {
+        "title": "Eventos recientes",
+        "empty": "Aún no hay eventos.",
+        "severity": {
+          "low": "Baja",
+          "high": "Alta"
+        }
+      }
+    },
+    "approach": {
+      "label": "Enfoque",
+      "title": "Cómo pensaría este producto",
+      "items": {
+        "detect": {
+          "title": "Detectar",
+          "body": "Mostrar la red como una forma y no como una tabla, para que lo que desentona salte a la vista."
+        },
+        "contain": {
+          "title": "Contener",
+          "body": "Una acción aísla un nodo, y la interfaz dice qué cambió y cómo deshacerlo."
+        },
+        "explain": {
+          "title": "Explicar",
+          "body": "Cada cifra lleva al lado una frase simple: qué pasó, dónde y qué tan grave es."
+        }
+      }
+    },
+    "footer": {
+      "note": "ARK es un producto ficticio creado para este portafolio. Todos los datos se simulan en tu navegador y nada se envía a ningún lado.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Monograph": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: MONOGRAPH es una publicación ficticia creada para este portafolio. Las fotografías son reales y de dominio público (CC0), acreditadas en la sección Créditos.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "language": "Idioma",
+      "home": "MONOGRAPH, inicio",
+      "open": "Menú",
+      "close": "Cerrar",
+      "series": "Series",
+      "gallery": "Galería",
+      "credits": "Créditos"
+    },
+    "hero": {
+      "issue": "Número 01 · Publicación imaginaria",
+      "title": "Imágenes que <em>tardan</em> en irse",
+      "lede": "Tres series de fotografías sobre la masa, el vacío y los bordes. Menos imágenes, más tiempo con cada una.",
+      "ctaSeries": "Ver las series",
+      "ctaGallery": "Abrir la galería"
+    },
+    "series": {
+      "label": "Series",
+      "title": "Tres maneras de mirar",
+      "mass": {
+        "name": "Masa",
+        "kicker": "Concreto y peso",
+        "body": "Arquitectura reducida a superficie y sombra. La fotografía deja de hablar de un edificio y pasa a hablar de su peso."
+      },
+      "void": {
+        "name": "Vacío",
+        "kicker": "Arena, cresta y silencio",
+        "body": "Paisajes con casi nada dentro. El espacio vacío es el tema, y la mirada tiene que decidir dónde descansar."
+      },
+      "edge": {
+        "name": "Borde",
+        "kicker": "Donde una cosa termina",
+        "body": "Agua contra ciudad, bosque contra cielo, luz contra oscuridad. La línea entre dos mundos y todo lo que pasa en ella."
+      }
+    },
+    "photos": {
+      "slab": {
+        "title": "Losa de concreto",
+        "alt": "Arquitectura en concreto crudo: una losa masiva de líneas horizontales limpias.",
+        "caption": "Una losa que parece tallada, no construida."
+      },
+      "rough": {
+        "title": "Concreto áspero",
+        "alt": "Edificio alto con una fachada de concreto áspero.",
+        "caption": "La textura es lo que queda cuando se ha olvidado la forma."
+      },
+      "dunes": {
+        "title": "Dunas",
+        "alt": "Dunas de arena con una línea nítida entre luz y sombra.",
+        "caption": "Una cresta decide dónde termina la luz."
+      },
+      "sand": {
+        "title": "Desierto abierto",
+        "alt": "Vista amplia de dunas del desierto.",
+        "caption": "Un horizonte con espacio para respirar."
+      },
+      "ridge": {
+        "title": "Cresta en la niebla",
+        "alt": "Cresta de montaña cubierta de niebla.",
+        "caption": "La niebla edita la montaña mejor que cualquier encuadre."
+      },
+      "docks": {
+        "title": "Ciudad desde el muelle",
+        "alt": "Horizonte de una ciudad visto de noche desde el muelle.",
+        "caption": "La ciudad vista desde donde se acaba."
+      },
+      "forest": {
+        "title": "Bosque en blanco y negro",
+        "alt": "Bosque de coníferas en blanco y negro.",
+        "caption": "Sin color, el bosque se vuelve patrón."
+      },
+      "sea": {
+        "title": "Mar nublado",
+        "alt": "Olas del océano en un día nublado.",
+        "caption": "Agua gris, cielo gris y una línea que hay que buscar."
+      }
+    },
+    "gallery": {
+      "label": "Galería",
+      "title": "El cuarto oscuro",
+      "intro": "Ocho fotografías, una a la vez. Abre cualquiera para verla en grande, muévete con las flechas del teclado y quédate con las que te gusten.",
+      "filterLabel": "Filtrar por serie",
+      "all": "Todas",
+      "open": "Abrir {title} en el visor",
+      "picks": {
+        "title": "Tu selección ({count})",
+        "empty": "No hay fotografías seleccionadas. Abre una y usa Añadir a la selección.",
+        "clear": "Vaciar selección",
+        "note": "Demo: la selección solo se mantiene mientras sigas en esta página. No se guarda ni se envía nada."
+      },
+      "credit": "Fotografía: {author}.",
+      "source": "Fuente",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "counter": "{current} de {total}",
+      "pick": "Añadir a la selección",
+      "unpick": "Quitar de la selección",
+      "close": "Cerrar"
+    },
+    "credits": {
+      "label": "Créditos",
+      "title": "Quién hizo estas fotografías",
+      "intro": "Cada fotografía de esta página se publica bajo <license>CC0 1.0</license>, una dedicación al dominio público, y se obtuvo de Wikimedia Commons. Aun así acreditamos a sus fotógrafos.",
+      "source": "Página del archivo en Commons"
+    },
+    "footer": {
+      "note": "MONOGRAPH es una publicación ficticia creada para este portafolio. Las fotografías pertenecen a sus autores y se usan bajo CC0 1.0; no son obra de Ernesto Silva.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Aether": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: AETHER es un estudio ficticio creado para este portafolio. El playground es una simulación: detrás no hay ningún modelo de inteligencia artificial.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "language": "Idioma",
+      "home": "AETHER, inicio",
+      "open": "Menú",
+      "close": "Cerrar",
+      "playground": "Playground",
+      "how": "Cómo funciona",
+      "gallery": "Estudios"
+    },
+    "hero": {
+      "kicker": "Estudio de IA imaginario",
+      "title": "Descríbelo. Míralo <em>tomar forma</em>",
+      "lede": "Escribe una idea y una nube de luz se reacomoda para responder. Mueve el puntero sobre ella y se aparta."
+    },
+    "playground": {
+      "stage": {
+        "label": "Visualización de partículas. Escena actual: {shape}, paleta {palette}.",
+        "fallback": "Tu dispositivo no pudo iniciar la vista 3D. El playground sigue funcionando, pero la escena de abajo es una imagen fija.",
+        "hint": "Mueve el puntero sobre las partículas"
+      },
+      "form": {
+        "label": "Describe una escena",
+        "placeholder": "Una nebulosa en calma, una tormenta en el océano, un ADN vivo...",
+        "submit": "Generar"
+      },
+      "presets": {
+        "label": "Ejemplos",
+        "nebula": {
+          "label": "Nebulosa en calma",
+          "prompt": "Una nebulosa en calma bajo la noche"
+        },
+        "planet": {
+          "label": "Planeta de lava",
+          "prompt": "Un planeta de lava"
+        },
+        "storm": {
+          "label": "Tormenta de mar",
+          "prompt": "Una tormenta en el océano"
+        },
+        "bloom": {
+          "label": "ADN vivo",
+          "prompt": "Un bosque que crece como ADN"
+        }
+      },
+      "reading": {
+        "title": "Lectura simulada",
+        "scene": "Forma: {shape}. Paleta: {palette}. Energía: {energy}%.",
+        "matched": "Palabras clave encontradas: {words}.",
+        "improvised": "Ninguna palabra clave coincidió, así que la escena se improvisó a partir del propio texto.",
+        "idle": "Genera una escena o ajusta los controles de abajo."
+      },
+      "controls": {
+        "shape": "Forma",
+        "palette": "Paleta",
+        "energy": "Energía: {value}%"
+      },
+      "shapes": {
+        "sphere": "Esfera",
+        "torus": "Anillo",
+        "helix": "Hélice",
+        "galaxy": "Galaxia",
+        "lattice": "Retícula",
+        "wave": "Ola"
+      },
+      "palettes": {
+        "aurora": "Aurora",
+        "ember": "Brasa",
+        "tide": "Marea",
+        "moss": "Musgo"
+      },
+      "notice": "Simulación: ningún modelo lee tu texto. Una pequeña tabla de palabras clave en español e inglés elige la escena, y lo que no conoce se improvisa. Nada de lo que escribes se guarda ni se envía."
+    },
+    "how": {
+      "label": "Cómo funciona",
+      "title": "Tres pasos, ninguno es magia",
+      "intro": "Esto es lo que ocurre de verdad entre pulsar Generar y ver moverse las partículas.",
+      "steps": {
+        "read": {
+          "title": "Leer",
+          "body": "El texto se pasa a minúsculas, se le quitan los acentos y se separa en palabras. Esas palabras se buscan en una tabla de formas, paletas y estados de ánimo."
+        },
+        "shape": {
+          "title": "Dar forma",
+          "body": "Cada forma es una función que coloca cada partícula en 3D. Cuando cambia el destino, las partículas salen de su posición con tiempos escalonados."
+        },
+        "render": {
+          "title": "Renderizar",
+          "body": "La GPU dibuja cada partícula como un punto suave. Un shader añade turbulencia, una rotación lenta y el empuje de tu puntero."
+        }
+      },
+      "facts": {
+        "particles": "14.000 partículas en escritorio, 6.500 en pantallas pequeñas",
+        "shaders": "Shaders de vértice y fragmento propios",
+        "model": "Sin modelo de IA: reglas por palabra clave, declaradas como tales"
+      }
+    },
+    "studies": {
+      "label": "Estudios",
+      "title": "Seis escenas para empezar",
+      "intro": "Cada vista previa se dibuja con el mismo generador que el canvas. Carga una en el playground y sigue ajustándola.",
+      "load": "Cargar en el playground",
+      "loaded": "Cargada",
+      "sphere": {
+        "name": "Esfera de musgo",
+        "body": "Un planeta en calma, casi quieto, en verde vivo."
+      },
+      "torus": {
+        "name": "Anillo aurora",
+        "body": "Un portal que gira sobre sí mismo con mucha energía."
+      },
+      "helix": {
+        "name": "Hélice de brasa",
+        "body": "Dos hebras con peldaños, cálida como un filamento."
+      },
+      "galaxy": {
+        "name": "Galaxia azul",
+        "body": "Tres brazos en espiral que giran despacio con luz fría."
+      },
+      "lattice": {
+        "name": "Retícula de cristal",
+        "body": "Un cubo hecho de puntos pegados a una cuadrícula, muy tranquilo."
+      },
+      "wave": {
+        "name": "Ola de lava",
+        "body": "Una superficie que rueda con fuerza en naranja y oro."
+      }
+    },
+    "footer": {
+      "note": "AETHER es un estudio ficticio creado para este portafolio. El playground es una simulación que corre en tu navegador: no interviene ningún modelo de IA y nada se envía a ningún lado.",
       "back": "Volver al caso en el portafolio"
     }
   }

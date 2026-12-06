@@ -15,9 +15,12 @@ const builtBrands = [
   { slug: "origen", brand: "ORIGEN" },
   { slug: "wander", brand: "WANDER" },
   { slug: "elevate", brand: "ELEVATE" },
+  { slug: "ark", brand: "ARK" },
+  { slug: "monograph", brand: "MONOGRAPH" },
+  { slug: "aether", brand: "AETHER" },
 ] as const;
 
-const plannedBrands = [/\bARK\b/, /MONOGRAPH/, /AETHER/, /NEXLOG/, /\bPULSE\b/];
+const plannedBrands = [/NEXLOG/, /\bPULSE\b/];
 
 function keys(value: object, prefix = ""): string[] {
   return Object.entries(value).flatMap(([key, child]) =>
@@ -36,6 +39,9 @@ test("Experiences and every showcase namespace have the same keys in both langua
   expect(keys(es.Origen).sort()).toEqual(keys(en.Origen).sort());
   expect(keys(es.Wander).sort()).toEqual(keys(en.Wander).sort());
   expect(keys(es.Elevate).sort()).toEqual(keys(en.Elevate).sort());
+  expect(keys(es.Ark).sort()).toEqual(keys(en.Ark).sort());
+  expect(keys(es.Monograph).sort()).toEqual(keys(en.Monograph).sort());
+  expect(keys(es.Aether).sort()).toEqual(keys(en.Aether).sort());
 });
 
 test("gallery lists only the built experiences, with working links, in both languages", async ({
@@ -118,8 +124,8 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   const styles = page.getByRole("group", {
     name: es.Experiences.filters.styleLabel,
   });
-  await expect(industries.getByRole("button")).toHaveCount(8);
-  await expect(styles.getByRole("button")).toHaveCount(8);
+  await expect(industries.getByRole("button")).toHaveCount(11);
+  await expect(styles.getByRole("button")).toHaveCount(9);
 
   const all = industries.getByRole("button", {
     name: es.Experiences.filters.allIndustries,

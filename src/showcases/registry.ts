@@ -20,6 +20,10 @@ const loaders: Record<ExperienceSlug, ShowcaseLoader> = {
   origen: async () => (await import("./origen/origen-site")).OrigenSite,
   wander: async () => (await import("./wander/wander-site")).WanderSite,
   elevate: async () => (await import("./elevate/elevate-site")).ElevateSite,
+  ark: async () => (await import("./ark/ark-site")).ArkSite,
+  monograph: async () =>
+    (await import("./monograph/monograph-site")).MonographSite,
+  aether: async () => (await import("./aether/aether-site")).AetherSite,
 };
 
 export function loadShowcase(slug: ExperienceSlug) {

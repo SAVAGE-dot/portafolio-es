@@ -26,6 +26,9 @@ export const industries = [
   "hospitality",
   "tourism",
   "education",
+  "security",
+  "photography",
+  "ai",
 ] as const;
 export type Industry = (typeof industries)[number];
 
@@ -40,6 +43,7 @@ export const visualStyles = [
   "brutalist",
   "retro",
   "creative",
+  "immersive",
 ] as const;
 export type VisualStyle = (typeof visualStyles)[number];
 
@@ -53,7 +57,16 @@ export const experiencePhases = [
 export type ExperiencePhase = (typeof experiencePhases)[number];
 
 export type ExperienceSlug =
-  "auren" | "nora" | "voltage" | "orbit" | "origen" | "wander" | "elevate";
+  | "auren"
+  | "nora"
+  | "voltage"
+  | "orbit"
+  | "origen"
+  | "wander"
+  | "elevate"
+  | "ark"
+  | "monograph"
+  | "aether";
 
 type Swatch = {
   id: string;
@@ -250,8 +263,83 @@ export const experiences = [
     ],
     themeColor: "#FFF8EC",
   },
+  {
+    slug: "ark",
+    brand: "ARK",
+    industry: "security",
+    styles: ["futuristic"],
+    phase: "5D.4",
+    order: 8,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "Canvas 2D",
+      "React context",
+      "next/font",
+    ],
+    fonts: { display: "Chakra Petch", text: "JetBrains Mono" },
+    palette: [
+      { id: "voidblack", hex: "#04060C" },
+      { id: "panelnavy", hex: "#0B1020" },
+      { id: "signal", hex: "#3DF2FF" },
+      { id: "alert", hex: "#FF2E63" },
+      { id: "warning", hex: "#FFB02E" },
+    ],
+    themeColor: "#04060C",
+  },
+  {
+    slug: "monograph",
+    brand: "MONOGRAPH",
+    industry: "photography",
+    styles: ["editorial"],
+    phase: "5D.4",
+    order: 9,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "next/image",
+      "next/font",
+      "CC0 photography",
+    ],
+    fonts: { display: "Playfair Display", text: "Inter" },
+    palette: [
+      { id: "newsprint", hex: "#EDEAE4" },
+      { id: "darkroom", hex: "#0F0F10" },
+      { id: "ash", hex: "#9A9894" },
+      { id: "silver", hex: "#CFCCC6" },
+      { id: "vermilion", hex: "#D9381E" },
+    ],
+    themeColor: "#EDEAE4",
+  },
+  {
+    slug: "aether",
+    brand: "AETHER",
+    industry: "ai",
+    styles: ["futuristic", "immersive"],
+    phase: "5D.4",
+    order: 10,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "three.js",
+      "WebGL",
+      "GLSL shaders",
+      "next/font",
+    ],
+    fonts: { display: "Syne", text: "Figtree" },
+    palette: [
+      { id: "voidviolet", hex: "#07060F" },
+      { id: "aurora", hex: "#8B5CF6" },
+      { id: "plasma", hex: "#F472B6" },
+      { id: "icecyan", hex: "#67E8F9" },
+      { id: "mist", hex: "#E7E3FF" },
+    ],
+    themeColor: "#07060F",
+  },
 ] as const satisfies readonly Experience[];
-
 export type ExperienceEntry = (typeof experiences)[number];
 
 type PlannedExperience = {
@@ -313,9 +401,27 @@ export const experienceRoadmap = [
     styles: ["creative"],
     phase: "5D.3",
   },
-  { slug: "ark", brand: "ARK", phase: "5D.4" },
-  { slug: "monograph", brand: "MONOGRAPH", phase: "5D.4" },
-  { slug: "aether", brand: "AETHER", phase: "5D.4" },
+  {
+    slug: "ark",
+    brand: "ARK",
+    industry: "security",
+    styles: ["futuristic"],
+    phase: "5D.4",
+  },
+  {
+    slug: "monograph",
+    brand: "MONOGRAPH",
+    industry: "photography",
+    styles: ["editorial"],
+    phase: "5D.4",
+  },
+  {
+    slug: "aether",
+    brand: "AETHER",
+    industry: "ai",
+    styles: ["futuristic", "immersive"],
+    phase: "5D.4",
+  },
   { slug: "nexlog", brand: "NEXLOG", phase: "5D.5" },
   { slug: "pulse", brand: "PULSE", phase: "5D.5" },
 ] as const satisfies readonly PlannedExperience[];

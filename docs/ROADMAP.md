@@ -52,7 +52,7 @@ Las cuatro categorías del portafolio son soluciones empresariales, productos in
 - **5D.1 — Infraestructura y AUREN.** Entregada localmente, sin publicar. Layouts raíz independientes, registro tipado, galería con filtros por industria y estilo, caso creativo, navegación y AUREN (arquitectura, editorial contemporáneo) como primera experiencia funcional.
 - **5D.2 — Primeras marcas.** Entregada localmente, sin publicar. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
 - **5D.3 — Segunda tanda.** Entregada localmente, sin publicar. ORIGEN (cafetería retro/vintage, carta interactiva y personalización de bebidas), WANDER (turismo cinematográfico, destinos inmersivos y planificador de viajes) y ELEVATE (educación online, moderno creativo, catálogo de cursos y progreso interactivo).
-- **5D.4 — Tercera tanda.** Pendiente de autorización. ARK, MONOGRAPH y AETHER.
+- **5D.4 — Tercera tanda.** Entregada localmente, sin publicar. ARK (ciberseguridad futurista, mapa de amenazas, terminal y dashboard simulado), MONOGRAPH (fotografía editorial con fotos CC0 acreditadas y galería inmersiva) y AETHER (IA con partículas WebGL, shaders y playground simulado).
 - **5D.5 — Cuarta tanda.** Pendiente de autorización. NEXLOG y PULSE.
 - **5D.6 — Auditoría integral.** Pendiente de autorización. Capturas, revisión visual en navegador, E2E, accesibilidad, rendimiento y Lighthouse de todas las experiencias.
 
