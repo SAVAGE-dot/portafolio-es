@@ -604,7 +604,22 @@
       "ink": "Tinta",
       "travertine": "Travertino",
       "terracotta": "Terracota",
-      "pine": "Pino"
+      "pine": "Pino",
+      "porcelain": "Porcelana",
+      "blush": "Rubor",
+      "sage": "Salvia",
+      "sand": "Arena",
+      "bark": "Corteza",
+      "obsidian": "Obsidiana",
+      "graphite": "Grafito",
+      "frost": "Escarcha",
+      "volt": "Voltio",
+      "ember": "Brasa",
+      "cloud": "Nube",
+      "midnight": "Medianoche",
+      "iris": "Iris",
+      "mint": "Menta",
+      "apricot": "Albaricoque"
     },
     "card": {
       "industry": "Industria",
@@ -668,6 +683,96 @@
           "motion": "Aparición progresiva de secciones y un desplazamiento sutil de la composición principal. Con movimiento reducido se desactiva todo y el contenido nunca depende de la animación.",
           "performance": "Sin librerías de animación ni imágenes de mapa de bits: todo el arte es SVG. Las fuentes y la hoja de estilos se cargan solo en esta ruta.",
           "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y estructura de encabezados continua."
+        }
+      },
+      "nora": {
+        "tagline": "Cuidado de la piel minimalista, contado con calma",
+        "description": "Sitio de cosmética minimalista con buscador de ritual, estante filtrable, ingredientes explorables y bandeja de demostración.",
+        "brief": "Ejercicio de diseño para una marca de cosmética imaginaria. El reto: transmitir calma y claridad con muy pocos elementos, sin recurrir a promesas ni a una tienda simulada, y con interacciones que ayuden a decidir en lugar de saturar.",
+        "artDirection": "Porcelana, rubor y salvia con una sola tipografía geométrica ligera y un acento serif cursivo. Cabecera centrada, formas de arco, mucho aire y movimiento lento. Se evita deliberadamente la rejilla editorial de AUREN.",
+        "interactions": {
+          "first": {
+            "title": "Buscador de ritual",
+            "body": "Tres preguntas llevan a una rutina ordenada según el momento del día. Es una guía sensorial y lo dice con claridad."
+          },
+          "second": {
+            "title": "Estante filtrable",
+            "body": "Filtro por paso, detalle de cada pieza y selector de tamaño que se refleja en la bandeja."
+          },
+          "third": {
+            "title": "Ingredientes explorables",
+            "body": "Pestañas con navegación por teclado y una ilustración propia para cada materia."
+          },
+          "fourth": {
+            "title": "Bandeja de demostración",
+            "body": "Añade, quita y vacía piezas con un contador flotante. Explica que no hay compra, precios ni envío de datos."
+          }
+        },
+        "quality": {
+          "accessibility": "Grupos de opciones con etiquetas, foco visible, objetivos táctiles de 44 píxeles, pestañas con teclado y foco que sigue a cada pregunta.",
+          "motion": "Texto que se rellena al desplazarse y una composición con deriva suave, ambos solo si el navegador lo admite y el movimiento no está reducido.",
+          "performance": "Todo el arte es SVG y no hay librerías de animación. El estado de cada herramienta vive en el navegador y las fuentes solo se cargan en esta ruta.",
+          "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y encabezados continuos."
+        }
+      },
+      "voltage": {
+        "tagline": "Un concepto eléctrico, contado con tensión y claridad",
+        "description": "Sitio cinematográfico de automoción eléctrica con flujo de aire en canvas, capítulos horizontales, configurador y simulador de carga.",
+        "brief": "Ejercicio de diseño para un cupé eléctrico imaginario. El reto: transmitir velocidad y precisión técnica sin caer en el tópico del coche en carretera, con interacciones que expliquen el producto y con cifras claramente marcadas como ilustrativas.",
+        "artDirection": "Obsidiana y grafito con un único acento eléctrico. Tipografía angular, esquinas cortadas y una cabecera de panel de instrumentos. Composición oscura, cinematográfica y horizontal, en contraste con el aire y la calma de NŌRA y la rejilla editorial de AUREN.",
+        "interactions": {
+          "first": {
+            "title": "Flujo de aire en canvas",
+            "body": "Líneas de corriente que rodean el techo del coche. Se pausan fuera de pantalla y se quedan quietas con movimiento reducido."
+          },
+          "second": {
+            "title": "Capítulos horizontales",
+            "body": "Una región desplazable con anclaje, flechas, teclado y una barra de progreso ligada al desplazamiento."
+          },
+          "third": {
+            "title": "Configurador del V-One",
+            "body": "Acabado, llantas y luces que cambian la ilustración y el resumen al instante."
+          },
+          "fourth": {
+            "title": "Simulador de carga",
+            "body": "Rangos de carga y tipo de cargador con un cálculo claro y supuestos visibles. Las cifras son ficticias y lo dice."
+          }
+        },
+        "quality": {
+          "accessibility": "Controles con etiqueta, foco visible, objetivos táctiles de 44 píxeles, región desplazable accesible por teclado y resultados anunciados con regiones vivas.",
+          "motion": "Canvas, ruedas y deriva del titular solo cuando el movimiento no está reducido. Con movimiento reducido el flujo se dibuja una vez y no hay animaciones.",
+          "performance": "Canvas 2D en lugar de WebGL: son unos cientos de segmentos, así que no se justifica una escena 3D. Se pausa fuera de pantalla y en pestañas ocultas. El arte es SVG.",
+          "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y encabezados continuos."
+        }
+      },
+      "orbit": {
+        "tagline": "Un SaaS en formato bento, vivo desde el primer vistazo",
+        "description": "Sitio de producto SaaS con espacio de trabajo interactivo, paleta de comandos, precios con cambio de facturación y preguntas frecuentes.",
+        "brief": "Ejercicio de diseño para un producto SaaS imaginario. El reto: que la interfaz sea la propuesta de valor, con piezas que se usan de verdad desde la portada, y que los precios y los datos sean claramente de demostración.",
+        "artDirection": "Lenguaje bento: teselas redondeadas, profundidad suave y color amable (iris, menta y albaricoque sobre nube y medianoche). Cabecera flotante en píldora y composición modular, distinta del aire de NŌRA, el panel oscuro de VOLTAGE y la rejilla editorial de AUREN.",
+        "interactions": {
+          "first": {
+            "title": "Espacio de trabajo vivo",
+            "body": "Tareas con anillo de progreso, gráfico con selector de periodo y filtro de equipo, todo con datos de ejemplo."
+          },
+          "second": {
+            "title": "Paleta de comandos",
+            "body": "Se abre con Ctrl o Cmd más K en un diálogo modal, con filtro, flechas, Enter y Escape."
+          },
+          "third": {
+            "title": "Precios con facturación",
+            "body": "Interruptor accesible entre mensual y anual, y selección de plan sin crear nada."
+          },
+          "fourth": {
+            "title": "Teselas con foco de luz",
+            "body": "Un brillo suave sigue al cursor sobre las funciones y las preguntas se pliegan sin JavaScript."
+          }
+        },
+        "quality": {
+          "accessibility": "Diálogo modal nativo con patrón combobox, interruptor con rol switch, preguntas con details, foco visible y objetivos táctiles de 44 píxeles.",
+          "motion": "Entrada escalonada de las teselas, brillo de cursor y una órbita solo con movimiento permitido. Con movimiento reducido nada se anima.",
+          "performance": "Sin librerías de animación ni imágenes de mapa de bits. El arte es SVG y el gráfico se dibuja con CSS. Solo lleva JavaScript lo que es interactivo.",
+          "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y encabezados continuos."
         }
       }
     },
@@ -852,6 +957,537 @@
     },
     "footer": {
       "note": "AUREN es una marca ficticia creada como estudio independiente de diseño y desarrollo web. No representa a un cliente ni a un estudio real.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Nora": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: NŌRA es una marca ficticia creada para este portafolio. No hay tienda ni pedidos.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Secciones de NŌRA",
+      "language": "Idioma",
+      "home": "NŌRA, ir al inicio",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "ritual": "Ritual",
+      "shelf": "Estante",
+      "ingredients": "Ingredientes",
+      "tray": "Bandeja"
+    },
+    "hero": {
+      "kicker": "Cuidado de la piel · colección ficticia",
+      "title": "Una rutina más <em>quieta</em>",
+      "lede": "Pocos pasos, texturas claras y nada que sobre. Una marca imaginaria para explorar cómo se siente un sitio de cosmética sin ruido.",
+      "ctaRitual": "Encontrar mi ritual",
+      "ctaShelf": "Ver el estante",
+      "caption": "Ilustración original"
+    },
+    "statement": {
+      "label": "Principio",
+      "text": "Cuidar la piel puede ser un gesto breve, ordenado y silencioso."
+    },
+    "ritual": {
+      "label": "Buscador de ritual",
+      "title": "Tres preguntas, una rutina",
+      "intro": "Responde con lo que sientes hoy. El resultado es una guía de orden y textura, no un consejo para tu piel.",
+      "progress": "Pregunta {current} de {total}",
+      "questions": {
+        "skin": "¿Cómo se siente tu piel al final del día?",
+        "focus": "¿Qué te gustaría priorizar?",
+        "moment": "¿Para qué momento es la rutina?"
+      },
+      "options": {
+        "dry": {
+          "name": "Tirante",
+          "hint": "Pide texturas más envolventes"
+        },
+        "balanced": {
+          "name": "Equilibrada",
+          "hint": "Ni tirante ni brillante"
+        },
+        "oily": {
+          "name": "Brillante",
+          "hint": "Prefiere texturas ligeras"
+        },
+        "hydration": {
+          "name": "Frescura",
+          "hint": "Capas ligeras y acuosas"
+        },
+        "calm": {
+          "name": "Calma",
+          "hint": "Texturas suaves y sin prisa"
+        },
+        "glow": {
+          "name": "Luminosidad",
+          "hint": "Acabado fresco y uniforme"
+        },
+        "morning": {
+          "name": "Mañana",
+          "hint": "Tres pasos, sin demora"
+        },
+        "night": {
+          "name": "Noche",
+          "hint": "Un paso más, con calma"
+        }
+      },
+      "back": "Atrás",
+      "next": "Siguiente",
+      "seeRoutine": "Ver mi ritual",
+      "result": {
+        "title": {
+          "morning": "Tu ritual de mañana",
+          "night": "Tu ritual de noche"
+        },
+        "intro": "Un orden sugerido para probar con calma. Puedes llevarlo a la bandeja o cambiarlo en el estante.",
+        "addAll": "Añadir a la bandeja",
+        "restart": "Empezar de nuevo"
+      },
+      "disclaimer": "Es una demostración sensorial: no sustituye la opinión de un profesional ni hace ninguna promesa sobre tu piel."
+    },
+    "steps": {
+      "cleanse": "Limpiar",
+      "prep": "Preparar",
+      "treat": "Tratar",
+      "seal": "Sellar"
+    },
+    "shelf": {
+      "label": "Estante",
+      "title": "Siete piezas, cuatro pasos",
+      "intro": "Filtra por paso, elige un tamaño y añade a tu bandeja lo que quieras probar.",
+      "filterLabel": "Filtrar por paso",
+      "all": "Todos",
+      "selected": "Seleccionado",
+      "texture": "Textura",
+      "sizeLabel": "Tamaño",
+      "size": "{ml} ml",
+      "add": "Añadir a la bandeja",
+      "remove": "Quitar de la bandeja"
+    },
+    "products": {
+      "alba": {
+        "name": "Alba",
+        "texture": "Gel cremoso, espuma suave",
+        "note": "Una limpieza breve que se enjuaga sin dejar sensación pesada."
+      },
+      "brote": {
+        "name": "Brote",
+        "texture": "Gel fresco y transparente",
+        "note": "Pensado como limpieza ligera para quien prefiere texturas acuosas."
+      },
+      "rocio": {
+        "name": "Rocío",
+        "texture": "Bruma fina",
+        "note": "Una neblina para el paso previo, antes de las capas siguientes."
+      },
+      "luna": {
+        "name": "Luna",
+        "texture": "Sérum ligero, acabado luminoso",
+        "note": "Gotas de textura sedosa para quienes buscan un acabado fresco."
+      },
+      "sereno": {
+        "name": "Sereno",
+        "texture": "Sérum suave, sin pegajosidad",
+        "note": "Una capa tranquila para los días en que prefieres menos sensación."
+      },
+      "nube": {
+        "name": "Nube",
+        "texture": "Crema aireada en tarro",
+        "note": "Textura envolvente para cerrar la rutina con un gesto cómodo."
+      },
+      "velo": {
+        "name": "Velo",
+        "texture": "Emulsión ligera",
+        "note": "Un cierre de textura fina para una rutina de pocas capas."
+      }
+    },
+    "ingredients": {
+      "label": "Ingredientes",
+      "title": "Cinco materias, contadas con calma",
+      "intro": "Una exploración de las texturas y sensaciones que inspiran la colección. Es una ilustración editorial de una marca ficticia.",
+      "tablist": "Ingredientes de la colección",
+      "origin": "Inspiración",
+      "items": {
+        "white-tea": {
+          "name": "Té blanco",
+          "body": "Hojas jóvenes y delicadas que dan nombre al aroma tenue de la colección.",
+          "feel": "Sensación: ligera, vegetal y clara."
+        },
+        "rice-water": {
+          "name": "Agua de arroz",
+          "body": "Una referencia tradicional a la suavidad del agua turbia del lavado del arroz.",
+          "feel": "Sensación: lechosa, suave y fresca."
+        },
+        "camellia": {
+          "name": "Camelia",
+          "body": "Una flor sobria que inspira las formas redondeadas del envase.",
+          "feel": "Sensación: sedosa y uniforme."
+        },
+        "oat": {
+          "name": "Avena",
+          "body": "Un grano cotidiano que representa la idea de calma de la marca.",
+          "feel": "Sensación: cremosa y envolvente."
+        },
+        "kaolin": {
+          "name": "Caolín",
+          "body": "Una arcilla clara que inspira los tonos arena y porcelana.",
+          "feel": "Sensación: mate y limpia."
+        }
+      }
+    },
+    "tray": {
+      "label": "Bandeja",
+      "title": "Tu bandeja de ritual",
+      "intro": "Aquí se reúne lo que has elegido. Es una lista para probar el recorrido del sitio.",
+      "empty": "Tu bandeja está vacía. Añade piezas desde el buscador o el estante.",
+      "remove": "Quitar",
+      "clear": "Vaciar bandeja",
+      "pill": "Mi bandeja · {count, plural, one {# pieza} other {# piezas}}",
+      "note": "Demostración: NŌRA no vende productos. No hay precios, pedido ni pago, y no se guarda ni se envía nada."
+    },
+    "footer": {
+      "note": "NŌRA es una marca ficticia, creada como ejercicio de diseño y desarrollo. No hay cliente real, producto a la venta ni resultados comerciales.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Voltage": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: VOLTAGE y el V-One son una marca y un concepto ficticios. No hay vehículo, reservas ni pedidos.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Secciones de VOLTAGE",
+      "language": "Idioma",
+      "home": "VOLTAGE, ir al inicio",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "chapters": "Capítulos",
+      "configure": "Configurador",
+      "charge": "Carga",
+      "interest": "Interés"
+    },
+    "hero": {
+      "kicker": "V-One · concepto ficticio",
+      "title": "Electricidad con <em>carácter</em>",
+      "lede": "Un cupé eléctrico imaginario para explorar cómo se cuenta un producto de ingeniería en la web: con velocidad, tensión y claridad.",
+      "ctaConfigure": "Configurar el V-One",
+      "ctaCharge": "Simular una carga",
+      "statsLabel": "Cifras ilustrativas del concepto",
+      "note": "Todas las cifras son ilustrativas: pertenecen a un concepto ficticio y no son mediciones ni homologaciones."
+    },
+    "chapters": {
+      "label": "Capítulos",
+      "title": "Cuatro ideas, un solo coche",
+      "intro": "Recorre el concepto de lado a lado. Cada capítulo resume una decisión de diseño con una cifra ilustrativa.",
+      "hint": "Desliza o usa las flechas",
+      "previous": "Capítulo anterior",
+      "next": "Capítulo siguiente",
+      "items": {
+        "aero": {
+          "kicker": "Resistencia aerodinámica",
+          "title": "El aire como material",
+          "body": "Una línea de techo continua y bajos cerrados para que el aire fluya sin turbulencias que se oigan."
+        },
+        "power": {
+          "kicker": "Potencia",
+          "title": "Respuesta inmediata",
+          "body": "Un motor eléctrico entrega par desde el primer instante. La cifra es ilustrativa, no una prestación homologada."
+        },
+        "cabin": {
+          "kicker": "Ruido en cabina",
+          "title": "Silencio a propósito",
+          "body": "Una cabina pensada para que el viaje se oiga poco y la conversación se oiga mucho."
+        },
+        "range": {
+          "kicker": "Autonomía",
+          "title": "Distancia sin ansiedad",
+          "body": "Una batería grande y un consumo contenido. La autonomía mostrada es ilustrativa y sirve para el simulador de carga."
+        }
+      }
+    },
+    "configure": {
+      "label": "Configurador",
+      "title": "Dale tu forma al V-One",
+      "intro": "Elige acabado, llantas e iluminación. El resumen se actualiza al instante.",
+      "finishLegend": "Acabado",
+      "wheelLegend": "Llantas",
+      "finishes": {
+        "onyx": "Ónix",
+        "arctic": "Ártico",
+        "ember": "Brasa",
+        "cobalt": "Cobalto"
+      },
+      "wheels": {
+        "aero": {
+          "name": "Aero",
+          "hint": "Cerradas, más lisas"
+        },
+        "turbine": {
+          "name": "Turbina",
+          "hint": "Radios abiertos"
+        }
+      },
+      "lightsOn": "Encender luces",
+      "lightsOff": "Apagar luces",
+      "summary": {
+        "finish": "Acabado",
+        "wheels": "Llantas",
+        "range": "Autonomía",
+        "illustrative": "(ilustrativa)"
+      },
+      "note": "Es un configurador de demostración. No hay precio, pedido ni reserva, y no se guarda nada."
+    },
+    "charge": {
+      "label": "Carga",
+      "title": "Simulador de carga",
+      "intro": "Mueve los deslizadores y elige un tipo de cargador. El tiempo cambia con la potencia.",
+      "from": "Desde",
+      "to": "Hasta",
+      "chargerLegend": "Cargador",
+      "chargers": {
+        "home": "Doméstico",
+        "fast": "Rápido",
+        "ultra": "Ultrarrápido"
+      },
+      "resultLabel": "Tiempo estimado",
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutesOnly": "{minutes} min",
+      "energy": "Energía añadida",
+      "gained": "Autonomía añadida",
+      "assumptions": "Simulación ilustrativa con cifras ficticias: batería de 100 kWh, 90 % de eficiencia y potencia constante. No refleja la curva real de carga."
+    },
+    "interest": {
+      "label": "Interés",
+      "title": "Deja tu nombre en la lista",
+      "intro": "Un formulario de demostración para probar el recorrido. No reserva nada ni compromete a nadie.",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "topic": "Me interesa",
+      "topics": {
+        "updates": "Novedades del concepto",
+        "preview": "Una presentación",
+        "press": "Material de prensa"
+      },
+      "demoNotice": "Demostración: prepara un resumen en tu navegador. No se envía, se guarda ni se reserva nada.",
+      "submit": "Preparar resumen",
+      "summaryTitle": "Resumen preparado",
+      "summaryNotice": "No se ha enviado nada. Este resumen existe solo en tu navegador.",
+      "edit": "Editar"
+    },
+    "footer": {
+      "note": "VOLTAGE es una marca ficticia y el V-One un concepto inventado para un ejercicio de diseño y desarrollo. No hay vehículo real, cliente ni resultados comerciales, y todas las cifras son ilustrativas.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Orbit": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: ORBIT es un producto ficticio creado para este portafolio. No hay cuentas, cobros ni clientes.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Secciones de ORBIT",
+      "language": "Idioma",
+      "home": "ORBIT, ir al inicio",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "features": "Funciones",
+      "pricing": "Precios",
+      "faq": "Preguntas",
+      "contact": "Contacto"
+    },
+    "palette": {
+      "open": "Buscar",
+      "label": "Paleta de comandos",
+      "search": "Buscar un comando",
+      "placeholder": "Escribe para filtrar…",
+      "results": "Comandos",
+      "empty": "Ningún comando coincide con tu búsqueda.",
+      "hint": "↑ ↓ para moverte · Enter para ejecutar · Esc para cerrar",
+      "commands": {
+        "features": "Ir a funciones",
+        "pricing": "Ir a precios",
+        "faq": "Ir a preguntas frecuentes",
+        "contact": "Ir a contacto",
+        "monthly": "Ver precios mensuales",
+        "annual": "Ver precios anuales"
+      },
+      "kinds": {
+        "go": "Navegar",
+        "billing": "Facturación"
+      }
+    },
+    "hero": {
+      "kicker": "Producto ficticio · demostración",
+      "title": "El trabajo de equipo, <em>en órbita</em>",
+      "lede": "Planifica, automatiza y mide en un solo espacio. Un producto imaginario para explorar cómo se presenta un SaaS con interfaz viva desde el primer vistazo.",
+      "ctaPricing": "Ver precios",
+      "ctaFeatures": "Explorar funciones"
+    },
+    "workspace": {
+      "tasks": {
+        "title": "Lanzamiento",
+        "status": "{done} de {total} tareas completadas",
+        "items": {
+          "brief": "Redactar el planteamiento",
+          "review": "Revisar el diseño",
+          "launch": "Preparar el lanzamiento",
+          "retro": "Hacer la retrospectiva"
+        }
+      },
+      "activity": {
+        "title": "Actividad",
+        "rangeLabel": "Periodo",
+        "ranges": {
+          "week": "Semana",
+          "month": "Mes"
+        },
+        "days": {
+          "d1": "L",
+          "d2": "M",
+          "d3": "X",
+          "d4": "J",
+          "d5": "V",
+          "d6": "S",
+          "d7": "D"
+        },
+        "total": "{total} tareas cerradas en el periodo"
+      },
+      "team": {
+        "title": "Equipo",
+        "filterLabel": "Filtrar por estado",
+        "filters": {
+          "all": "Todos",
+          "online": "Conectado",
+          "away": "Ausente"
+        },
+        "people": {
+          "ada": "Ada",
+          "bruno": "Bruno",
+          "carla": "Carla",
+          "dani": "Dani",
+          "eli": "Eli"
+        },
+        "roles": {
+          "design": "Diseño",
+          "engineering": "Ingeniería",
+          "operations": "Operaciones",
+          "support": "Soporte"
+        }
+      },
+      "sampleNote": "Datos de ejemplo: las tareas, la actividad y las personas son inventadas para la demostración."
+    },
+    "features": {
+      "label": "Funciones",
+      "title": "Todo lo que un equipo necesita, en un solo lugar",
+      "intro": "Cinco ideas que explican el producto. Pasa el cursor por las piezas para ver cómo reaccionan.",
+      "items": {
+        "plan": {
+          "title": "Planifica sin fricción",
+          "body": "Tableros, listas y calendarios que comparten los mismos datos. Mueve una tarea y todo lo demás se actualiza."
+        },
+        "automate": {
+          "title": "Automatiza lo repetitivo",
+          "body": "Reglas simples que mueven, asignan y avisan."
+        },
+        "report": {
+          "title": "Mide lo importante",
+          "body": "Informes claros del ritmo del equipo."
+        },
+        "roles": {
+          "title": "Roles para cada persona",
+          "body": "Cada cual ve lo que necesita y nada más, sin configuraciones interminables."
+        },
+        "connect": {
+          "title": "Conecta tus herramientas",
+          "body": "ORBIT está pensado para convivir con el resto de tu pila. La conexión con otras herramientas es parte del concepto, no una integración real."
+        }
+      }
+    },
+    "pricing": {
+      "label": "Precios",
+      "title": "Planes sencillos, sin letra pequeña",
+      "intro": "Tres planes de demostración con precios ficticios para probar la interacción.",
+      "monthly": "Mensual",
+      "annual": "Anual",
+      "saving": "2 meses gratis",
+      "switchLabel": "Facturación anual",
+      "popular": "El más elegido",
+      "free": "gratis",
+      "perSeat": "por persona al mes",
+      "choose": "Elegir plan",
+      "chosen": "Plan marcado",
+      "note": "Precios ficticios de demostración. Elegir un plan solo lo marca en esta página: no se crea una cuenta ni se cobra nada.",
+      "chosenNote": "Has marcado el plan {plan} en esta demostración. No se ha creado ninguna cuenta ni se ha cobrado nada.",
+      "plans": {
+        "starter": {
+          "name": "Starter",
+          "tagline": "Para probar con calma.",
+          "feature1": "Hasta 3 personas",
+          "feature2": "Tableros y listas",
+          "feature3": "Historial básico"
+        },
+        "team": {
+          "name": "Team",
+          "tagline": "Para equipos que ya van en serio.",
+          "feature1": "Personas ilimitadas",
+          "feature2": "Automatizaciones",
+          "feature3": "Informes de actividad"
+        },
+        "business": {
+          "name": "Business",
+          "tagline": "Para organizaciones con varios equipos.",
+          "feature1": "Roles y permisos",
+          "feature2": "Informes avanzados",
+          "feature3": "Soporte prioritario"
+        }
+      }
+    },
+    "faq": {
+      "label": "Preguntas",
+      "title": "Preguntas frecuentes",
+      "items": {
+        "what": {
+          "question": "¿ORBIT es un producto real?",
+          "answer": "No. ORBIT es un producto ficticio creado como ejercicio de diseño y desarrollo. No existe un servicio, una cuenta ni un cliente detrás."
+        },
+        "data": {
+          "question": "¿Qué pasa con los datos que escribo?",
+          "answer": "Nada sale de tu navegador. Los formularios preparan un resumen local y las tareas, la actividad y el equipo son datos de ejemplo."
+        },
+        "pricing": {
+          "question": "¿Los precios son reales?",
+          "answer": "No. Son cifras inventadas para demostrar el cambio entre facturación mensual y anual. No se cobra nada."
+        },
+        "team": {
+          "question": "¿Las personas del equipo existen?",
+          "answer": "No. Los nombres y las funciones son inventados para ilustrar la interfaz."
+        }
+      }
+    },
+    "contact": {
+      "label": "Contacto",
+      "title": "Pide una demostración",
+      "intro": "Un formulario de prueba para ver el recorrido completo. No contacta con nadie.",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "size": "Tamaño del equipo",
+      "sizes": {
+        "solo": "Solo yo",
+        "small": "De 2 a 10 personas",
+        "medium": "Más de 10 personas"
+      },
+      "demoNotice": "Demostración: prepara un resumen en tu navegador. No se envía, se guarda ni se crea nada.",
+      "submit": "Preparar resumen",
+      "summaryTitle": "Resumen preparado",
+      "summaryNotice": "No se ha enviado nada. Este resumen existe solo en tu navegador.",
+      "edit": "Editar"
+    },
+    "footer": {
+      "note": "ORBIT es un producto ficticio creado como ejercicio de diseño y desarrollo. No hay servicio real, clientes ni resultados comerciales, y los precios y los datos son de ejemplo.",
       "back": "Volver al caso en el portafolio"
     }
   }

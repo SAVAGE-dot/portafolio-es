@@ -14,6 +14,9 @@ type ShowcaseLoader = () => Promise<ComponentType<ShowcaseProps>>;
  */
 const loaders: Record<ExperienceSlug, ShowcaseLoader> = {
   auren: async () => (await import("./auren/auren-site")).AurenSite,
+  nora: async () => (await import("./nora/nora-site")).NoraSite,
+  voltage: async () => (await import("./voltage/voltage-site")).VoltageSite,
+  orbit: async () => (await import("./orbit/orbit-site")).OrbitSite,
 };
 
 export function loadShowcase(slug: ExperienceSlug) {

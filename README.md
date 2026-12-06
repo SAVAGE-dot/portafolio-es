@@ -1,6 +1,6 @@
 # Ernesto Silva Portfolio
 
-Portafolio profesional de Ernesto Silva, ingeniero de software full stack en Lima, Perú. La Fase 4 publica casos de estudio con hechos verificados, el índice de proyectos y una sección de servicios. La Fase 5A añade el Engineering Core en WebGL con fallback SVG. La Fase 5B añade la escena de scroll del inicio con GSAP y ScrollTrigger, el índice de capítulos y dos productos independientes. La Fase 5D.1 abre Experiencias digitales, una colección de sitios originales con identidad propia, y entrega AUREN como primera experiencia. Las transiciones de ruta y el formulario llegan después.
+Portafolio profesional de Ernesto Silva, ingeniero de software full stack en Lima, Perú. La Fase 4 publica casos de estudio con hechos verificados, el índice de proyectos y una sección de servicios. La Fase 5A añade el Engineering Core en WebGL con fallback SVG. La Fase 5B añade la escena de scroll del inicio con GSAP y ScrollTrigger, el índice de capítulos y dos productos independientes. La Fase 5D.1 abre Experiencias digitales, una colección de sitios originales con identidad propia, y entrega AUREN como primera experiencia. La Fase 5D.2 añade NŌRA, VOLTAGE y ORBIT, tres sitios funcionales con identidad propia. Las transiciones de ruta y el formulario llegan después.
 
 ## Requisitos
 

@@ -100,14 +100,14 @@ export function ExperienceGallery() {
           {t("filters.empty")}
         </p>
       ) : (
-        <ul className="grid gap-6">
+        <ul className="grid gap-6 lg:grid-cols-2">
           {visible.map((experience) => (
             <li key={experience.slug}>
               <article
                 data-experience={experience.slug}
-                className="flex h-full flex-col border border-border bg-background lg:flex-row"
+                className="flex h-full flex-col border border-border bg-background"
               >
-                <div className="aspect-[4/3] w-full overflow-hidden border-b border-border bg-surface lg:aspect-auto lg:min-h-[28rem] lg:w-[42%] lg:shrink-0 lg:border-r lg:border-b-0">
+                <div className="aspect-[4/3] w-full overflow-hidden border-b border-border bg-surface">
                   <ExperienceThumbnail
                     slug={experience.slug}
                     className="block size-full"

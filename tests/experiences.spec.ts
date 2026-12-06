@@ -7,15 +7,14 @@ const locales = [
   ["en", en],
 ] as const;
 
-const plannedBrands = [
-  "NŌRA",
-  "VOLTAGE",
-  "ORBIT",
-  "TERRAVIVA",
-  "MAISON 27",
-  "KINETIC",
-  "OASIS",
-];
+const builtBrands = [
+  { slug: "auren", brand: "AUREN" },
+  { slug: "nora", brand: "NŌRA" },
+  { slug: "voltage", brand: "VOLTAGE" },
+  { slug: "orbit", brand: "ORBIT" },
+] as const;
+
+const plannedBrands = ["TERRAVIVA", "MAISON 27", "KINETIC", "OASIS"];
 
 function keys(value: object, prefix = ""): string[] {
   return Object.entries(value).flatMap(([key, child]) =>
@@ -25,12 +24,15 @@ function keys(value: object, prefix = ""): string[] {
   );
 }
 
-test("Experiences and Auren messages have the same keys in both languages", () => {
+test("Experiences and every showcase namespace have the same keys in both languages", () => {
   expect(keys(es.Experiences).sort()).toEqual(keys(en.Experiences).sort());
   expect(keys(es.Auren).sort()).toEqual(keys(en.Auren).sort());
+  expect(keys(es.Nora).sort()).toEqual(keys(en.Nora).sort());
+  expect(keys(es.Voltage).sort()).toEqual(keys(en.Voltage).sort());
+  expect(keys(es.Orbit).sort()).toEqual(keys(en.Orbit).sort());
 });
 
-test("gallery lists only the built experience, with working links, in both languages", async ({
+test("gallery lists only the built experiences, with working links, in both languages", async ({
   page,
   request,
 }) => {
@@ -45,29 +47,35 @@ test("gallery lists only the built experience, with working links, in both langu
     await expect(page.getByText(messages.Experiences.scope)).toBeVisible();
 
     const cards = page.locator("[data-experience]");
-    await expect(cards).toHaveCount(1);
-    const card = cards.first();
-    await expect(
-      card.getByRole("heading", { level: 2, name: "AUREN" }),
-    ).toBeVisible();
-    await expect(
-      card.getByText(messages.Experiences.items.auren.artDirection),
-    ).toBeVisible();
-    await expect(card.getByText("CSS Modules", { exact: true })).toBeVisible();
+    await expect(cards).toHaveCount(builtBrands.length);
+
+    for (const { slug, brand } of builtBrands) {
+      const card = page.locator(`[data-experience="${slug}"]`);
+      await expect(
+        card.getByRole("heading", { level: 2, name: brand }),
+      ).toBeVisible();
+      await expect(
+        card.getByText(messages.Experiences.items[slug].artDirection),
+      ).toBeVisible();
+      await expect(
+        card.getByText("CSS Modules", { exact: true }),
+      ).toBeVisible();
+      await expect(
+        card.getByRole("link", {
+          name: new RegExp(messages.Experiences.card.viewProject),
+        }),
+      ).toHaveAttribute("href", `/${locale}/experiences/${slug}`);
+      await expect(
+        card.getByRole("link", {
+          name: new RegExp(messages.Experiences.card.openSite),
+        }),
+      ).toHaveAttribute("href", `/${locale}/showcase/${slug}`);
+    }
 
     const body = await page.locator("main").innerText();
     for (const brand of plannedBrands) {
       expect(body).not.toContain(brand);
     }
-
-    const view = card.getByRole("link", {
-      name: new RegExp(messages.Experiences.card.viewProject),
-    });
-    const site = card.getByRole("link", {
-      name: new RegExp(messages.Experiences.card.openSite),
-    });
-    await expect(view).toHaveAttribute("href", `/${locale}/experiences/auren`);
-    await expect(site).toHaveAttribute("href", `/${locale}/showcase/auren`);
 
     for (const link of await page.locator("main a[href^='/']").all()) {
       const href = await link.getAttribute("href");
@@ -104,8 +112,8 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   const styles = page.getByRole("group", {
     name: es.Experiences.filters.styleLabel,
   });
-  await expect(industries.getByRole("button")).toHaveCount(2);
-  await expect(styles.getByRole("button")).toHaveCount(2);
+  await expect(industries.getByRole("button")).toHaveCount(5);
+  await expect(styles.getByRole("button")).toHaveCount(6);
 
   const all = industries.getByRole("button", {
     name: es.Experiences.filters.allIndustries,
@@ -119,6 +127,7 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   await expect(architecture).toHaveAttribute("aria-pressed", "true");
   await expect(all).toHaveAttribute("aria-pressed", "false");
   await expect(page.locator("[data-experience]")).toHaveCount(1);
+  await expect(page.locator("[data-experience='auren']")).toBeVisible();
 
   const editorial = styles.getByRole("button", {
     name: es.Experiences.styles.editorial,
@@ -126,6 +135,24 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   await editorial.click();
   await expect(editorial).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator("[data-experience]")).toHaveCount(1);
+
+  await industries
+    .getByRole("button", { name: es.Experiences.filters.allIndustries })
+    .click();
+  await styles
+    .getByRole("button", { name: es.Experiences.styles.cinematic })
+    .click();
+  await expect(page.locator("[data-experience]")).toHaveCount(1);
+  await expect(page.locator("[data-experience='voltage']")).toBeVisible();
+
+  await styles
+    .getByRole("button", { name: es.Experiences.filters.allStyles })
+    .click();
+  await industries
+    .getByRole("button", { name: es.Experiences.industries.saas })
+    .click();
+  await expect(page.locator("[data-experience]")).toHaveCount(1);
+  await expect(page.locator("[data-experience='orbit']")).toBeVisible();
 });
 
 test("navigation links the collection without disturbing existing items", async ({

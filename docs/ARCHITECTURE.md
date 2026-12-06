@@ -125,6 +125,15 @@ Categoría de estudios independientes de diseño y desarrollo web. Las marcas, l
 
 **AUREN.** Todo el arte es SVG original. `AurenMotion` revela por `IntersectionObserver` solo lo que está bajo el pliegue, nada con movimiento reducido, y el foco revela lo que contiene. La composición del hero se desplaza con `animation-timeline: scroll()` bajo `@supports`. El menú se pliega solo cuando hay JavaScript (`useSyncExternalStore`), así los enlaces nunca desaparecen. El taller de luz es una vista del estado: hora y material cambian el cielo, la sombra y el color del mismo SVG. El formulario valida y arma un resumen local; no hay `fetch` ni envío.
 
+**Fase 5D.2: NŌRA, VOLTAGE y ORBIT.** Mismo patrón que AUREN, cada uno en `src/showcases/<slug>/` con su `*.module.css`, fuentes `next/font` en la raíz de la marca, contenido tipado (`*-content.ts`), arte SVG y un componente de servidor `*-site.tsx`. Solo lo interactivo es `"use client"`.
+
+- `src/showcases/shared/` reúne tres mecanismos sin estilo: `ShowcaseReveal` (aparición progresiva solo bajo el pliegue, nada con movimiento reducido o sin JavaScript), `useCollapsibleNav` (menú que solo se pliega con JavaScript, con Escape y retorno del foco) y `useHydrated`.
+- **Sin WebGL.** Ninguna de las tres lo justifica. VOLTAGE dibuja el flujo de aire en Canvas 2D: pausa fuera de pantalla y con la pestaña oculta, y muestra un fotograma estático con movimiento reducido. El resto es SVG y CSS. El efecto de relleno del texto en NŌRA y la barra de progreso de capítulos en VOLTAGE usan `animation-timeline` solo bajo `@supports` y `prefers-reduced-motion: no-preference`.
+- **NŌRA.** El cuestionario (`buildRoutine`), el estante filtrable con tamaño y la bandeja comparten estado en un único componente de cliente que recibe como `children` la sección de ingredientes. Las pestañas siguen el patrón ARIA con flechas, Inicio y Fin.
+- **VOLTAGE.** `estimateCharge` es una función pura con potencia constante y eficiencia fija; está probada. Configurador y carga son vistas de estado, y los controles deslizantes mantienen una separación mínima del 5 %.
+- **ORBIT.** La paleta de comandos usa `<dialog>` nativo con `combobox` y `listbox`, y se conecta con la facturación mediante un `CustomEvent`. Las preguntas frecuentes son `<details name>`, un acordeón exclusivo sin JavaScript.
+- Los formularios arman un resumen local y no hacen peticiones de escritura; las pruebas lo comprueban.
+
 **Categorías.** `portfolioCategories` registra las cuatro categorías del portafolio. Se muestran como una barra en `/experiences` y enlazan a la sección correspondiente de `/projects`; los filtros de `/projects` siguen siendo los tres tipos anteriores.
 
 ## Menú móvil

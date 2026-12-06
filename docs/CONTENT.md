@@ -172,7 +172,11 @@ Colección de estudios independientes de diseño y desarrollo web. Las marcas, l
 - Los proyectos de AUREN son conceptuales y se rotulan así. La ilustración del taller de luz se declara esquemática, no un cálculo solar.
 - El formulario de demostración valida y arma un resumen local. Dice de forma explícita que no envía ni guarda nada. No simula envíos, pagos ni reservas.
 - Todo el arte es SVG original. No hay imágenes de stock ni capturas.
-- Solo se muestra lo publicado. Las otras siete marcas previstas están en `experienceRoadmap` y no aparecen en la interfaz.
+- NŌRA (cosmética), VOLTAGE (automotriz) y ORBIT (SaaS) siguen las mismas reglas, y sus espacios de mensajes son `Nora`, `Voltage` y `Orbit`.
+  - NŌRA no tiene precios ni compra, y no promete efectos sobre la piel. El cuestionario sugiere una rutina de ejemplo y la bandeja es una lista local.
+  - Las cifras de VOLTAGE (autonomía, potencia, tiempos de carga) se rotulan como ilustrativas; no son datos de un vehículo real. El formulario de interés no reserva nada.
+  - Los planes, precios y personas de ORBIT son datos de ejemplo. Elegir un plan solo lo marca; no hay cuentas, pagos ni envío.
+- Solo se muestra lo publicado. Las otras cuatro marcas previstas (TERRAVIVA, MAISON 27, KINETIC y OASIS) están en `experienceRoadmap` y no aparecen en la interfaz.
 - La categoría «Ingeniería y modernización» de la barra de categorías enlaza al caso `legacy-modernization`. Las cuatro categorías no sustituyen los tres tipos de `/projects`.
 
 ## Restricciones de publicación

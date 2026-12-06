@@ -165,6 +165,14 @@ La galería y el caso creativo usan el sistema del portafolio. Los sitios funcio
 
 AUREN usa papel `#EFEBE3`, tinta `#16140F`, travertino `#CBBFA9`, terracota `#9A4524` como único acento y pino `#2F3A33`. Titulares en Instrument Serif y texto en Hanken Grotesk, cargados con `next/font` solo en su ruta. Los pares de texto principales superan 4.5:1. El foco es visible, los objetivos táctiles miden 44 px y el movimiento se desactiva con `prefers-reduced-motion`.
 
+NŌRA (cosmética, minimalista): porcelana `#F7F3EE`, rubor `#E8CFC6`, salvia `#B9C7B0`, arena `#D9CBB8`, corteza `#4A3F38` y acento `#8A5A4D`. Jost y Cormorant Garamond cursiva. Cabecera centrada, hero en arco, mucho aire, estante, cuestionario y bandeja, e ingredientes en pestañas verticales.
+
+VOLTAGE (automotriz, futurista cinematográfico): obsidiana `#08090C`, grafito `#12151B`, escarcha `#E8ECF2`, voltio `#C8FF2E` y brasa `#FF5A1F`. Oxanium y Barlow. Interfaz tipo HUD con esquinas cortadas, palabra gigante en contorno, líneas de flujo de aire en Canvas 2D, capítulos horizontales, configurador y simulador de carga.
+
+ORBIT (SaaS, bento moderno): nube `#F4F5FA`, medianoche `#14163A`, iris `#5B5BF0`, menta `#7AE2C4` y albaricoque `#FFB38A`. Bricolage Grotesque y DM Sans. Cabecera flotante en píldora, espacio de trabajo interactivo, bento de funciones, paleta de comandos (Ctrl/Cmd+K), interruptor de facturación y preguntas frecuentes.
+
+Los tres comparten solo mecanismos (CSS Modules, resets con `:where`, `src/showcases/shared/`), no apariencia. El foco es visible y el movimiento se desactiva con `prefers-reduced-motion`. Las animaciones por scroll usan `animation-timeline` bajo `@supports`.
+
 Una marca nueva parte de su identidad, no de una plantilla con otros colores.
 
 ## Responsive

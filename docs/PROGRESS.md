@@ -1,6 +1,45 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.1, después de las comprobaciones locales. La Fase 5 no está completa: 5C, 5D.2, 5D.3 y 5D.4 siguen pendientes.
+Actualizado al cerrar la Fase 5D.2, después de las comprobaciones locales. La Fase 5 no está completa: 5C, 5D.3 y 5D.4 siguen pendientes.
+
+## Fase 5D.2 — NŌRA, VOLTAGE y ORBIT
+
+Se partió de 5D.1 sin instalar dependencias. Engineering Core, portafolio y AUREN no cambiaron de apariencia.
+
+- **Tres sitios funcionales** en ES y EN, cada uno con su identidad, fuentes, paleta, composición y CSS Modules, sin reutilizar la estructura de AUREN:
+  - **NŌRA** (cosmética, minimalista): cabecera centrada, hero en arco, cuestionario que sugiere una rutina, estante con filtro y tamaño, bandeja local e ingredientes en pestañas ARIA.
+  - **VOLTAGE** (automotriz, cinematográfico): HUD oscuro, flujo de aire en Canvas 2D, capítulos horizontales, configurador (acabado, llantas, luces) y simulador de carga con `estimateCharge`.
+  - **ORBIT** (SaaS, bento): cabecera en píldora, espacio de trabajo interactivo, bento de funciones, paleta de comandos con `<dialog>`, facturación mensual/anual y preguntas frecuentes con `<details name>`.
+- **Decisión: sin WebGL.** No se justificó en ninguna de las tres; VOLTAGE usa Canvas 2D.
+- **Compartido** en `src/showcases/shared/`: `ShowcaseReveal`, `useCollapsibleNav`, `useHydrated`.
+- **Registro.** `experiences` tiene ahora cuatro entradas; el registro de cargadores y la miniatura exhaustiva incluyen las tres marcas. La galería pasó a rejilla de dos columnas con tarjetas verticales. Quedan previstas solo TERRAVIVA, MAISON 27, KINETIC y OASIS.
+- **Mensajes.** Espacios `Nora`, `Voltage` y `Orbit`, `Experiences.items` y 15 nombres de paleta nuevos. 1028 claves en ES y 1028 en EN, con paridad comprobada.
+- **Honestidad.** Marcas ficticias declaradas en franja, pie y caso; los formularios dicen que no envían nada y las pruebas comprueban que no hay peticiones de escritura; sin precios reales en NŌRA, cifras de VOLTAGE rotuladas como ilustrativas y datos de ORBIT como ejemplo.
+
+### Comprobaciones de la Fase 5D.2
+
+- `pnpm typecheck`: correcto.
+- `pnpm lint`: 0 errores. Única advertencia: la previa de `qa/capture-phase4.mjs`, fuera de Git.
+- `pnpm format:check`: correcto.
+- `pnpm build`: correcto, con 49 páginas estáticas (37 anteriores más caso y sitio de tres marcas en ES y EN).
+- `pnpm test:e2e`: 137 de 137 correctas contra el build de producción. Las 99 anteriores siguen pasando.
+- `tests/showcases.spec.ts`, 38 pruebas nuevas:
+  - ocho por marca: metadatos, `hreflang` y franja de demostración; aislamiento (fuente, fondo, sin elementos del portafolio) y que el portafolio no carga sus fuentes; menú móvil sin desbordamiento; sin JavaScript; movimiento reducido; cambio de idioma; caso creativo;
+  - NŌRA (3): cuestionario, rutina y bandeja; filtro y tamaño del estante; pestañas con teclado;
+  - VOLTAGE (6): `estimateCharge`, canvas, capítulos, configurador, carga y formulario;
+  - ORBIT (5): espacio de trabajo, paleta, facturación y plan marcado, preguntas frecuentes sin JavaScript y contacto.
+- `tests/experiences.spec.ts` se actualizó para cuatro tarjetas, los nuevos filtros y la paridad de claves.
+- Capturas en `qa/phase-5d2/` (fuera de Git): galería, pliegue, página completa, secciones y estados (rutina, bandeja, configurador, carga, paleta, facturación, casos y menús móviles) en escritorio 1440×900 y móvil 390×844, en ES y EN. Sin desbordamiento horizontal en ninguna.
+- Una prueba previa de `motion.spec.ts` falló una vez por carga y pasó al repetirla; en la ejecución completa final todo pasó.
+
+### Límites conocidos de la Fase 5D.2
+
+- Las pestañas de ingredientes de NŌRA necesitan JavaScript para cambiar; antes de la hidratación se ven todos los paneles.
+- Los efectos por scroll en CSS solo se ven en navegadores con `animation-timeline`; en los demás el contenido queda estático y completo.
+- En móvil la paleta de ORBIT se abre con un botón; Ctrl/Cmd+K es solo para teclado.
+- La carga de VOLTAGE es una estimación de potencia constante, no una curva real de batería.
+- No se midieron Lighthouse ni Core Web Vitals (Fase 7).
+- Sin publicar ni desplegar.
 
 ## Fase 5D.1 — Experiencias digitales y AUREN
 

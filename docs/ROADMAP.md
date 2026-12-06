@@ -50,7 +50,7 @@ Línea nueva: una colección de sitios y landing pages originales para distintas
 Las cuatro categorías del portafolio son soluciones empresariales, productos independientes, experiencias digitales e ingeniería y modernización. La meta a largo plazo son 30 experiencias. La primera colección tiene ocho y solo se publica lo terminado.
 
 - **5D.1 — Infraestructura y AUREN.** Entregada localmente, sin publicar. Layouts raíz independientes, registro tipado, galería con filtros por industria y estilo, caso creativo, navegación y AUREN (arquitectura, editorial contemporáneo) como primera experiencia funcional.
-- **5D.2 — Primeras marcas.** Pendiente de autorización. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
+- **5D.2 — Primeras marcas.** Entregada localmente, sin publicar. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
 - **5D.3 — Segunda tanda.** Pendiente de autorización. TERRAVIVA (agricultura, orgánico contemporáneo), MAISON 27 (gastronomía, editorial de lujo), KINETIC (agencia creativa, neobrutalismo) y OASIS (hotelería, cinematográfico premium).
 - **5D.4 — Pulido y ampliación.** Pendiente de autorización. Auditoría de accesibilidad y rendimiento por experiencia, ajustes de la galería y las experiencias siguientes hasta la meta.
 

@@ -604,7 +604,22 @@
       "ink": "Ink",
       "travertine": "Travertine",
       "terracotta": "Terracotta",
-      "pine": "Pine"
+      "pine": "Pine",
+      "porcelain": "Porcelain",
+      "blush": "Blush",
+      "sage": "Sage",
+      "sand": "Sand",
+      "bark": "Bark",
+      "obsidian": "Obsidian",
+      "graphite": "Graphite",
+      "frost": "Frost",
+      "volt": "Volt",
+      "ember": "Ember",
+      "cloud": "Cloud",
+      "midnight": "Midnight",
+      "iris": "Iris",
+      "mint": "Mint",
+      "apricot": "Apricot"
     },
     "card": {
       "industry": "Industry",
@@ -668,6 +683,96 @@
           "motion": "Progressive section reveal and a subtle drift of the main composition. With reduced motion everything is off and the content never depends on animation.",
           "performance": "No animation library and no bitmap images: all artwork is SVG. The fonts and the stylesheet load only on this route.",
           "seo": "Its own metadata and language alternates, full content in Spanish and English, and a continuous heading structure."
+        }
+      },
+      "nora": {
+        "tagline": "Minimalist skincare, told calmly",
+        "description": "Minimalist cosmetics site with a ritual finder, a filterable shelf, explorable ingredients and a demo tray.",
+        "brief": "A design exercise for an imaginary cosmetics brand. The challenge: convey calm and clarity with very few elements, without relying on claims or a simulated shop, and with interactions that help people decide instead of overwhelming them.",
+        "artDirection": "Porcelain, blush and sage with a single light geometric typeface and an italic serif accent. Centered header, arch shapes, plenty of air and slow movement. AUREN's editorial grid is deliberately avoided.",
+        "interactions": {
+          "first": {
+            "title": "Ritual finder",
+            "body": "Three questions lead to an ordered routine for the time of day. It is a sensory guide and says so clearly."
+          },
+          "second": {
+            "title": "Filterable shelf",
+            "body": "A step filter, a detail view for each piece and a size selector that carries over to the tray."
+          },
+          "third": {
+            "title": "Explorable ingredients",
+            "body": "Tabs with keyboard navigation and an original illustration for each material."
+          },
+          "fourth": {
+            "title": "Demo tray",
+            "body": "Add, remove and empty pieces with a floating counter. It explains that there is no purchase, pricing or data sent."
+          }
+        },
+        "quality": {
+          "accessibility": "Labelled option groups, visible focus, 44-pixel touch targets, keyboard tabs and focus that follows each question.",
+          "motion": "Text that fills in as you scroll and a composition with a gentle drift, both only when the browser supports it and motion is not reduced.",
+          "performance": "All artwork is SVG and there are no animation libraries. Each tool keeps its state in the browser and fonts only load on this route.",
+          "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
+        }
+      },
+      "voltage": {
+        "tagline": "An electric concept, told with tension and clarity",
+        "description": "Cinematic electric-automotive site with canvas airflow, horizontal chapters, a configurator and a charge simulator.",
+        "brief": "A design exercise for an imaginary electric coupé. The challenge: convey speed and technical precision without the open-road cliché, with interactions that explain the product and figures clearly marked as illustrative.",
+        "artDirection": "Obsidian and graphite with a single electric accent. Angular type, cut corners and an instrument-panel header. A dark, cinematic, horizontal composition, set against NŌRA's air and calm and AUREN's editorial grid.",
+        "interactions": {
+          "first": {
+            "title": "Canvas airflow",
+            "body": "Streamlines that wrap over the car's roof. They pause off screen and hold still under reduced motion."
+          },
+          "second": {
+            "title": "Horizontal chapters",
+            "body": "A snapping scroll region with arrows, keyboard support and a progress bar tied to scrolling."
+          },
+          "third": {
+            "title": "V-One configurator",
+            "body": "Finish, wheels and lights that change the illustration and the summary instantly."
+          },
+          "fourth": {
+            "title": "Charge simulator",
+            "body": "Charge ranges and charger type with a clear calculation and visible assumptions. The figures are fictional and it says so."
+          }
+        },
+        "quality": {
+          "accessibility": "Labelled controls, visible focus, 44-pixel touch targets, a keyboard-reachable scroll region and results announced through live regions.",
+          "motion": "Canvas, wheels and the headline drift only when motion is not reduced. Under reduced motion the flow is drawn once and nothing animates.",
+          "performance": "2D canvas instead of WebGL: it is a few hundred line segments, so a 3D scene is not justified. It pauses off screen and in hidden tabs. Artwork is SVG.",
+          "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
+        }
+      },
+      "orbit": {
+        "tagline": "A bento-style SaaS, alive from the first glance",
+        "description": "SaaS product site with an interactive workspace, a command palette, pricing with a billing switch and a FAQ.",
+        "brief": "A design exercise for an imaginary SaaS product. The challenge: let the interface be the value proposition, with pieces you can really use from the landing page, and with prices and data clearly marked as demo.",
+        "artDirection": "A bento language: rounded tiles, soft depth and friendly color (iris, mint and apricot over cloud and midnight). A floating pill header and a modular layout, distinct from NŌRA's air, VOLTAGE's dark panel and AUREN's editorial grid.",
+        "interactions": {
+          "first": {
+            "title": "Living workspace",
+            "body": "Tasks with a progress ring, a chart with a period switch and a team filter, all on sample data."
+          },
+          "second": {
+            "title": "Command palette",
+            "body": "Opens with Ctrl or Cmd plus K in a modal dialog, with filtering, arrow keys, Enter and Escape."
+          },
+          "third": {
+            "title": "Pricing with billing",
+            "body": "An accessible switch between monthly and annual, and plan selection that creates nothing."
+          },
+          "fourth": {
+            "title": "Tiles with a spotlight",
+            "body": "A soft glow follows the cursor over the features, and the FAQ folds without JavaScript."
+          }
+        },
+        "quality": {
+          "accessibility": "Native modal dialog with a combobox pattern, a switch with the switch role, details for the FAQ, visible focus and 44-pixel touch targets.",
+          "motion": "Staggered tile entrance, cursor glow and an orbit only when motion is allowed. Under reduced motion nothing animates.",
+          "performance": "No animation libraries and no bitmap images. Artwork is SVG and the chart is drawn with CSS. Only interactive parts ship JavaScript.",
+          "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
         }
       }
     },
@@ -852,6 +957,537 @@
     },
     "footer": {
       "note": "AUREN is a fictional brand created as an independent web design and development study. It does not represent a client or a real studio.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Nora": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: NŌRA is a fictional brand created for this portfolio. There is no shop and no orders.",
+      "back": "See the case in the portfolio"
+    },
+    "nav": {
+      "label": "NŌRA sections",
+      "language": "Language",
+      "home": "NŌRA, go to top",
+      "open": "Open menu",
+      "close": "Close menu",
+      "ritual": "Ritual",
+      "shelf": "Shelf",
+      "ingredients": "Ingredients",
+      "tray": "Tray"
+    },
+    "hero": {
+      "kicker": "Skincare · fictional collection",
+      "title": "A <em>quieter</em> routine",
+      "lede": "Few steps, clear textures, nothing extra. An imaginary brand to explore what a calm cosmetics website can feel like.",
+      "ctaRitual": "Find my ritual",
+      "ctaShelf": "See the shelf",
+      "caption": "Original illustration"
+    },
+    "statement": {
+      "label": "Principle",
+      "text": "Caring for your skin can be a short, orderly and silent gesture."
+    },
+    "ritual": {
+      "label": "Ritual finder",
+      "title": "Three questions, one routine",
+      "intro": "Answer with how you feel today. The result is a guide to order and texture, not advice for your skin.",
+      "progress": "Question {current} of {total}",
+      "questions": {
+        "skin": "How does your skin feel at the end of the day?",
+        "focus": "What would you like to prioritize?",
+        "moment": "Which moment is the routine for?"
+      },
+      "options": {
+        "dry": {
+          "name": "Tight",
+          "hint": "Asks for more enveloping textures"
+        },
+        "balanced": {
+          "name": "Balanced",
+          "hint": "Neither tight nor shiny"
+        },
+        "oily": {
+          "name": "Shiny",
+          "hint": "Prefers lighter textures"
+        },
+        "hydration": {
+          "name": "Freshness",
+          "hint": "Light, watery layers"
+        },
+        "calm": {
+          "name": "Calm",
+          "hint": "Soft, unhurried textures"
+        },
+        "glow": {
+          "name": "Luminosity",
+          "hint": "Fresh, even finish"
+        },
+        "morning": {
+          "name": "Morning",
+          "hint": "Three steps, no delay"
+        },
+        "night": {
+          "name": "Night",
+          "hint": "One more step, slowly"
+        }
+      },
+      "back": "Back",
+      "next": "Next",
+      "seeRoutine": "See my ritual",
+      "result": {
+        "title": {
+          "morning": "Your morning ritual",
+          "night": "Your night ritual"
+        },
+        "intro": "A suggested order to try at your own pace. Take it to the tray or change it on the shelf.",
+        "addAll": "Add to the tray",
+        "restart": "Start over"
+      },
+      "disclaimer": "This is a sensory demo: it does not replace a professional's opinion and makes no promise about your skin."
+    },
+    "steps": {
+      "cleanse": "Cleanse",
+      "prep": "Prepare",
+      "treat": "Treat",
+      "seal": "Seal"
+    },
+    "shelf": {
+      "label": "Shelf",
+      "title": "Seven pieces, four steps",
+      "intro": "Filter by step, pick a size and add to your tray whatever you would like to try.",
+      "filterLabel": "Filter by step",
+      "all": "All",
+      "selected": "Selected",
+      "texture": "Texture",
+      "sizeLabel": "Size",
+      "size": "{ml} ml",
+      "add": "Add to the tray",
+      "remove": "Remove from the tray"
+    },
+    "products": {
+      "alba": {
+        "name": "Alba",
+        "texture": "Creamy gel, soft foam",
+        "note": "A short cleanse that rinses off without a heavy feel."
+      },
+      "brote": {
+        "name": "Brote",
+        "texture": "Fresh, clear gel",
+        "note": "Designed as a light cleanse for those who prefer watery textures."
+      },
+      "rocio": {
+        "name": "Rocío",
+        "texture": "Fine mist",
+        "note": "A mist for the preparation step, before the layers that follow."
+      },
+      "luna": {
+        "name": "Luna",
+        "texture": "Light serum, luminous finish",
+        "note": "Silky drops for anyone after a fresh-looking finish."
+      },
+      "sereno": {
+        "name": "Sereno",
+        "texture": "Soft serum, never sticky",
+        "note": "A quiet layer for the days you would rather feel less."
+      },
+      "nube": {
+        "name": "Nube",
+        "texture": "Airy cream in a jar",
+        "note": "An enveloping texture to close the routine with a comfortable gesture."
+      },
+      "velo": {
+        "name": "Velo",
+        "texture": "Light emulsion",
+        "note": "A fine-textured finish for a routine with few layers."
+      }
+    },
+    "ingredients": {
+      "label": "Ingredients",
+      "title": "Five materials, told calmly",
+      "intro": "An exploration of the textures and sensations that inspire the collection. It is an editorial illustration for a fictional brand.",
+      "tablist": "Collection ingredients",
+      "origin": "Inspiration",
+      "items": {
+        "white-tea": {
+          "name": "White tea",
+          "body": "Young, delicate leaves that give the collection its faint scent.",
+          "feel": "Feel: light, green and clear."
+        },
+        "rice-water": {
+          "name": "Rice water",
+          "body": "A traditional nod to the softness of the cloudy water left from rinsing rice.",
+          "feel": "Feel: milky, soft and fresh."
+        },
+        "camellia": {
+          "name": "Camellia",
+          "body": "A sober flower that inspires the rounded shapes of the packaging.",
+          "feel": "Feel: silky and even."
+        },
+        "oat": {
+          "name": "Oat",
+          "body": "An everyday grain that stands for the brand's idea of calm.",
+          "feel": "Feel: creamy and enveloping."
+        },
+        "kaolin": {
+          "name": "Kaolin",
+          "body": "A pale clay that inspires the sand and porcelain tones.",
+          "feel": "Feel: matte and clean."
+        }
+      }
+    },
+    "tray": {
+      "label": "Tray",
+      "title": "Your ritual tray",
+      "intro": "What you have picked gathers here. It is a list to try out the flow of the site.",
+      "empty": "Your tray is empty. Add pieces from the finder or the shelf.",
+      "remove": "Remove",
+      "clear": "Empty the tray",
+      "pill": "My tray · {count, plural, one {# piece} other {# pieces}}",
+      "note": "Demo: NŌRA does not sell products. There are no prices, orders or payments, and nothing is saved or sent."
+    },
+    "footer": {
+      "note": "NŌRA is a fictional brand created as a design and development exercise. There is no real client, product for sale or commercial result.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Voltage": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: VOLTAGE and the V-One are a fictional brand and concept. There is no vehicle, no reservations and no orders.",
+      "back": "See the case in the portfolio"
+    },
+    "nav": {
+      "label": "VOLTAGE sections",
+      "language": "Language",
+      "home": "VOLTAGE, go to top",
+      "open": "Open menu",
+      "close": "Close menu",
+      "chapters": "Chapters",
+      "configure": "Configurator",
+      "charge": "Charging",
+      "interest": "Interest"
+    },
+    "hero": {
+      "kicker": "V-One · fictional concept",
+      "title": "Electricity with <em>character</em>",
+      "lede": "An imaginary electric coupé to explore how an engineering product is told on the web: with speed, tension and clarity.",
+      "ctaConfigure": "Configure the V-One",
+      "ctaCharge": "Simulate a charge",
+      "statsLabel": "Illustrative concept figures",
+      "note": "Every figure is illustrative: it belongs to a fictional concept and is neither a measurement nor a certified value."
+    },
+    "chapters": {
+      "label": "Chapters",
+      "title": "Four ideas, one car",
+      "intro": "Move through the concept side to side. Each chapter sums up a design decision with an illustrative figure.",
+      "hint": "Swipe or use the arrows",
+      "previous": "Previous chapter",
+      "next": "Next chapter",
+      "items": {
+        "aero": {
+          "kicker": "Drag coefficient",
+          "title": "Air as a material",
+          "body": "A continuous roofline and a closed underbody so air flows without turbulence you can hear."
+        },
+        "power": {
+          "kicker": "Power",
+          "title": "Instant response",
+          "body": "An electric motor delivers torque from the first instant. The figure is illustrative, not a certified output."
+        },
+        "cabin": {
+          "kicker": "Cabin noise",
+          "title": "Silence on purpose",
+          "body": "A cabin designed so the journey is barely heard and the conversation is."
+        },
+        "range": {
+          "kicker": "Range",
+          "title": "Distance without anxiety",
+          "body": "A large battery and contained consumption. The range shown is illustrative and feeds the charge simulator."
+        }
+      }
+    },
+    "configure": {
+      "label": "Configurator",
+      "title": "Shape your V-One",
+      "intro": "Pick a finish, wheels and lighting. The summary updates instantly.",
+      "finishLegend": "Finish",
+      "wheelLegend": "Wheels",
+      "finishes": {
+        "onyx": "Onyx",
+        "arctic": "Arctic",
+        "ember": "Ember",
+        "cobalt": "Cobalt"
+      },
+      "wheels": {
+        "aero": {
+          "name": "Aero",
+          "hint": "Closed, smoother"
+        },
+        "turbine": {
+          "name": "Turbine",
+          "hint": "Open spokes"
+        }
+      },
+      "lightsOn": "Turn lights on",
+      "lightsOff": "Turn lights off",
+      "summary": {
+        "finish": "Finish",
+        "wheels": "Wheels",
+        "range": "Range",
+        "illustrative": "(illustrative)"
+      },
+      "note": "This is a demo configurator. There is no price, order or reservation, and nothing is saved."
+    },
+    "charge": {
+      "label": "Charging",
+      "title": "Charge simulator",
+      "intro": "Move the sliders and pick a charger type. The time changes with the power.",
+      "from": "From",
+      "to": "To",
+      "chargerLegend": "Charger",
+      "chargers": {
+        "home": "Home",
+        "fast": "Fast",
+        "ultra": "Ultra-fast"
+      },
+      "resultLabel": "Estimated time",
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutesOnly": "{minutes} min",
+      "energy": "Energy added",
+      "gained": "Range added",
+      "assumptions": "Illustrative simulation with fictional numbers: a 100 kWh battery, 90% efficiency and constant power. It does not reflect a real charge curve."
+    },
+    "interest": {
+      "label": "Interest",
+      "title": "Put your name on the list",
+      "intro": "A demo form to try the flow. It reserves nothing and commits no one.",
+      "name": "Name",
+      "email": "Email",
+      "topic": "I am interested in",
+      "topics": {
+        "updates": "Concept updates",
+        "preview": "A presentation",
+        "press": "Press material"
+      },
+      "demoNotice": "Demo: it prepares a summary in your browser. Nothing is sent, saved or reserved.",
+      "submit": "Prepare summary",
+      "summaryTitle": "Summary prepared",
+      "summaryNotice": "Nothing has been sent. This summary exists only in your browser.",
+      "edit": "Edit"
+    },
+    "footer": {
+      "note": "VOLTAGE is a fictional brand and the V-One an invented concept for a design and development exercise. There is no real vehicle, client or commercial result, and every figure is illustrative.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Orbit": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: ORBIT is a fictional product created for this portfolio. There are no accounts, charges or customers.",
+      "back": "See the case in the portfolio"
+    },
+    "nav": {
+      "label": "ORBIT sections",
+      "language": "Language",
+      "home": "ORBIT, go to top",
+      "open": "Open menu",
+      "close": "Close menu",
+      "features": "Features",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "palette": {
+      "open": "Search",
+      "label": "Command palette",
+      "search": "Search for a command",
+      "placeholder": "Type to filter…",
+      "results": "Commands",
+      "empty": "No command matches your search.",
+      "hint": "↑ ↓ to move · Enter to run · Esc to close",
+      "commands": {
+        "features": "Go to features",
+        "pricing": "Go to pricing",
+        "faq": "Go to FAQ",
+        "contact": "Go to contact",
+        "monthly": "Show monthly pricing",
+        "annual": "Show annual pricing"
+      },
+      "kinds": {
+        "go": "Navigate",
+        "billing": "Billing"
+      }
+    },
+    "hero": {
+      "kicker": "Fictional product · demo",
+      "title": "Team work, <em>in orbit</em>",
+      "lede": "Plan, automate and measure in a single space. An imaginary product to explore how a SaaS with a living interface is introduced from the very first glance.",
+      "ctaPricing": "See pricing",
+      "ctaFeatures": "Explore features"
+    },
+    "workspace": {
+      "tasks": {
+        "title": "Launch",
+        "status": "{done} of {total} tasks completed",
+        "items": {
+          "brief": "Write the brief",
+          "review": "Review the design",
+          "launch": "Prepare the launch",
+          "retro": "Run the retrospective"
+        }
+      },
+      "activity": {
+        "title": "Activity",
+        "rangeLabel": "Period",
+        "ranges": {
+          "week": "Week",
+          "month": "Month"
+        },
+        "days": {
+          "d1": "M",
+          "d2": "T",
+          "d3": "W",
+          "d4": "T",
+          "d5": "F",
+          "d6": "S",
+          "d7": "S"
+        },
+        "total": "{total} tasks closed in the period"
+      },
+      "team": {
+        "title": "Team",
+        "filterLabel": "Filter by status",
+        "filters": {
+          "all": "All",
+          "online": "Online",
+          "away": "Away"
+        },
+        "people": {
+          "ada": "Ada",
+          "bruno": "Bruno",
+          "carla": "Carla",
+          "dani": "Dani",
+          "eli": "Eli"
+        },
+        "roles": {
+          "design": "Design",
+          "engineering": "Engineering",
+          "operations": "Operations",
+          "support": "Support"
+        }
+      },
+      "sampleNote": "Sample data: the tasks, the activity and the people are invented for the demo."
+    },
+    "features": {
+      "label": "Features",
+      "title": "Everything a team needs, in one place",
+      "intro": "Five ideas that explain the product. Move the cursor over the tiles to see how they react.",
+      "items": {
+        "plan": {
+          "title": "Plan without friction",
+          "body": "Boards, lists and calendars that share the same data. Move a task and everything else updates."
+        },
+        "automate": {
+          "title": "Automate the repetitive",
+          "body": "Simple rules that move, assign and notify."
+        },
+        "report": {
+          "title": "Measure what matters",
+          "body": "Clear reports on the team's pace."
+        },
+        "roles": {
+          "title": "Roles for every person",
+          "body": "Everyone sees what they need and nothing more, without endless settings."
+        },
+        "connect": {
+          "title": "Connect your tools",
+          "body": "ORBIT is meant to live alongside the rest of your stack. Connecting other tools is part of the concept, not a real integration."
+        }
+      }
+    },
+    "pricing": {
+      "label": "Pricing",
+      "title": "Simple plans, no fine print",
+      "intro": "Three demo plans with fictional prices to try out the interaction.",
+      "monthly": "Monthly",
+      "annual": "Annual",
+      "saving": "2 months free",
+      "switchLabel": "Annual billing",
+      "popular": "Most popular",
+      "free": "free",
+      "perSeat": "per person per month",
+      "choose": "Choose plan",
+      "chosen": "Plan marked",
+      "note": "Fictional demo prices. Choosing a plan only marks it on this page: no account is created and nothing is charged.",
+      "chosenNote": "You marked the {plan} plan in this demo. No account was created and nothing was charged.",
+      "plans": {
+        "starter": {
+          "name": "Starter",
+          "tagline": "To try things calmly.",
+          "feature1": "Up to 3 people",
+          "feature2": "Boards and lists",
+          "feature3": "Basic history"
+        },
+        "team": {
+          "name": "Team",
+          "tagline": "For teams getting serious.",
+          "feature1": "Unlimited people",
+          "feature2": "Automations",
+          "feature3": "Activity reports"
+        },
+        "business": {
+          "name": "Business",
+          "tagline": "For organizations with several teams.",
+          "feature1": "Roles and permissions",
+          "feature2": "Advanced reports",
+          "feature3": "Priority support"
+        }
+      }
+    },
+    "faq": {
+      "label": "FAQ",
+      "title": "Frequently asked questions",
+      "items": {
+        "what": {
+          "question": "Is ORBIT a real product?",
+          "answer": "No. ORBIT is a fictional product created as a design and development exercise. There is no service, account or customer behind it."
+        },
+        "data": {
+          "question": "What happens to the data I type?",
+          "answer": "Nothing leaves your browser. The forms prepare a local summary, and the tasks, activity and team are sample data."
+        },
+        "pricing": {
+          "question": "Are the prices real?",
+          "answer": "No. They are invented figures to demonstrate switching between monthly and annual billing. Nothing is charged."
+        },
+        "team": {
+          "question": "Do the people on the team exist?",
+          "answer": "No. The names and roles are invented to illustrate the interface."
+        }
+      }
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Request a demo",
+      "intro": "A test form to see the complete flow. It contacts no one.",
+      "name": "Name",
+      "email": "Email",
+      "size": "Team size",
+      "sizes": {
+        "solo": "Just me",
+        "small": "2 to 10 people",
+        "medium": "More than 10 people"
+      },
+      "demoNotice": "Demo: it prepares a summary in your browser. Nothing is sent, saved or created.",
+      "submit": "Prepare summary",
+      "summaryTitle": "Summary prepared",
+      "summaryNotice": "Nothing has been sent. This summary exists only in your browser.",
+      "edit": "Edit"
+    },
+    "footer": {
+      "note": "ORBIT is a fictional product created as a design and development exercise. There is no real service, customer or commercial result, and the prices and data are samples.",
       "back": "Back to the case in the portfolio"
     }
   }
