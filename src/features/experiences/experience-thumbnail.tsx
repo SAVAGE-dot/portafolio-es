@@ -1,7 +1,10 @@
 import type { ExperienceSlug } from "@/content/experiences";
 import { AurenHeroArt } from "@/showcases/auren/auren-art";
 import { NoraHeroArt } from "@/showcases/nora/nora-art";
+import { ElevateHeroArt } from "@/showcases/elevate/elevate-art";
 import { OrbitHeroArt } from "@/showcases/orbit/orbit-art";
+import { OrigenHeroArt } from "@/showcases/origen/origen-art";
+import { WanderHeroArt } from "@/showcases/wander/wander-art";
 import { VoltageHeroArt } from "@/showcases/voltage/voltage-art";
 
 type ExperienceThumbnailProps = {
@@ -26,6 +29,12 @@ export function ExperienceThumbnail({
       return <VoltageHeroArt className={className} />;
     case "orbit":
       return <OrbitHeroArt className={className} />;
+    case "origen":
+      return <OrigenHeroArt className={className} />;
+    case "wander":
+      return <WanderHeroArt className={className} />;
+    case "elevate":
+      return <ElevateHeroArt className={className} />;
     default: {
       const unhandled: never = slug;
       return unhandled;

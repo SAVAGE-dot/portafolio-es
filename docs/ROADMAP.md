@@ -47,12 +47,16 @@ Pendiente de autorización. Microinteracciones, transiciones de ruta y ajustes d
 
 Línea nueva: una colección de sitios y landing pages originales para distintas industrias, como estudios independientes de diseño y desarrollo web. Muestra UI/UX, frontend, desarrollo creativo, responsive, animación y WebGL. Las marcas, los textos y los proyectos son ficticios; no se atribuyen clientes, testimonios, resultados, certificaciones ni contrataciones.
 
-Las cuatro categorías del portafolio son soluciones empresariales, productos independientes, experiencias digitales e ingeniería y modernización. La meta a largo plazo son 30 experiencias. La primera colección tiene ocho y solo se publica lo terminado.
+Las cuatro categorías del portafolio son soluciones empresariales, productos independientes, experiencias digitales e ingeniería y modernización. La meta a largo plazo son 30 experiencias. La colección prevista hasta 5D.5 tiene doce y solo se publica lo terminado.
 
 - **5D.1 — Infraestructura y AUREN.** Entregada localmente, sin publicar. Layouts raíz independientes, registro tipado, galería con filtros por industria y estilo, caso creativo, navegación y AUREN (arquitectura, editorial contemporáneo) como primera experiencia funcional.
 - **5D.2 — Primeras marcas.** Entregada localmente, sin publicar. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
-- **5D.3 — Segunda tanda.** Pendiente de autorización. TERRAVIVA (agricultura, orgánico contemporáneo), MAISON 27 (gastronomía, editorial de lujo), KINETIC (agencia creativa, neobrutalismo) y OASIS (hotelería, cinematográfico premium).
-- **5D.4 — Pulido y ampliación.** Pendiente de autorización. Auditoría de accesibilidad y rendimiento por experiencia, ajustes de la galería y las experiencias siguientes hasta la meta.
+- **5D.3 — Segunda tanda.** Entregada localmente, sin publicar. ORIGEN (cafetería retro/vintage, carta interactiva y personalización de bebidas), WANDER (turismo cinematográfico, destinos inmersivos y planificador de viajes) y ELEVATE (educación online, moderno creativo, catálogo de cursos y progreso interactivo).
+- **5D.4 — Tercera tanda.** Pendiente de autorización. ARK, MONOGRAPH y AETHER.
+- **5D.5 — Cuarta tanda.** Pendiente de autorización. NEXLOG y PULSE.
+- **5D.6 — Auditoría integral.** Pendiente de autorización. Capturas, revisión visual en navegador, E2E, accesibilidad, rendimiento y Lighthouse de todas las experiencias.
+
+Durante las fases de implementación (5D.3 a 5D.5) no se toman capturas, no se abren navegadores para revisión visual, no se ejecutan E2E, auditorías ni Lighthouse; solo `typecheck` y `build`. Las revisiones completas quedan reservadas para 5D.6.
 
 Cada experiencia exige identidad propia, paleta y tipografía independientes, hero original, navegación responsive, secciones coherentes, interacciones funcionales, animación acorde, accesibilidad, SEO, ES/EN y gráficos originales o con licencia. No se reutiliza una plantilla cambiando colores y textos. Los formularios de demostración nunca simulan envíos, pagos ni reservas confirmadas.
 

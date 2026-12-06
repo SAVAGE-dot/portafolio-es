@@ -12,9 +12,12 @@ const builtBrands = [
   { slug: "nora", brand: "NŌRA" },
   { slug: "voltage", brand: "VOLTAGE" },
   { slug: "orbit", brand: "ORBIT" },
+  { slug: "origen", brand: "ORIGEN" },
+  { slug: "wander", brand: "WANDER" },
+  { slug: "elevate", brand: "ELEVATE" },
 ] as const;
 
-const plannedBrands = ["TERRAVIVA", "MAISON 27", "KINETIC", "OASIS"];
+const plannedBrands = [/\bARK\b/, /MONOGRAPH/, /AETHER/, /NEXLOG/, /\bPULSE\b/];
 
 function keys(value: object, prefix = ""): string[] {
   return Object.entries(value).flatMap(([key, child]) =>
@@ -30,6 +33,9 @@ test("Experiences and every showcase namespace have the same keys in both langua
   expect(keys(es.Nora).sort()).toEqual(keys(en.Nora).sort());
   expect(keys(es.Voltage).sort()).toEqual(keys(en.Voltage).sort());
   expect(keys(es.Orbit).sort()).toEqual(keys(en.Orbit).sort());
+  expect(keys(es.Origen).sort()).toEqual(keys(en.Origen).sort());
+  expect(keys(es.Wander).sort()).toEqual(keys(en.Wander).sort());
+  expect(keys(es.Elevate).sort()).toEqual(keys(en.Elevate).sort());
 });
 
 test("gallery lists only the built experiences, with working links, in both languages", async ({
@@ -74,7 +80,7 @@ test("gallery lists only the built experiences, with working links, in both lang
 
     const body = await page.locator("main").innerText();
     for (const brand of plannedBrands) {
-      expect(body).not.toContain(brand);
+      expect(body).not.toMatch(brand);
     }
 
     for (const link of await page.locator("main a[href^='/']").all()) {
@@ -112,8 +118,8 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   const styles = page.getByRole("group", {
     name: es.Experiences.filters.styleLabel,
   });
-  await expect(industries.getByRole("button")).toHaveCount(5);
-  await expect(styles.getByRole("button")).toHaveCount(6);
+  await expect(industries.getByRole("button")).toHaveCount(8);
+  await expect(styles.getByRole("button")).toHaveCount(8);
 
   const all = industries.getByRole("button", {
     name: es.Experiences.filters.allIndustries,
@@ -142,8 +148,9 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   await styles
     .getByRole("button", { name: es.Experiences.styles.cinematic })
     .click();
-  await expect(page.locator("[data-experience]")).toHaveCount(1);
+  await expect(page.locator("[data-experience]")).toHaveCount(2);
   await expect(page.locator("[data-experience='voltage']")).toBeVisible();
+  await expect(page.locator("[data-experience='wander']")).toBeVisible();
 
   await styles
     .getByRole("button", { name: es.Experiences.filters.allStyles })

@@ -24,6 +24,8 @@ export const industries = [
   "gastronomy",
   "creative-agency",
   "hospitality",
+  "tourism",
+  "education",
 ] as const;
 export type Industry = (typeof industries)[number];
 
@@ -36,13 +38,22 @@ export const visualStyles = [
   "organic",
   "luxury",
   "brutalist",
+  "retro",
+  "creative",
 ] as const;
 export type VisualStyle = (typeof visualStyles)[number];
 
-export const experiencePhases = ["5D.1", "5D.2", "5D.3", "5D.4"] as const;
+export const experiencePhases = [
+  "5D.1",
+  "5D.2",
+  "5D.3",
+  "5D.4",
+  "5D.5",
+] as const;
 export type ExperiencePhase = (typeof experiencePhases)[number];
 
-export type ExperienceSlug = "auren" | "nora" | "voltage" | "orbit";
+export type ExperienceSlug =
+  "auren" | "nora" | "voltage" | "orbit" | "origen" | "wander" | "elevate";
 
 type Swatch = {
   id: string;
@@ -164,6 +175,81 @@ export const experiences = [
     ],
     themeColor: "#F4F5FA",
   },
+  {
+    slug: "origen",
+    brand: "ORIGEN",
+    industry: "gastronomy",
+    styles: ["retro"],
+    phase: "5D.3",
+    order: 5,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "SVG",
+      "next/font",
+      "React context",
+    ],
+    fonts: { display: "Abril Fatface", text: "Courier Prime" },
+    palette: [
+      { id: "cream", hex: "#F3E6C9" },
+      { id: "espresso", hex: "#2B1A12" },
+      { id: "brick", hex: "#B8432A" },
+      { id: "mustard", hex: "#E0A93B" },
+      { id: "teal", hex: "#2F6F66" },
+    ],
+    themeColor: "#F3E6C9",
+  },
+  {
+    slug: "wander",
+    brand: "WANDER",
+    industry: "tourism",
+    styles: ["cinematic"],
+    phase: "5D.3",
+    order: 6,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "SVG filters",
+      "next/font",
+      "CSS scroll-driven animation",
+    ],
+    fonts: { display: "Bodoni Moda", text: "Manrope" },
+    palette: [
+      { id: "night", hex: "#0B1013" },
+      { id: "fog", hex: "#C9D3D6" },
+      { id: "amber", hex: "#F2A65A" },
+      { id: "glacier", hex: "#6FA8B8" },
+      { id: "deepteal", hex: "#12303A" },
+    ],
+    themeColor: "#0B1013",
+  },
+  {
+    slug: "elevate",
+    brand: "ELEVATE",
+    industry: "education",
+    styles: ["creative"],
+    phase: "5D.3",
+    order: 7,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "SVG",
+      "next/font",
+      "React context",
+    ],
+    fonts: { display: "Unbounded", text: "Lexend" },
+    palette: [
+      { id: "paperwhite", hex: "#FFF8EC" },
+      { id: "inkblue", hex: "#1B1B2F" },
+      { id: "lilac", hex: "#B8A1FF" },
+      { id: "lime", hex: "#D6F36B" },
+      { id: "coral", hex: "#FF7A59" },
+    ],
+    themeColor: "#FFF8EC",
+  },
 ] as const satisfies readonly Experience[];
 
 export type ExperienceEntry = (typeof experiences)[number];
@@ -171,12 +257,12 @@ export type ExperienceEntry = (typeof experiences)[number];
 type PlannedExperience = {
   slug: string;
   brand: string;
-  industry: Industry;
-  styles: readonly VisualStyle[];
+  industry?: Industry;
+  styles?: readonly VisualStyle[];
   phase: ExperiencePhase;
 };
 
-/** First collection, in delivery order. Internal planning only. */
+/** Planned collection, in delivery order. Internal planning only. */
 export const experienceRoadmap = [
   {
     slug: "auren",
@@ -207,33 +293,31 @@ export const experienceRoadmap = [
     phase: "5D.2",
   },
   {
-    slug: "terraviva",
-    brand: "TERRAVIVA",
-    industry: "agriculture",
-    styles: ["organic"],
-    phase: "5D.3",
-  },
-  {
-    slug: "maison-27",
-    brand: "MAISON 27",
+    slug: "origen",
+    brand: "ORIGEN",
     industry: "gastronomy",
-    styles: ["editorial", "luxury"],
+    styles: ["retro"],
     phase: "5D.3",
   },
   {
-    slug: "kinetic",
-    brand: "KINETIC",
-    industry: "creative-agency",
-    styles: ["brutalist"],
+    slug: "wander",
+    brand: "WANDER",
+    industry: "tourism",
+    styles: ["cinematic"],
     phase: "5D.3",
   },
   {
-    slug: "oasis",
-    brand: "OASIS",
-    industry: "hospitality",
-    styles: ["cinematic", "luxury"],
+    slug: "elevate",
+    brand: "ELEVATE",
+    industry: "education",
+    styles: ["creative"],
     phase: "5D.3",
   },
+  { slug: "ark", brand: "ARK", phase: "5D.4" },
+  { slug: "monograph", brand: "MONOGRAPH", phase: "5D.4" },
+  { slug: "aether", brand: "AETHER", phase: "5D.4" },
+  { slug: "nexlog", brand: "NEXLOG", phase: "5D.5" },
+  { slug: "pulse", brand: "PULSE", phase: "5D.5" },
 ] as const satisfies readonly PlannedExperience[];
 
 export function getExperience(slug: string) {

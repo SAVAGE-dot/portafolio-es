@@ -1,6 +1,23 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.2, después de las comprobaciones locales. La Fase 5 no está completa: 5C, 5D.3 y 5D.4 siguen pendientes.
+Actualizado al cerrar la Fase 5D.3 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C, 5D.4, 5D.5 y 5D.6 siguen pendientes.
+
+## Fase 5D.3 — ORIGEN, WANDER y ELEVATE
+
+Alcance nuevo del roadmap: 5D.3 (ORIGEN, WANDER, ELEVATE), 5D.4 (ARK, MONOGRAPH, AETHER), 5D.5 (NEXLOG, PULSE) y 5D.6 (auditoría integral). Las reglas de Cursor limitan las fases de implementación a `typecheck` y `build`.
+
+- **ORIGEN** (cafetería retro): toldo, sol radial y sombras duras; carta con tres categorías, taller de bebidas con taza en SVG que cambia en vivo y comanda de demostración compartida (React context, sin precios, nada se envía).
+- **WANDER** (turismo cinematográfico): cuatro destinos inventados dibujados como escenas SVG en capas (bruma, grano, viñeta), cambio de hora del día con variables CSS, paralaje de puntero, planificador que arma un borrador día a día y carrete estático con todos los destinos.
+- **ELEVATE** (educación creativa): barra lateral fija en pantallas anchas, catálogo filtrable por área, nivel y texto con temarios en `details`, ruta personal y progreso con anillo, hitos y siguiente lección.
+- Sin WebGL ni imágenes de mapa de bits. Todo ES/EN, con franja de demostración, pie y nota de caso que declaran que son ficticios.
+- Registro: 7 experiencias; nuevas industrias (turismo, educación) y estilos (retro, creativo); `experienceRoadmap` actualizado.
+- `tests/experiences.spec.ts` se ajustó a siete tarjetas y a los nuevos filtros, sin ejecutarlo. No se añadieron pruebas E2E de las tres marcas; quedan para 5D.6.
+
+### Comprobaciones de la Fase 5D.3
+
+- `pnpm typecheck`: correcto.
+- `pnpm build`: correcto, con 61 páginas estáticas.
+- No se ejecutaron lint, E2E, capturas ni revisión en navegador (regla de las fases de implementación). Lo visual, el comportamiento y la accesibilidad de las tres marcas están sin verificar hasta 5D.6.
 
 ## Fase 5D.2 — NŌRA, VOLTAGE y ORBIT
 

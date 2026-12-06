@@ -17,6 +17,9 @@ const loaders: Record<ExperienceSlug, ShowcaseLoader> = {
   nora: async () => (await import("./nora/nora-site")).NoraSite,
   voltage: async () => (await import("./voltage/voltage-site")).VoltageSite,
   orbit: async () => (await import("./orbit/orbit-site")).OrbitSite,
+  origen: async () => (await import("./origen/origen-site")).OrigenSite,
+  wander: async () => (await import("./wander/wander-site")).WanderSite,
+  elevate: async () => (await import("./elevate/elevate-site")).ElevateSite,
 };
 
 export function loadShowcase(slug: ExperienceSlug) {

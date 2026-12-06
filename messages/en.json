@@ -587,7 +587,9 @@
       "agriculture": "Agriculture",
       "gastronomy": "Gastronomy",
       "creative-agency": "Creative agency",
-      "hospitality": "Hospitality"
+      "hospitality": "Hospitality",
+      "tourism": "Tourism",
+      "education": "Education"
     },
     "styles": {
       "editorial": "Editorial",
@@ -597,7 +599,9 @@
       "bento": "Bento",
       "organic": "Organic",
       "luxury": "Luxury",
-      "brutalist": "Neo-brutalist"
+      "brutalist": "Neo-brutalist",
+      "retro": "Retro",
+      "creative": "Creative"
     },
     "paletteNames": {
       "paper": "Paper",
@@ -619,7 +623,22 @@
       "midnight": "Midnight",
       "iris": "Iris",
       "mint": "Mint",
-      "apricot": "Apricot"
+      "apricot": "Apricot",
+      "cream": "Cream",
+      "espresso": "Espresso",
+      "brick": "Brick",
+      "mustard": "Mustard",
+      "teal": "Teal",
+      "night": "Night",
+      "fog": "Fog",
+      "amber": "Amber",
+      "glacier": "Glacier",
+      "deepteal": "Deep teal",
+      "paperwhite": "Paper white",
+      "inkblue": "Ink blue",
+      "lilac": "Lilac",
+      "lime": "Lime",
+      "coral": "Coral"
     },
     "card": {
       "industry": "Industry",
@@ -773,6 +792,96 @@
           "motion": "Staggered tile entrance, cursor glow and an orbit only when motion is allowed. Under reduced motion nothing animates.",
           "performance": "No animation libraries and no bitmap images. Artwork is SVG and the chart is drawn with CSS. Only interactive parts ship JavaScript.",
           "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
+        }
+      },
+      "origen": {
+        "tagline": "A retro café with a living menu and drinks made your way",
+        "description": "Website for an imaginary café with an interactive menu, a drink builder with live preview and a demonstration order slip.",
+        "brief": "A design exercise for a fictional café with a vintage air. The challenge: make the retro more than a costume, with a menu you can touch, a cup that changes with every choice and an order slip that makes clear nothing is ordered.",
+        "artDirection": "Sixties signage: striped awning, radial sun, stamps and hard shadows in cream, espresso, brick, mustard and teal. Headlines in Abril Fatface and typewriter text in Courier Prime, far from the restraint of AUREN or NŌRA.",
+        "interactions": {
+          "first": {
+            "title": "Interactive menu",
+            "body": "Three categories with strength and temperature. Each dish goes onto a local order slip."
+          },
+          "second": {
+            "title": "Drink builder",
+            "body": "Base, size, milk, temperature and extras redraw the cup and write the recipe instantly."
+          },
+          "third": {
+            "title": "Demonstration order slip",
+            "body": "A foldable ticket collects your picks, lets you remove items and states that nothing is sent."
+          },
+          "fourth": {
+            "title": "Details in motion",
+            "body": "Steam over the cup, a turning sun and stamp, a continuous ticker and hard shadows that answer the pointer."
+          }
+        },
+        "quality": {
+          "accessibility": "Option groups use fieldset and legend, buttons expose a pressed state, the slip uses native details, focus is visible and touch targets are 44 pixels.",
+          "motion": "Steam, spins and the ticker run only when motion is allowed. With reduced motion everything stays still and complete.",
+          "performance": "No animation libraries or bitmap images. All illustration is SVG and only the interactive parts are client code.",
+          "seo": "Own metadata and language alternates, the full menu renders on the server and headings are continuous."
+        }
+      },
+      "wander": {
+        "tagline": "Cinematic travel: immersive destinations and a trip at your pace",
+        "description": "Website for an imaginary travel studio with full-screen scenes, a time-of-day switch, parallax and a planner that drafts an itinerary.",
+        "brief": "A design exercise for a fictional travel studio. The challenge: let the landscape lead without relying on third-party photographs, with illustrated scenes of light, mist and film grain, and a planner that really responds.",
+        "artDirection": "Night cinema: widescreen bars, Bodoni italics and an amber accent over night and fog. The destinations are invented places drawn in layers with atmospheric haze, vignette and grain, far from the warmth of ORIGEN or the clarity of NŌRA.",
+        "interactions": {
+          "first": {
+            "title": "Immersive destinations",
+            "body": "Four full-screen scenes with pointer parallax and a time switch: dawn, day, dusk and night."
+          },
+          "second": {
+            "title": "Trip planner",
+            "body": "Destinations, length, pace and interests produce a day-by-day draft that recalculates instantly."
+          },
+          "third": {
+            "title": "Film strip",
+            "body": "A strip of film sums up every destination, each at its own hour, with its description visible without JavaScript."
+          },
+          "fourth": {
+            "title": "Cinematic entrance",
+            "body": "A title that rises in layers, a scene that closes in on scroll and beams of light that breathe."
+          }
+        },
+        "quality": {
+          "accessibility": "Controls use fieldset and legend, buttons expose a pressed state, results sit in an aria-live region, focus is visible and touch targets are 44 pixels.",
+          "motion": "Parallax, mist, lighthouse and entrance run only when motion is allowed. With reduced motion every scene stays fixed and complete.",
+          "performance": "No animation libraries or photographs: the scenes are SVG with gradients and a grain filter, and parallax uses CSS variables without re-rendering.",
+          "seo": "Own metadata and language alternates, descriptions of all four destinations in the server HTML and continuous headings."
+        }
+      },
+      "elevate": {
+        "tagline": "Creative online learning: a course catalog and progress in plain sight",
+        "description": "Website for an imaginary learning platform with a filterable catalog, syllabi, a personal path and interactive progress with milestones.",
+        "brief": "A design exercise for a fictional education platform. The challenge: make learning look and feel light, with a catalog that filters instantly and a path whose progress moves with every lesson, while saving no data at all.",
+        "artDirection": "Creative sticker aesthetic: thick outlines, flat shapes, lilac, lime and coral on paper white and ink blue. A fixed side rail on wide screens and tilted cards, far from the tiles of ORBIT or the signboard of ORIGEN.",
+        "interactions": {
+          "first": {
+            "title": "Filterable catalog",
+            "body": "Area, level and text search narrow the courses instantly, and every syllabus opens without JavaScript."
+          },
+          "second": {
+            "title": "Personal path",
+            "body": "Adding or removing courses builds a path with tickable lessons and a progress bar per course."
+          },
+          "third": {
+            "title": "Progress with milestones",
+            "body": "A percentage ring, three milestones and the suggested next lesson recalculate with every tick."
+          },
+          "fourth": {
+            "title": "Stickers in motion",
+            "body": "Spinning stars, a continuous ticker and cards that bounce as the pointer passes."
+          }
+        },
+        "quality": {
+          "accessibility": "Filters expose a pressed state, the progress ring has a progressbar role, native checkboxes, details syllabi, visible focus and 44-pixel touch targets.",
+          "motion": "Ticker, spins and bounces run only when motion is allowed. With reduced motion everything stays still and complete.",
+          "performance": "No animation libraries or bitmap images. SVG illustrations, a single-stroke ring and client code only where there is interaction.",
+          "seo": "Own metadata and language alternates, all eight courses and syllabi in the server HTML and continuous headings."
         }
       }
     },
@@ -1488,6 +1597,586 @@
     },
     "footer": {
       "note": "ORBIT is a fictional product created as a design and development exercise. There is no real service, customer or commercial result, and the prices and data are samples.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Origen": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: ORIGEN is a fictional café created for this portfolio. Nothing is sold or booked.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "ORIGEN, home",
+      "open": "Open menu",
+      "close": "Close menu",
+      "menu": "Menu",
+      "builder": "Your cup",
+      "story": "The house",
+      "visit": "Visit"
+    },
+    "hero": {
+      "kicker": "Imaginary café",
+      "title": "Coffee from <em>another time</em>, served today",
+      "lede": "A house of heavy mugs and real spoons. Browse the menu, build your drink and leave the slip ready for the day the café exists.",
+      "ctaMenu": "See the menu",
+      "ctaBuilder": "Build my cup",
+      "badge": "HOUSE COFFEE · NO RUSH · "
+    },
+    "ticker": {
+      "grind": "Grind",
+      "roast": "Roast",
+      "pour": "Pour",
+      "sip": "Sip",
+      "stay": "Stay"
+    },
+    "menu": {
+      "label": "The menu",
+      "title": "Today at the counter",
+      "intro": "A short menu with no prices, because nothing is sold here. Pick a category and add whatever you fancy to the slip.",
+      "tabs": "Menu categories",
+      "categories": {
+        "coffee": "Coffee",
+        "tea": "Tea",
+        "bakery": "Bakery"
+      },
+      "serving": {
+        "hot": "Hot",
+        "cold": "Cold",
+        "either": "Hot or cold"
+      },
+      "strength": "Strength {level} of 5",
+      "add": "Add",
+      "added": "Added",
+      "items": {
+        "espresso": {
+          "name": "Espresso",
+          "note": "Short, dense and topped with thick crema."
+        },
+        "cortado": {
+          "name": "Cortado",
+          "note": "Espresso cut with a splash of warm milk."
+        },
+        "flatwhite": {
+          "name": "Flat white",
+          "note": "Double espresso and silky milk, no mountain of foam."
+        },
+        "affogato": {
+          "name": "Affogato",
+          "note": "Vanilla ice cream drowned in hot espresso."
+        },
+        "chai": {
+          "name": "Spiced chai",
+          "note": "Black tea with cinnamon, cardamom and ginger."
+        },
+        "earl": {
+          "name": "Earl Grey",
+          "note": "Black tea with bergamot, served in a pot."
+        },
+        "matcha": {
+          "name": "Matcha",
+          "note": "Powdered green tea, whisked by hand."
+        },
+        "croissant": {
+          "name": "Butter croissant",
+          "note": "Flaky, warm and fresh from the oven."
+        },
+        "cinnamon": {
+          "name": "Cinnamon roll",
+          "note": "Soft dough, brown sugar and a light glaze."
+        },
+        "alfajor": {
+          "name": "Cornstarch alfajor",
+          "note": "Two crumbling cookies filled with dulce de leche."
+        },
+        "toast": {
+          "name": "Tomato toast",
+          "note": "Sourdough, grated tomato and olive oil."
+        }
+      }
+    },
+    "builder": {
+      "label": "Your cup",
+      "title": "Build your drink",
+      "intro": "Change any option and the cup redraws. When you like it, add it to the slip.",
+      "preview": "Drink preview",
+      "ml": "ml",
+      "base": {
+        "legend": "Base",
+        "espresso": "Espresso",
+        "flatwhite": "Flat white",
+        "coldbrew": "Cold brew",
+        "chai": "Chai"
+      },
+      "size": {
+        "legend": "Size",
+        "s": "Small",
+        "m": "Medium",
+        "l": "Large"
+      },
+      "milk": {
+        "legend": "Milk",
+        "whole": "Whole",
+        "oat": "Oat",
+        "almond": "Almond",
+        "none": "No milk"
+      },
+      "temp": {
+        "legend": "Temperature",
+        "hot": "Hot",
+        "iced": "Iced"
+      },
+      "extras": {
+        "legend": "Extras",
+        "vanilla": "Vanilla",
+        "cinnamon": "Cinnamon",
+        "shot": "Extra shot",
+        "caramel": "Caramel"
+      },
+      "add": "Add to the slip",
+      "added": "Added to the slip",
+      "reset": "Reset",
+      "note": "This is a demonstration: the drink exists only on this page. It is not made, charged or sent."
+    },
+    "slip": {
+      "label": "Order slip",
+      "count": "{count, plural, =0 {empty} one {# item} other {# items}}",
+      "empty": "You haven't added anything yet.",
+      "remove": "Remove",
+      "clear": "Clear slip",
+      "note": "Demonstration slip: nothing is sent or saved."
+    },
+    "story": {
+      "label": "The house",
+      "title": "Three house rules",
+      "intro": "An imaginary café with character. These rules guide the whole design: slow, warm and handmade.",
+      "rules": {
+        "grind": {
+          "title": "Grind on the spot",
+          "body": "Beans wait whole and are ground right before serving. The aroma is part of the menu."
+        },
+        "mugs": {
+          "title": "Heavy mugs",
+          "body": "Thick ceramic that keeps the heat and feels good in the hand, with a rim that invites."
+        },
+        "slow": {
+          "title": "No rush",
+          "body": "You come here to stay. A table, a conversation and a cup down to the last drop."
+        }
+      }
+    },
+    "visit": {
+      "label": "Visit",
+      "title": "Ask for a table",
+      "intro": "Prepare a visit draft to see the full journey. It contacts nobody.",
+      "hours": {
+        "weekdays": {
+          "day": "Monday to Friday",
+          "time": "7:30 am to 6:00 pm"
+        },
+        "saturday": {
+          "day": "Saturday",
+          "time": "8:00 am to 7:00 pm"
+        },
+        "sunday": {
+          "day": "Sunday",
+          "time": "9:00 am to 3:00 pm"
+        },
+        "note": "Sample hours for the design; the café does not exist."
+      },
+      "form": {
+        "name": "Name",
+        "party": "Guests",
+        "slot": "Time of day",
+        "parties": {
+          "one": "Just me",
+          "small": "2 to 4",
+          "large": "5 or more"
+        },
+        "slots": {
+          "morning": "Morning",
+          "noon": "Midday",
+          "afternoon": "Afternoon"
+        },
+        "demoNotice": "Demonstration: prepares a draft in your browser. Nothing is booked, sent or saved.",
+        "submit": "Prepare draft",
+        "summaryTitle": "Draft prepared",
+        "summaryNotice": "No table is booked. This draft exists only in your browser.",
+        "edit": "Edit"
+      }
+    },
+    "footer": {
+      "note": "ORIGEN is a fictional café created as a design and development exercise. There is no venue, no clients and no commercial results, and the menu and hours are samples.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Wander": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: WANDER is a fictional studio created for this portfolio. The destinations are invented and nothing is sold or booked.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "WANDER, home",
+      "open": "Open menu",
+      "close": "Close menu",
+      "destinations": "Destinations",
+      "planner": "Planner",
+      "notes": "Ideas"
+    },
+    "hero": {
+      "kicker": "Imaginary studio",
+      "title": "Travel toward the <em>light</em> you haven't met yet",
+      "lede": "Four invented places, drawn like film scenes. Change the hour, pick your destinations and leave a sketched itinerary.",
+      "ctaExplore": "Explore destinations",
+      "ctaPlan": "Plan a trip",
+      "scroll": "Scroll"
+    },
+    "destinations": {
+      "label": "Destinations",
+      "title": "Four scenes, four ways to arrive",
+      "intro": "Pick a destination and change the time of day. If it convinces you, add it to your trip to plan it."
+    },
+    "stage": {
+      "destinations": "Destinations",
+      "time": {
+        "legend": "Time of day",
+        "dawn": "Dawn",
+        "day": "Day",
+        "dusk": "Dusk",
+        "night": "Night"
+      },
+      "add": "Add to trip",
+      "remove": "Remove from trip",
+      "plan": "Go to the planner",
+      "items": {
+        "bruma": {
+          "name": "Mist Valley",
+          "tagline": "Lake, pine forests and low fog",
+          "description": "An imaginary valley where the fog lingers until mid-morning and the lake gives back the whole sky.",
+          "highlights": {
+            "one": "A still lake among pines",
+            "two": "Layered ridges fading into the mist",
+            "three": "Best light at dawn and dusk"
+          },
+          "activities": {
+            "nature": "Loop trail around the lake at sunrise",
+            "culture": "Visit to a village woodworking shop",
+            "food": "Long table with mountain cooking",
+            "photo": "Waiting for the mist over the water from the lookout",
+            "calm": "Unplanned morning on the jetty"
+          }
+        },
+        "ambar": {
+          "name": "Amber Dunes",
+          "tagline": "Sand, wind and grazing light",
+          "description": "A desert of soft crests whose colour shifts every hour and where silence is the landscape.",
+          "highlights": {
+            "one": "Dunes that change colour with the sun",
+            "two": "Long walks with minimal shade",
+            "three": "Clear sky once night falls"
+          },
+          "activities": {
+            "nature": "Crest walk before midday",
+            "culture": "Afternoon of stories at a transit camp",
+            "food": "Open-air dinner cooked on embers",
+            "photo": "Long shadows on the sand at golden hour",
+            "calm": "Siesta in the shade and tea at dusk"
+          }
+        },
+        "faro": {
+          "name": "Lighthouse Coast",
+          "tagline": "Cliffs, sea and a turning light",
+          "description": "A cliff coast with a lighthouse that sweeps the horizon when the last colour goes out.",
+          "highlights": {
+            "one": "A lighthouse on the cliff",
+            "two": "Open sea with sunset reflections",
+            "three": "Windy nights and long waves"
+          },
+          "activities": {
+            "nature": "Walk along the cliff edge",
+            "culture": "Visit to the lighthouse and its engine room",
+            "food": "Catch of the day in a small harbour",
+            "photo": "Long exposures with the beam of light",
+            "calm": "Afternoon of reading facing the sea"
+          }
+        },
+        "cima": {
+          "name": "High Summit",
+          "tagline": "Snowy peaks and a campsite",
+          "description": "A massif of white peaks where night falls early and one lit tent is enough to feel at home.",
+          "highlights": {
+            "one": "Snowy peaks above a pine valley",
+            "two": "Camp under a starry sky",
+            "three": "Cold air and wide views"
+          },
+          "activities": {
+            "nature": "Gentle climb to a ridge with views",
+            "culture": "Evening of stories by the fire",
+            "food": "Hot soup and bread at the hut",
+            "photo": "Stars over the peaks from camp",
+            "calm": "Morning of coffee and silence facing the snow"
+          }
+        }
+      }
+    },
+    "planner": {
+      "label": "Planner",
+      "title": "Sketch your trip",
+      "intro": "Tick destinations, choose how many days and what matters to you. The draft rewrites itself with every change.",
+      "destinations": "Destinations",
+      "days": "Days",
+      "pace": {
+        "legend": "Pace",
+        "relaxed": "Relaxed",
+        "balanced": "Balanced",
+        "intense": "Intense"
+      },
+      "interests": {
+        "legend": "Interests",
+        "nature": "Nature",
+        "culture": "Culture",
+        "food": "Food",
+        "photo": "Photography",
+        "calm": "Calm"
+      },
+      "draftTitle": "Itinerary draft",
+      "empty": "Pick at least one destination to see the draft.",
+      "summary": "{days} days · {places, plural, one {# destination} other {# destinations}} · {pace} pace",
+      "day": "Day {number}",
+      "clear": "Clear the trip",
+      "note": "This is a demonstration sketch: there are no prices, availability or bookings, and nothing is sent or saved."
+    },
+    "notes": {
+      "label": "Ideas",
+      "title": "Three ideas for better travel",
+      "items": {
+        "light": {
+          "title": "Follow the light",
+          "body": "Plan the day around the hour, not the list. The best of a place often happens in ten minutes."
+        },
+        "slow": {
+          "title": "Less, deeper",
+          "body": "Few destinations and days with air in them. A short itinerary lets you see how one place changes."
+        },
+        "quiet": {
+          "title": "Leave room for silence",
+          "body": "Keep time with no programme. It is where the best images tend to appear."
+        }
+      }
+    },
+    "footer": {
+      "note": "WANDER is a fictional studio created as a design and development exercise. The destinations are invented, the scenes are original illustrations and there is no offer, no clients and no commercial results.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Elevate": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: ELEVATE is a fictional platform created for this portfolio. There are no real courses, accounts or students.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "ELEVATE, home",
+      "open": "Open menu",
+      "close": "Close menu",
+      "catalog": "Courses",
+      "path": "My path",
+      "method": "Method",
+      "join": "Join"
+    },
+    "hero": {
+      "kicker": "Imaginary platform",
+      "title": "Learn what you <em>want to create</em>",
+      "lede": "Short courses made for practice. Filter the catalog, build your path and watch your progress move lesson by lesson.",
+      "ctaCatalog": "See the courses",
+      "ctaPath": "Build my path",
+      "chips": {
+        "areas": "4 areas",
+        "courses": "8 sample courses",
+        "saved": "0 data saved"
+      }
+    },
+    "marquee": {
+      "curious": "Curiosity",
+      "hands": "Hands on",
+      "tiny": "Tiny steps",
+      "daily": "A little every day",
+      "shared": "Learning together"
+    },
+    "catalog": {
+      "label": "Catalog",
+      "title": "Pick where to start",
+      "intro": "Eight sample courses across four areas. Open a syllabus and add to your path whatever you want to learn.",
+      "areaLabel": "Filter by area",
+      "levelLabel": "Filter by level",
+      "all": "All",
+      "areas": {
+        "design": "Design",
+        "code": "Code",
+        "data": "Data",
+        "writing": "Writing"
+      },
+      "levels": {
+        "starter": "Starter",
+        "mid": "Intermediate",
+        "pro": "Advanced"
+      },
+      "search": "Search for a course",
+      "searchPlaceholder": "For example, typography",
+      "count": "{count, plural, =0 {No course matches} one {# course} other {# courses}}",
+      "hours": "{count} h of practice",
+      "syllabus": "See the syllabus",
+      "add": "Add to my path",
+      "remove": "Remove from my path",
+      "empty": "No course matches those filters. Try another area or level.",
+      "items": {
+        "shapes": {
+          "title": "Shape and color",
+          "summary": "Compose with simple shapes and a small palette.",
+          "lessons": {
+            "l1": "Basic shapes and rhythm",
+            "l2": "Three-color palettes",
+            "l3": "Contrast and hierarchy",
+            "l4": "A poster from scratch"
+          }
+        },
+        "type": {
+          "title": "Type in use",
+          "summary": "Choose, pair and tune letters so they read well.",
+          "lessons": {
+            "l1": "Anatomy of a letter",
+            "l2": "Type pairings",
+            "l3": "Scale and spacing",
+            "l4": "Laying out a long text"
+          }
+        },
+        "motion": {
+          "title": "Motion with intent",
+          "summary": "Animate to explain, not to decorate.",
+          "lessons": {
+            "l1": "Timing and curves",
+            "l2": "State transitions",
+            "l3": "Motion on scroll",
+            "l4": "Respecting reduced motion"
+          }
+        },
+        "web": {
+          "title": "Your first website",
+          "summary": "HTML and CSS to publish a page of your own.",
+          "lessons": {
+            "l1": "Structure with HTML",
+            "l2": "Style with CSS",
+            "l3": "Layouts that adapt to mobile",
+            "l4": "Publishing the page"
+          }
+        },
+        "react": {
+          "title": "Interfaces with components",
+          "summary": "Think of a screen as reusable pieces.",
+          "lessons": {
+            "l1": "Components and props",
+            "l2": "State and interaction",
+            "l3": "Lists and forms",
+            "l4": "Organising a project"
+          }
+        },
+        "perf": {
+          "title": "Performance and accessibility",
+          "summary": "Make an interface fast and useful to everyone.",
+          "lessons": {
+            "l1": "Measure before optimising",
+            "l2": "Images and fonts",
+            "l3": "Keyboard and screen readers",
+            "l4": "A full review"
+          }
+        },
+        "sheets": {
+          "title": "Data with spreadsheets",
+          "summary": "Sort, summarise and tell a story with numbers.",
+          "lessons": {
+            "l1": "Cleaning a table",
+            "l2": "Essential formulas",
+            "l3": "Pivot tables",
+            "l4": "A chart people understand"
+          }
+        },
+        "story": {
+          "title": "Writing for screens",
+          "summary": "Short, clear text for interfaces and emails.",
+          "lessons": {
+            "l1": "Writing for readers in a hurry",
+            "l2": "Headlines and calls to action",
+            "l3": "Tone and voice",
+            "l4": "Editing without mercy"
+          }
+        }
+      }
+    },
+    "path": {
+      "label": "My path",
+      "title": "Your progress, in plain sight",
+      "intro": "Tick the lessons you finish and watch the ring move. Everything lives on this page.",
+      "overall": "Overall path progress",
+      "milestones": {
+        "first": "First lesson",
+        "half": "Halfway there",
+        "full": "Path complete"
+      },
+      "reached": "Reached",
+      "locked": "Pending",
+      "next": "Next lesson",
+      "complete": "Mark as done",
+      "empty": "Your path is empty. Add a course from the catalog to begin.",
+      "lessonsDone": "{done} of {total} lessons",
+      "reset": "Clear my path",
+      "note": "This is a demonstration: progress exists only while the page is open. Nothing is saved or sent, and there are no certificates."
+    },
+    "method": {
+      "label": "Method",
+      "title": "Three house habits",
+      "items": {
+        "make": {
+          "title": "Make first",
+          "body": "Every lesson ends with something you can touch: a poster, a page, a table."
+        },
+        "feedback": {
+          "title": "Look calmly",
+          "body": "Work is reviewed with a short list of questions, with no grades and no comparisons."
+        },
+        "share": {
+          "title": "Share what you learned",
+          "body": "Explaining to someone else what you just did is the best way to make it stick."
+        }
+      }
+    },
+    "join": {
+      "label": "Join",
+      "title": "Join the waiting list",
+      "intro": "A test form to see the full journey. It doesn't add you to any list.",
+      "name": "Name",
+      "email": "Email",
+      "area": "Area of interest",
+      "areas": {
+        "design": "Design",
+        "code": "Code",
+        "data": "Data",
+        "writing": "Writing"
+      },
+      "demoNotice": "Demonstration: prepares a summary in your browser. Nothing is sent, saved or created.",
+      "submit": "Prepare summary",
+      "summaryTitle": "Summary prepared",
+      "summaryNotice": "You haven't been added to any list. This summary exists only in your browser.",
+      "edit": "Edit"
+    },
+    "footer": {
+      "note": "ELEVATE is a fictional platform created as a design and development exercise. There are no real courses, students, certificates or commercial results, and the catalog is a sample.",
       "back": "Back to the case in the portfolio"
     }
   }

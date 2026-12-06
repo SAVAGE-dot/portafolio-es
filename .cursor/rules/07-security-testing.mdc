@@ -12,4 +12,5 @@ alwaysApply: false
 - A future contact form needs server validation, rate limiting, spam protection, and server-only mail credentials.
 - `pnpm check` runs lint, typecheck, format check, and production build. `pnpm test:e2e` needs that build because Playwright starts `pnpm start`.
 - Report a check as passed only after it exits successfully. State environmental gaps as unverified.
+- Exception: during implementation phases 5D.3 to 5D.5 run only `pnpm typecheck` and `pnpm build` (see `00-project.mdc`). E2E, audits, and Lighthouse return in Phase 5D.6.
 - Do not skip Playwright smoke coverage for locale routing, theme switching, or the localized 404.
