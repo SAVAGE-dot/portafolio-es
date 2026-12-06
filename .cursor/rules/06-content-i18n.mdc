@@ -1,0 +1,27 @@
+---
+description: Localization, typed professional content, and confidentiality limits.
+globs: "messages/**/*.json,src/content/**/*.ts,src/i18n/**/*.ts,src/app/**/*.tsx"
+alwaysApply: false
+---
+
+# Content and i18n
+
+- Supported locales are `es` and `en`. `es` is the default. Keep every message key in both catalogs.
+- Put dates, organizations, skill names, and publication status in `src/content`. Put sentences in `messages`.
+- Read user-facing copy with `next-intl`. Do not hardcode it in shared components.
+- Preserve the current pathname when switching locale.
+- Keep Tech Lead inside experience copy. The professional title remains Full Stack Software Engineer.
+- Do not render editorial instructions. The note that technical coordination belongs only in the engagements where that was the role stays in documentation, not in the interface. The verified Castillo de Chancay achievement remains visible.
+- ZEPHYRA and ARM stay project overviews: no features, links, screenshots, or results until the owner confirms them.
+- KipuKitchen and KhipuTicket are owner-declared independent products. Names, types, stacks, and functional domains live in `src/content/capabilities.ts` and the `Products` namespace. Write the names exactly, without trademark symbols. Do not add users, clients, metrics, infrastructure, cloud vendors, AI providers, monitoring vendors, certifications, availability, or deployment status. Niubiz stays a sandbox integration. Do not claim ITIL or ISO compliance. Keep them distinct from the Castillo de Chancay point of sale and the Grupo Kong Help Desk.
+- `independent-pos` and `itsm` are legacy slugs. They only exist as permanent redirects in `next.config.ts`.
+- The Castillo de Chancay document management system stays inside the Castillo experience, and the Android migration stays inside the retail consulting experience. Do not confuse the Castillo system with the Peval Group document management system.
+- The Grupo Kong intranet and Help Desk are case studies built with Laravel and Vue.js, with owner-declared functional domains and no metrics. Their dates are the employment period, not a project schedule. Do not attach the e-commerce figures, technologies, or architecture to them.
+- AI-assisted engineering is a working methodology with Cursor and Claude, under human review. Never use AI Engineer, Prompt Engineer, CTO, or Software Architect as a title, and do not claim model training, AI certifications, or measured productivity gains.
+- Digital Experiences are independent design and development studies. Their brands, copy, and projects are fictional. Never attribute clients, testimonials, commercial results, certifications, or engagements to them, and say so on the case page and in the site footer. Demonstration forms must state that nothing is sent and must not simulate submissions, payments, or confirmed bookings. `experienceRoadmap` is internal: never render planned brands or link to an experience that does not exist.
+- Keep domain lists in the owner's original order. Groups only regroup them, and every domain belongs to exactly one group.
+- Publication states `draft`, `case-study`, `showcase`, and `overview` are internal. Do not render them.
+- `media` galleries stay empty until the owner authorizes screenshots. An empty gallery renders nothing.
+- Case-study prose may describe only facts already stored in experience, impact, or the approved project brief. Do not add architecture, vendors, or metrics to fill a section.
+- Do not publish the legal name, private contact details, or the original CV in the interface.
+- Do not set a production canonical host until a domain is approved. Relative `hreflang` is valid without one.

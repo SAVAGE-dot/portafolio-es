@@ -1,0 +1,22 @@
+---
+description: Module boundaries, feature organization, and Server versus Client Component decisions.
+globs: "src/**/*.ts,src/**/*.tsx"
+alwaysApply: false
+---
+
+# Architecture
+
+- Keep routes and metadata in `src/app`. There are two root layouts: `src/app/(portfolio)/[locale]/layout.tsx` for the portfolio and `src/app/(showcase)/[locale]/layout.tsx` for Digital Experiences sites. Never let a showcase import portfolio chrome, theme, fonts, `globals.css`, or motion.
+- Each experience lives in `src/showcases/<slug>` with its own fonts, CSS Module, art, and components, and is loaded through `src/showcases/registry.ts`. Register it in `src/content/experiences.ts` only when its site, case, and thumbnail all exist. Links from the portfolio to `/showcase` are plain `<a>` elements because the roots differ.
+- `*.module.css` must stay out of the Tailwind loader rule in `next.config.ts`; otherwise it becomes global CSS.
+- Put reusable primitives in `src/components/ui`, brand marks in `src/components/brand`, chrome in `src/components/layout`, and providers in `src/components/providers`.
+- Homepage section links use localized paths such as `/#about`. Do not add navigation targets that do not exist.
+- `src/components/three` holds the Engineering Core scene, geometry, materials, and quality profiles. `src/components/motion` holds motion preferences, the homepage `MotionProvider`, the lazy GSAP scroll scene, and the chapter index. Do not add empty modules.
+- Sections mark motion targets with `data-*` attributes such as `data-chapter`, `data-chapter-heading`, and `data-work-card`. Sections stay Server Components; only the provider and the chapter index are client code.
+- Put feature UI in `src/features/<feature>`. Keep one responsibility per component.
+- Keep verified facts in `src/content` and localized prose in `messages`. Do not mix them.
+- Put routing in `src/i18n`, app settings in `src/config`, and shared helpers in `src/lib`.
+- Import internal modules with `@/`. Prefer named exports. Next.js route files stay default exports.
+- Do not add a database, authentication, Redux, or a separate backend without a demonstrated need.
+- Avoid barrels that create circular imports. Colocate a type with its data unless several features share it.
+- Pass localized strings in from messages. Do not hardcode user-facing copy in reusable components.

@@ -1,0 +1,236 @@
+# Progreso
+
+Actualizado al cerrar la Fase 5D.1, después de las comprobaciones locales. La Fase 5 no está completa: 5C, 5D.2, 5D.3 y 5D.4 siguen pendientes.
+
+## Fase 5D.1 — Experiencias digitales y AUREN
+
+Se partió de todo lo anterior sin reiniciar nada ni instalar dependencias. Engineering Core, animaciones, internacionalización, proyectos profesionales y productos independientes no se tocaron salvo lo indicado.
+
+- **Layouts raíz independientes.**
+  - Las rutas del portafolio se movieron a `src/app/(portfolio)/[locale]`. Las URLs no cambiaron.
+  - Los sitios funcionales viven en `src/app/(showcase)/[locale]/showcase/[slug]` con un layout raíz propio, sin cabecera, pie, tema, fuentes ni `globals.css` del portafolio.
+  - Pasar de un sitio al portafolio es una navegación completa del documento; los enlaces a `/showcase` son `<a>`.
+  - El build con dos layouts raíz, `_not-found` y `next/root-params` compila sin ajustes adicionales.
+- **Hallazgo y corrección en `next.config.ts`.** La regla `*.css` de Turbopack convertía cualquier `*.module.css` en CSS global (clases sin hash, `styles.root` indefinido). Se excluyó `**/*.module.css`. Sin esto, el aislamiento de AUREN era falso aunque el diseño se veía bien.
+- **Registro tipado** en `src/content/experiences.ts`: categorías del portafolio, industrias, estilos, fases 5D.1 a 5D.4, `experiences` (solo AUREN) y `experienceRoadmap` (las ocho, sin renderizar). `Record<ExperienceSlug, …>` en `src/showcases/registry.ts` y un `switch` exhaustivo en la miniatura hacen que una experiencia sin sitio o sin miniatura no compile.
+- **Galería** en `/[locale]/experiences`: barra de las cuatro categorías, filtros por industria y por estilo con `aria-pressed`, y tarjetas con miniatura, marca, descripción, tecnologías, dirección de arte, paleta, «Ver proyecto» y «Abrir sitio funcional». Hoy hay una tarjeta y ningún enlace roto.
+- **Caso creativo** en `/[locale]/experiences/[slug]`: planteamiento, dirección de arte, paleta, tipografía, interacciones, accesibilidad y rendimiento, tecnologías y la naturaleza ficticia del trabajo.
+- **Navegación.** «Experiencias digitales» se añadió a la cabecera, al menú móvil y al pie, después de «Proyectos».
+- **AUREN** (arquitectura, editorial contemporáneo), en ES y EN:
+  - identidad propia: paleta de cinco colores, Instrument Serif y Hanken Grotesk, CSS Modules;
+  - hero con composición SVG original y desplazamiento por `animation-timeline: scroll()`;
+  - manifiesto, explorador de seis proyectos conceptuales con filtro por tipología y ficha, taller de luz (hora y material cambian el cielo, la sombra y el color del mismo SVG), método y contacto;
+  - formulario de demostración que valida y arma un resumen local, y dice que no envía nada;
+  - menú responsive que solo se pliega con JavaScript, aparición progresiva solo bajo el pliegue y movimiento reducido sin animación;
+  - metadatos y `hreflang` propios.
+- **Mensajes.** Espacios `Experiences` y `Auren`, más `Nav.experiences`. 626 claves en ES y 626 en EN, con paridad comprobada por prueba.
+- **Reglas y documentación.** `00-project.mdc`, `01-architecture.mdc` y `06-content-i18n.mdc`, además de `ROADMAP.md` (5D.1 a 5D.4), `ARCHITECTURE.md`, `CONTENT.md`, `DESIGN_SYSTEM.md` y `README.md`.
+
+### Comprobaciones de la Fase 5D.1
+
+- `pnpm typecheck`: correcto.
+- `pnpm lint`: correcto. Única advertencia: la previa de `qa/capture-phase4.mjs`, fuera de Git.
+- `pnpm format:check`: correcto.
+- `pnpm build`: correcto, con 37 páginas estáticas (31 anteriores más galería, caso y sitio en ES y EN).
+- `pnpm test:e2e`: 99 de 99 correctas contra el build de producción, con WebGL por software. Las 80 anteriores no cambiaron.
+- `tests/experiences.spec.ts`, 19 pruebas nuevas:
+  - paridad de claves de `Experiences` y `Auren`;
+  - galería con una sola tarjeta, sin marcas previstas, con enlaces que responden 200;
+  - barra de categorías, filtros y navegación;
+  - caso creativo en ES y EN;
+  - 404 de slugs desconocidos;
+  - metadatos, canonical y `hreflang`;
+  - el sitio no hereda tema, pie, canvas ni capítulos del portafolio y usa su propia fuente y fondo;
+  - el portafolio no carga fuentes ni hojas de AUREN;
+  - anclajes y cambio de idioma;
+  - explorador, taller de luz (ratón y teclado) y formulario sin peticiones de escritura;
+  - móvil sin desbordamiento horizontal;
+  - sin JavaScript;
+  - movimiento reducido y aparición progresiva.
+- Capturas en `qa/phase-5d1/` (fuera de Git): galería, caso, AUREN en escritorio y móvil, menú móvil y taller de luz en dos estados, en ES y EN.
+
+### Límites conocidos de la Fase 5D.1
+
+- Solo AUREN está publicada. Las otras siete previstas no existen y no se muestran.
+- Con una sola experiencia, los filtros no pueden dejar la galería vacía; el mensaje de vacío existe pero solo se probó su ausencia.
+- La barra de categorías enlaza a secciones de `/projects`; los filtros de `/projects` siguen siendo los tres tipos anteriores.
+- No hay WebGL en AUREN. Está previsto en las experiencias de 5D.2 y 5D.3 que lo necesiten.
+- No se midieron Lighthouse ni Core Web Vitals; esa medición corresponde a la Fase 7.
+- Sin publicar ni desplegar.
+
+## Addendum 5B — contenido de producto e ingeniería asistida por IA
+
+Se partió de la Fase 5B ya entregada: escena de scroll, taxonomía de tres tipos, filtros y logros de intranet y Help Desk. No se reinició nada ni se añadieron dependencias. Todos los componentes nuevos son de servidor.
+
+- **Fuente de los hechos.** Lo declaró el propietario. No se inspeccionaron otros repositorios ni proyectos locales.
+- **Productos.**
+  - `kipukitchen`: tipo, stack de siete capas y siete dominios con 53 funciones.
+  - `khiputicket`: tipo, stack React, Python, FastAPI y MySQL, y 27 dominios numerados en seis áreas.
+  - Sin ™ ni ®, sin disponibilidad comercial y sin estado de despliegue.
+- **Casos de Grupo Kong.**
+  - `corporate-intranet`: Laravel y Vue.js, 17 dominios en cinco grupos.
+  - `enterprise-help-desk`: Laravel y Vue.js, 15 capacidades en cinco grupos.
+  - Las fechas se rotulan como periodo en la organización.
+  - Los logros de la experiencia nombran Laravel y Vue.js. Los del comercio electrónico no cambiaron.
+- **Redirecciones.** `independent-pos` e `itsm` redirigen con 308 a los slugs nuevos, con y sin prefijo de idioma.
+- **Trabajo seleccionado.**
+  - Dos composiciones insignia: KipuKitchen y KhipuTicket.
+  - Tres casos profesionales: ERP, gestión documental y modernización.
+  - Seis filas: intranet, Help Desk, POS, comercio electrónico, ZEPHYRA y ARM.
+  - El índice abre con los productos.
+- **Sobre mí.**
+  - Tres dominios de práctica en «Enfoque».
+  - Una tarjeta de ingeniería de software asistida por IA con el texto del propietario y un flujo de cinco pasos en CSS.
+- **Ecosistema.** Grupo «Desarrollo asistido por IA» con nota de que no son certificaciones. El diagrama pasa a siete nodos.
+- **Visuales.** Cuatro SVG conceptuales nuevos.
+- **Galería.** Modelo `media` vacío, que no renderiza nada.
+- **Limpieza.** Se eliminó `ProductMark`, que quedó sin uso.
+- **Mensajes.** 428 claves en ES y 428 en EN, con paridad comprobada por prueba.
+
+### Comprobaciones del addendum
+
+- `pnpm typecheck`: correcto.
+- `pnpm lint`: correcto. Única advertencia: la previa de `qa/capture-phase4.mjs`, fuera de Git.
+- `pnpm format:check`: correcto.
+- `pnpm build`: correcto, con 31 páginas estáticas.
+- `pnpm test:e2e`: 80 de 80 correctas contra el build de producción, con WebGL por software.
+- Cambios en las pruebas existentes, solo donde el contenido cambió por decisión del propietario:
+  - `content.spec.ts` sustituye los slugs anteriores.
+  - La prueba de Grupo Kong ahora exige enlaces a la intranet y al Help Desk; antes exigía que no existieran.
+  - Trabajo seleccionado pasa de 3 a 5 tarjetas.
+  - `theme.spec.ts` usa `khiputicket`.
+  - `projects.spec.ts` añade los dos casos de Kong a la lista de casos profesionales.
+- Pruebas nuevas:
+  - `content.spec.ts`: el comercio electrónico conserva PHP, Laravel, Docker y 50K+, y la intranet y el Help Desk muestran solo Laravel y Vue.js, sin resultados ni cifras.
+  - `products.spec.ts`, 9 pruebas:
+    - KipuKitchen en ES y EN, con stack, 5 grupos más seguridad y móvil, 53 funciones, Niubiz en sandbox, relacionados y contacto;
+    - KhipuTicket con 27 dominios numerados del 01 al 27 en seis áreas y nota de marcos;
+    - intranet (17) y Help Desk (15) con numeración completa y nota de periodo;
+    - redirecciones 308 por idioma y sin prefijo;
+    - cambio de idioma y de tema en una página de producto;
+    - sección de IA y grupo de IA, con siete nodos y sin títulos prohibidos;
+    - paridad de claves;
+    - desborde en 360, 768 y 1440px;
+    - ausencia de errores de consola.
+
+### Revisión visual del addendum
+
+En `qa/phase-5b/addendum/`, fuera de Git, con GPU real en Chromium:
+
+- trabajo seleccionado en escritorio oscuro y claro, y en móvil;
+- la tarjeta de IA en escritorio y en móvil claro;
+- Sobre mí, el ecosistema y Grupo Kong;
+- KipuKitchen en escritorio ES y en móvil EN;
+- KhipuTicket en escritorio claro EN y en móvil ES;
+- intranet, Help Desk y el índice.
+
+No se repitieron las mediciones de rendimiento de 5B.
+
+### Pendiente del addendum
+
+- Capturas autorizadas por el propietario para cada producto y caso.
+- Detalles de arquitectura, como el framework de .NET de KipuKitchen.
+- Estado de despliegue y disponibilidad comercial, sin verificar.
+- URL públicas aprobadas.
+- No hubo push.
+
+## Fase 5B — completado
+
+- Dependencia nueva: `gsap` 3.15.1, que incluye ScrollTrigger. Se instaló con `pnpm add` sin conflictos. Sin Lenis, Motion ni `@gsap/react`. Next.js, React y three no cambiaron.
+- Escena de scroll solo en el inicio: `MotionProvider` importa `scroll-scene.ts` tras la hidratación, en una tarea ociosa, y nunca con movimiento reducido. Todo vive en un `gsap.matchMedia()` que se revierte al desmontar, al cambiar de idioma y al activar movimiento reducido.
+- Transiciones distintas por capítulo, línea de tiempo de experiencia, mapa del ecosistema en SVG, cierre de contacto con líneas convergentes y parallax solo en capas decorativas del trabajo seleccionado.
+- Índice de capítulos fijo desde 80rem, con enlaces reales, `aria-current` y operable con teclado.
+- El core responde al scroll: GSAP escribe solo el progreso y el bucle de R3F lo interpola. En pausa conserva la pose; con movimiento reducido queda en reposo.
+- Core con marcos y cintas más gruesos, más metal y más brillo. En móvil el visual sigue a los llamados y mide hasta 21rem.
+- Contenido: intranet corporativa y Help Desk en Grupo Kong, sin cifras propias. Dos productos independientes, `independent-pos` e `itsm`, con título y resumen y sin stack, clientes, SUNAT ni ITIL. Los slugs existentes no cambiaron. El índice tiene tres secciones y cuatro filtros.
+- `next-themes` 0.4.6 revisado de nuevo: se mantiene `scriptProps` inerte tras la hidratación porque es API pública. Ahora lo cubren pruebas.
+
+Correcciones durante la fase:
+
+- Un core en pausa pintaba un fotograma al hacer scroll. Causa: la medición por scroll de R3F. Se corrigió con `resize={{ scroll: false }}`.
+- Un `ScrollTrigger.refresh()` al cargar las fuentes cancelaba el scroll suave de los anclajes. Se quitó el refresh manual.
+- El montaje de la escena alternaba lecturas de layout y escrituras de estilo por elemento. Ahora lee, escribe y crea triggers en pasadas separadas.
+- `compileAsync`: el cuerpo de la escena se muestra cuando los programas están enlazados.
+
+## Comprobaciones
+
+- Línea base antes de los cambios: `pnpm check` correcto con la advertencia previa de `qa/capture-phase4.mjs`, y 45 de 45 pruebas de Playwright.
+- `pnpm check` (lint, tipos, formato y build): correcto. Única advertencia: la previa de `qa/capture-phase4.mjs`, fuera de Git. 27 páginas estáticas.
+- `pnpm test:e2e`: 70 de 70 correctas contra el build de producción, con WebGL por software. Las 45 anteriores no se modificaron. Antes de `compileAsync` y del montaje por pasadas, la suite pasó también con `--repeat-each=2` (138 de 138). Las 25 nuevas:
+  - `motion.spec.ts`: arranque y revelado; contenido completo sin JavaScript; movimiento reducido sin GSAP ni estilos en línea; reversión al activar movimiento reducido; core en pausa quieto durante el scroll; navegación de ida y vuelta con una escena, un canvas y los mismos triggers; índice de capítulos con anclajes, `aria-current`, teclado y oculto en 1024px; restauración del scroll al volver de un caso; tema antes y después de la escena; remontaje por idioma; el contexto liberado al desmontar no degrada el siguiente core; escena sin WebGL; rutas sin GSAP; scroll completo sin errores.
+  - `content.spec.ts`: intranet y Help Desk en ES y EN; orden cronológico; páginas de productos independientes sin enlaces ni imágenes; filtros; trabajo seleccionado; desborde en 360, 390, 768, 1024, 1440 y 1920px.
+  - `theme.spec.ts`: primer pintado oscuro y claro antes de la hidratación en tres rutas; persistencia con recarga, atrás, adelante e idioma; script inerte tras el remontaje sin advertencias; mismo hash del script en cuatro páginas.
+- Ninguna prueba depende de tiempos fijos: esperan atributos de estado como `data-motion-scene`.
+
+## Mediciones
+
+Build de producción local, Chromium de Playwright sin interfaz y el mismo equipo de la Fase 5A. Resultados en `qa/phase-5b/`, fuera de Git.
+
+Tamaño, gzip calculado sobre los archivos del build con `qa/bundle-split-5b.mjs`:
+
+| Medida                                   | Antes de 5B | Después   |
+| ---------------------------------------- | ----------- | --------- |
+| JS inicial de `/es`                      | 200 916 B   | 201 742 B |
+| Chunk 3D diferido                        | 248 815 B   | 249 033 B |
+| Chunk GSAP diferido, solo en `/es`       | —           | 45 983 B  |
+| JS inicial de `/es/projects`             | 197 006 B   | 196 998 B |
+| JS inicial de `/es/contact` y de un caso | 196 531 B   | 196 531 B |
+
+Las rutas internas precargan un chunk de 5 211 B (antes 4 385 B) con los componentes cliente del inicio. No contiene GSAP; una prueba lo verifica.
+
+Carga y fotogramas con GPU (RTX 3050, D3D11), mediana de 3:
+
+| Medida                                | Antes de 5B           | Después               |
+| ------------------------------------- | --------------------- | --------------------- |
+| JS transferido en `/es` tras 2.5 s    | 413 104 B             | 460 431 B             |
+| LCP de `/es`, escritorio              | 200 ms                | 180 ms                |
+| CLS de `/es`, escritorio / móvil      | 0 / 0.0031            | 0 / 0.0031            |
+| Tareas largas, escritorio             | 4 (305 ms)            | 2 (160 ms)            |
+| Tareas largas, móvil 390              | 1 (57 ms)             | 2 (179 ms)            |
+| Perfil, escritorio / móvil 390        | high / medium         | high / high           |
+| Fotogramas por segundo                | 60.3                  | 60.3                  |
+| Draw calls / triángulos               | 9 / 43 754            | 9 / 43 754            |
+| Draw calls fuera de pantalla          | 0                     | 0                     |
+| Scroll completo, escritorio           | 60.2 fps, p95 16.8 ms | 60.2 fps, p95 16.7 ms |
+| Scroll completo, móvil                | 60.2 fps, p95 16.8 ms | 60.2 fps, p95 16.7 ms |
+| Tareas largas y CLS durante el scroll | 0 y 0                 | 0 y 0                 |
+
+- El perfil móvil de 390px pasa a `high` porque el visual ahora mide 336px y supera el umbral de 260px. El contexto de medición no emula un dispositivo táctil; con puntero táctil la heurística sigue empezando en `medium`.
+- Sondas de la escena (5 cargas): con GPU, el montaje de GSAP no añadió tiempo medible frente a movimiento reducido. Antes del montaje por pasadas, en software, terminaba en una tarea larga de 53 a 65 ms; después, en 3 de 5 cargas no hubo tarea larga en ese punto.
+- `compileAsync`: con GPU y `KHR_parallel_shader_compile`, la espera bloqueante de enlace bajó de 37–46 ms a unos 10 ms con la caché de shaders caliente, y de 579 a 336 ms en la primera carga de un perfil nuevo. Lo que queda son los shaders del `PMREMGenerator`, que three compila de forma síncrona. La mediana de tareas largas con GPU bajó de 136 a 80 ms. Software no tiene compilación paralela.
+- Software (SwiftShader): los fotogramas siguen en 60.3 fps, 8 draw calls, 9 698 triángulos y 0 fuera de pantalla. Las tareas largas de carga no son comparables: durante las mediciones finales corría un emulador con la CPU al 62 %, y las medianas variaron entre 247 y 598 ms según la tanda. La línea base fue de 158 ms.
+- No se ejecutó Lighthouse. Las cifras son de un equipo.
+
+## Revisión visual
+
+En `qa/phase-5b/`, fuera de Git:
+
+- `screens/`: hero de escritorio y móvil en ambos temas, tres poses de scroll del hero, cada capítulo en escritorio y móvil en ambos temas, productos independientes en el inicio y en el índice, la página de `independent-pos`, Grupo Kong, el índice de proyectos y la página completa en ambos temas.
+- `videos/`: scroll completo de escritorio y de móvil, puntero y cámara, cambio de tema, navegación a un caso y al índice con filtros, fallback estático y movimiento reducido. Fotogramas extraídos en `videos/frames/`.
+
+Capturas y vídeos con GPU real en Chromium. Sin desborde horizontal en los seis anchos probados.
+
+## Limitaciones conocidas
+
+- R3F 9.8.2 con three 0.187 imprime en consola la advertencia de obsolescencia de `THREE.Clock`.
+- Cambiar de idioma remonta la escena porque `locale` es el root param del layout.
+- En la primera carga en frío, los shaders del entorno PMREM todavía bloquean el hilo principal.
+- No se probó en dispositivos móviles reales, Safari ni Firefox.
+
+## Pendiente
+
+- Repetir las mediciones por software con el equipo libre.
+- Fase 5C y Fases 6 a 8.
+- Las aprobaciones de material siguen en `docs/PROJECT_ASSETS.md`.
+- No hubo push.
+
+## Siguiente paso
+
+Esperar autorización para la Fase 5C.
+
+## Fase 5A — registro
+
+- Engineering Core 3D procedural con React Three Fiber 9.8.2 y three 0.187.0, fallback SVG equivalente, perfiles `high`, `medium` y `low`, pausa accesible, movimiento reducido, pausa fuera de pantalla y liberación de recursos.
+- Indicador de `pnpm dev` resuelto con `scriptProps` inerte de `next-themes` tras la hidratación.
+- `pnpm check` correcto y 45 de 45 pruebas de Playwright.
+- Medición de referencia: JS inicial transferido 163 989 B, chunk 3D 249 115 B, 60.3 fps, 9 draw calls, 0 fuera de pantalla, CLS 0, tareas largas 3 (233 ms) con GPU y 5 (640 ms) por software. Capturas en `qa/phase-5a/`.

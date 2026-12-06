@@ -1,0 +1,19 @@
+---
+description: Design tokens, typography, theme behavior, and visual accessibility.
+globs: "src/styles/**/*.css,src/components/**/*.tsx,src/features/**/*.tsx"
+alwaysApply: false
+---
+
+# Design system
+
+- Dark is the default identity. Light must remain usable and meet WCAG 2.2 AA contrast for text.
+- Use semantic utilities (`bg-background`, `text-foreground`, `border-border`, `bg-primary-strong`). Do not add raw hex colors in components.
+- `#8B5CF6` is the brand primary. Use `primary-strong` for text on filled controls when the brand violet fails contrast.
+- Display type uses Space Grotesk, body uses Geist, and technical labels use JetBrains Mono. Do not add extra families or unused weights.
+- Keep visible `:focus-visible` outlines. Do not remove them for aesthetics.
+- Respect `prefers-reduced-motion` in global CSS before adding component animation.
+- Avoid generic SaaS cards, neon glow, decorative gradients, emojis, and stock patterns.
+- Phase 5A delivered the WebGL Engineering Core. Keep its PBR palettes per theme, keep colored light in reflections and edges, and avoid neon wireframe looks.
+- Phase 5B gives each chapter its own entrance direction and pace. Keep motion on decorative layers and short distances; parallax never moves text. Ecosystem diagrams stay SVG and CSS, never hover-only, and never show skill percentages.
+- The page container max width is `85rem`. Keep paragraphs near 65 characters.
+- The ES monogram is original. Do not replace it with a code-bracket mark or a copied brand.

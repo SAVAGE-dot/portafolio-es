@@ -1,0 +1,34 @@
+---
+description: Motion, smooth scrolling, and WebGL constraints. Select this rule before adding animation or 3D.
+globs: "src/components/motion/**/*,src/components/three/**/*,src/features/hero/**/*"
+alwaysApply: false
+---
+
+# Motion and WebGL
+
+- Phase 5A installed `three`, `@react-three/fiber`, and `@types/three`. Phase 5B installed `gsap`, which includes ScrollTrigger. Do not add Drei, postprocessing, physics, Lenis, `@gsap/react`, or the Motion package without an authorized phase that needs them.
+- Animation must never block access to content. Provide a static fallback when WebGL or motion is unavailable. Do not add a preloader or hide essential content behind an intro.
+- Honor `prefers-reduced-motion`. Reduced motion renders the core still, ignores the pointer, hides the pause control, and never downloads GSAP.
+- Keep the pause control whenever ambient 3D motion runs. Pausing also freezes the scroll pose of the core.
+- Do not hijack native scrolling, pin sections without a reason, trap focus, or add a custom cursor.
+- Do not add artificial loading delays.
+- Run only one animation engine on the same CSS property of the same element. Do not put Tailwind `scale-*`, `translate-*`, or `rotate-*` utilities on GSAP targets; they write the individual `scale`, `translate`, and `rotate` properties.
+- GSAP lives in `src/components/motion`. `MotionProvider` imports `scroll-scene.ts` dynamically after hydration and only on the homepage. Other routes must not load GSAP.
+- Build the scroll scene inside one `gsap.matchMedia()` scope and revert it on unmount, on a locale change, and when reduced motion turns on.
+- Hide only elements below the fold, and only from JavaScript. Content stays complete without JavaScript. Do not use `autoAlpha`; hidden elements must stay focusable, and focus reveals them.
+- In `scroll-scene.ts`, collect effects first and then read layout, write styles, and create triggers in separate passes. Do not alternate layout reads and style writes per element.
+- Do not call `ScrollTrigger.refresh()` manually. It restores the scroll position and cancels a smooth anchor scroll in progress.
+- GSAP writes only the hero scroll target into a ref. The frame loop interpolates it and owns every 3D transform.
+- Load 3D with `next/dynamic` and `ssr: false` from a Client Component. Keep the hero copy in Server Components.
+- The `data-engineering-core` container keeps its square box, `aria-hidden`, and `pointer-events-none`. The SVG fallback and the canvas share that box so the swap causes no layout shift.
+- Change the sculpture in `src/features/hero/engineering-core-form.ts` so the SVG fallback and the scene stay the same shape.
+- Read the pointer into refs with passive listeners. Do not set React state per frame or per pointer move. Do not add `OrbitControls`.
+- Clamp frame deltas and do not allocate objects inside `useFrame`.
+- Keep `resize={{ scroll: false }}` on the canvas. Scroll measurement would invalidate frames while the core is paused.
+- The scene body stays hidden until `compileAsync` resolves. Configure the environment and palette before it so programs compile with their final defines.
+- Pause the frame loop off-screen and in hidden tabs. Cap device pixel ratio per quality profile.
+- Dispose geometries, materials, environment targets, and PMREM generators on unmount. One canvas at most per page. The context lost on unmount must never demote the next core.
+- Theme changes retint materials in place. Do not render both themes at once.
+- Do not generate PMREM environments in the `low` profile. CPU rasterizers block the main thread for more than a second.
+- Do not use the user agent for quality decisions. Do not store or send renderer names or device hints.
+- Debug readouts stay behind `NODE_ENV === "development"` and `?core-debug`.

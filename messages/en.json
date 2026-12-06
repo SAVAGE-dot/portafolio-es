@@ -1,0 +1,858 @@
+{
+  "Metadata": {
+    "siteName": "Ernesto Silva",
+    "title": "Ernesto Silva · Full Stack Software Engineer",
+    "description": "Portfolio of Ernesto Silva, a full stack software engineer in Lima, Peru. Experience across ERP, document management, point of sale, e-commerce, and APIs, plus independent products such as KipuKitchen and KhipuTicket.",
+    "projectsTitle": "Projects",
+    "projectsDescription": "Verified professional case studies, independent products, and personal projects by Ernesto Silva.",
+    "projectDescription": "A professional case study or personal project by Ernesto Silva.",
+    "contactTitle": "Contact",
+    "contactDescription": "Conversations about professional opportunities, software development, and technical collaborations."
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "present": "Present"
+  },
+  "Nav": {
+    "primary": "Primary",
+    "menu": "Menu",
+    "home": "Home",
+    "work": "Work",
+    "experiences": "Digital experiences",
+    "about": "About",
+    "experience": "Experience",
+    "contact": "Let's talk",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Locale": {
+    "label": "Language",
+    "es": "Español",
+    "en": "English",
+    "esShort": "ES",
+    "enShort": "EN"
+  },
+  "Theme": {
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "Footer": {
+    "title": "Full Stack Software Engineer",
+    "location": "Lima, Peru",
+    "navigation": "Footer"
+  },
+  "Home": {
+    "chapter": "Introduction",
+    "eyebrow": "Full Stack Software Engineer",
+    "headlineLead": "Building systems.",
+    "headlineTail": "Creating impact.",
+    "summary": "I turn complex business challenges into scalable software and meaningful digital experiences.",
+    "location": "Lima, Peru",
+    "concept": "Engineering beyond code",
+    "exploreWork": "Explore my work",
+    "letsTalk": "Let's talk",
+    "scroll": "02 Impact",
+    "pauseMotion": "Pause animation",
+    "resumeMotion": "Resume animation"
+  },
+  "Chapters": {
+    "label": "Page chapters"
+  },
+  "Impact": {
+    "chapter": "Impact",
+    "title": "Engineering impact",
+    "intro": "Real-world results from building and optimizing enterprise software.",
+    "critical-records": {
+      "label": "Critical records centralized",
+      "context": "Document management system"
+    },
+    "processing-speed": {
+      "label": "Processing speed improvement",
+      "context": "Node.js modernization"
+    },
+    "concurrent-users": {
+      "label": "Concurrent users",
+      "context": "Java transactional modules"
+    },
+    "monthly-transactions": {
+      "label": "Monthly transactions",
+      "context": "E-commerce with PHP and Laravel"
+    }
+  },
+  "About": {
+    "chapter": "About",
+    "headline": "Software engineering with a business mindset.",
+    "narrative": "For nearly four years I have built full stack software around real business problems. The work spans enterprise systems, software architecture, legacy modernization, and performance optimization. Where the engagement called for it, I also coordinated delivery and implementation, including a three-month project with a technical assistant.",
+    "philosophyTitle": "Philosophy",
+    "philosophyBody": "Software matters when it turns a business problem into a system that is clear, fast, and maintainable.",
+    "sinceTitle": "Experience",
+    "sinceBody": "Building software professionally since 2022.",
+    "locationTitle": "Location",
+    "location": "Lima, Peru",
+    "expertiseTitle": "Focus",
+    "expertiseBody": "Full stack development, software architecture, enterprise systems, legacy modernization, and performance optimization.",
+    "domainsLabel": "Practice domains",
+    "domains": {
+      "software": "Software Engineering",
+      "product": "Product Engineering",
+      "ai": "AI-Assisted Software Engineering"
+    },
+    "aiTitle": "AI-Assisted Software Engineering",
+    "aiBody": "I combine traditional software engineering with advanced AI-assisted development tools to accelerate implementation, improve code quality, and strengthen engineering workflows. I use assistants such as Cursor and Claude to support architecture, coding, refactoring, documentation, and testing, while maintaining technical judgment and human validation throughout the development process.",
+    "workflowTitle": "Workflow",
+    "workflowNote": "AI speeds up specific tasks. Technical decisions, review, and final validation remain the engineer's responsibility.",
+    "workflow": {
+      "requirements": {
+        "title": "Requirements and Architecture",
+        "body": "The engineer sets the scope and the decisions; AI helps explore options."
+      },
+      "implementation": {
+        "title": "AI-Assisted Implementation",
+        "body": "AI speeds up writing code; the engineer directs every change."
+      },
+      "review": {
+        "title": "Code Review and Refactoring",
+        "body": "Every change is reviewed before it is accepted; AI supports refactoring."
+      },
+      "testing": {
+        "title": "Testing and Validation",
+        "body": "Automated tests and human verification of behavior."
+      },
+      "delivery": {
+        "title": "Optimization and Delivery",
+        "body": "The engineer is accountable for what ships."
+      }
+    }
+  },
+  "Profile": {
+    "education": "Education",
+    "languages": "Languages",
+    "present": "Present"
+  },
+  "Roles": {
+    "techLead": "Tech Lead",
+    "leadFullStack": "Lead Full Stack Developer",
+    "dotnetBackend": ".NET Backend Developer",
+    "fullStack": "Full Stack Developer"
+  },
+  "Experience": {
+    "chapter": "Experience",
+    "title": "Professional experience",
+    "intro": "A practice built across enterprise systems, modernization, and digital products.",
+    "castillo-de-chancay": {
+      "lifecycle": "Technical coordination of the development lifecycle.",
+      "supervision": "Supervision of a technical assistant during a three-month project.",
+      "erp": "Design and implementation of an ERP using Python and React.",
+      "documents": "Implementation of a document management system.",
+      "pos": "Development of POS and billing solutions.",
+      "inventory": "Ticket issuance and real-time inventory control."
+    },
+    "retail-consulting": {
+      "nodeMigration": "Migration from Node.js v6 to v22.",
+      "processingSpeed": "40% improvement in processing speed.",
+      "javaRefactor": "Java transactional module refactoring.",
+      "apiLatency": "25% reduction in API latency under loads of more than 10,000 concurrent users.",
+      "android": "Android application migration and Google Play publication.",
+      "businessLogic": "Optimization of more than 50 business logic functions.",
+      "stability": "20% improvement in stability during high transaction demand."
+    },
+    "peval-group": {
+      "documents": "Development of a document management system using .NET 6 and C#.",
+      "records": "Centralization of more than 500,000 critical records.",
+      "api": "REST API development.",
+      "sql": "SQL Server stored procedure optimization.",
+      "queryTime": "35% reduction in query execution times.",
+      "solid": "Application of SOLID and Clean Code principles."
+    },
+    "grupo-kong": {
+      "ecommerce": "Development and maintenance of e-commerce platforms using PHP and Laravel.",
+      "transactions": "Platforms supporting more than 50,000 monthly transactions.",
+      "payments": "Payment gateway integrations.",
+      "conversion": "Contribution to a 12% increase in digital sales conversion.",
+      "docker": "Docker development environment automation.",
+      "deployments": "30% reduction in deployment errors.",
+      "intranet": "Built a corporate intranet with Laravel and Vue.js.",
+      "helpDesk": "Built an enterprise Help Desk system with Laravel and Vue.js."
+    }
+  },
+  "Skills": {
+    "chapter": "Technology",
+    "title": "Technology ecosystem",
+    "intro": "Tools applied in business systems, grouped by the domain where they are used.",
+    "backend": "Backend engineering",
+    "frontend": "Frontend engineering",
+    "mobile": "Mobile development",
+    "databases": "Databases",
+    "cloud": "Cloud and DevOps",
+    "engineering": "Software architecture",
+    "architectureLabel": "Software architecture",
+    "performanceLabel": "Performance optimization",
+    "databaseLabel": "Database optimization",
+    "ai": "AI-Assisted Development",
+    "aiNote": "Tools and workflow practices, not certifications.",
+    "agentsLabel": "Agent-assisted development",
+    "contextLabel": "Context engineering",
+    "promptingLabel": "Structured prompting",
+    "testingLabel": "Automated testing",
+    "reviewLabel": "Code review",
+    "documentationLabel": "Technical documentation",
+    "diagramNote": "Separate practice domains. This is not one combined system."
+  },
+  "Languages": {
+    "es": "Spanish",
+    "en": "English",
+    "native": "Native",
+    "technicalReading": "Technical reading proficiency"
+  },
+  "SelectedWork": {
+    "chapter": "Work",
+    "title": "Selected work",
+    "intro": "Independent products, business systems delivered in professional practice, and personal projects.",
+    "personalLabel": "Personal project",
+    "personalSummary": "Personal project for retail.",
+    "independentHeading": "Independent products",
+    "independentLabel": "Independent product",
+    "professionalHeading": "Professional work",
+    "moreHeading": "More projects",
+    "viewAll": "View all projects",
+    "viewCase": "View case",
+    "viewProduct": "View product"
+  },
+  "Projects": {
+    "title": "Projects",
+    "intro": "Independent products, professional case studies of enterprise systems, and personal projects for retail.",
+    "professionalLabel": "Professional project",
+    "personalLabel": "Personal project",
+    "independentLabel": "Independent product",
+    "summary": "Personal project for retail.",
+    "back": "Back to projects",
+    "filterLabel": "Filter projects",
+    "filterAll": "All",
+    "filterProfessional": "Professional",
+    "filterIndependent": "Independent products",
+    "filterPersonal": "Personal",
+    "professionalHeading": "Professional work",
+    "independentHeading": "Independent products",
+    "independentIntro": "Products of my own, kept apart from client engagements and their results.",
+    "personalHeading": "Personal projects"
+  },
+  "Products": {
+    "label": "Independent product",
+    "typeTitle": "Type",
+    "industryTitle": "Industry",
+    "platformsTitle": "Platforms",
+    "domainsTitle": "Functional domains",
+    "domainCount": "{count} functional domains",
+    "stackTitle": "Technologies",
+    "identityTitle": "Product identity",
+    "conceptual": "Conceptual illustration. Not a product screenshot or a diagram of its topology.",
+    "relatedTitle": "Related projects",
+    "contactTitle": "Want to talk about this product?",
+    "contactBody": "I can walk through its functional scope and the technical decisions behind it.",
+    "contactAction": "Let's talk",
+    "galleryTitle": "Screenshots",
+    "kipukitchen": {
+      "type": "Restaurant Management Platform",
+      "summary": "A platform for running restaurant operations: dining room and orders, kitchen, cash register, purchasing and inventory, staff, electronic invoicing, and security, with web, mobile, and desktop applications.",
+      "identity": "A product of my own, built independently. It is separate from the point of sale built for Castillo de Chancay.",
+      "industry": "Restaurants and food service",
+      "platforms": "Web, mobile, and desktop",
+      "layers": {
+        "web": "Web frontend",
+        "backend": "Backend",
+        "database": "Database",
+        "mobile": "Mobile app",
+        "desktop": "Desktop app",
+        "invoicing": "Electronic invoicing",
+        "payments": "Payments"
+      },
+      "ecosystemTitle": "Multiplatform ecosystem",
+      "ecosystemIntro": "The product spans three surfaces, each with its own technology. The backend uses PHP and Laravel, with MySQL as the database.",
+      "platformNames": {
+        "web": "Web",
+        "mobile": "Mobile",
+        "desktop": "Desktop"
+      },
+      "domainsIntro": "Features are grouped by area of restaurant operations.",
+      "groups": {
+        "operations": "Restaurant Operations",
+        "purchasing": "Purchasing and Inventory",
+        "reporting": "Reporting and Analytics",
+        "people": "Human Resources",
+        "administration": "Administration",
+        "security": "Security",
+        "mobile": "Mobile Application"
+      },
+      "securityIntro": "Access controls, traceability, and protection of the restaurant environment.",
+      "mobileIntro": "The mobile app, built with Flutter, brings these features to the dining room, the kitchen, and delivery.",
+      "features": {
+        "dashboard": "Dashboard",
+        "liveOverview": "Real-time restaurant operational overview",
+        "tables": "Tables and dining areas",
+        "tableOrders": "Table orders",
+        "takeaway": "Takeaway orders",
+        "menu": "Menu management",
+        "dayNightMenus": "Day and night menus",
+        "kitchen": "Kitchen management",
+        "dishReady": "Dish-ready notifications",
+        "cashRegister": "Cash register",
+        "cashClosing": "Daily cash closing",
+        "sales": "Sales",
+        "reservations": "Reservations",
+        "purchases": "Purchase registration",
+        "purchaseOrders": "Purchase orders",
+        "suppliers": "Suppliers",
+        "ingredients": "Ingredient inventory",
+        "waste": "Waste management",
+        "assets": "Asset inventory",
+        "expenses": "Expenses",
+        "generalReports": "General reports",
+        "customReports": "Custom reports",
+        "attendanceReports": "Attendance reports",
+        "purchaseProjections": "Purchasing projections",
+        "historicalComparison": "Historical comparisons",
+        "attendance": "Employee attendance tracking",
+        "timeClock": "Public time clock",
+        "shifts": "Shifts",
+        "humanResources": "Human resources",
+        "accounts": "Accounts and access management",
+        "settings": "Restaurant configuration",
+        "sunat": "SUNAT electronic invoicing",
+        "creditNotes": "Credit notes",
+        "promotions": "Menu promotions",
+        "menuSchedules": "Menu schedules",
+        "loyalty": "Customer loyalty",
+        "niubiz": "Niubiz sandbox",
+        "authentication": "Authentication and roles",
+        "permissions": "Roles and permissions",
+        "auditLogs": "Audit logs",
+        "allowedNetworks": "Allowed IP networks",
+        "videoSurveillance": "Video surveillance",
+        "trustedDevices": "Trusted devices",
+        "mobileOrders": "Dining area and order management",
+        "mobileKitchen": "Kitchen",
+        "delivery": "Delivery",
+        "mobileAttendance": "Attendance tracking",
+        "mobileInventory": "Inventory consultation",
+        "mobileReports": "Reports",
+        "mobileLoyalty": "Customer loyalty",
+        "sunatQueue": "SUNAT queue",
+        "qrPayments": "QR payments",
+        "appLock": "PIN or biometric locking"
+      },
+      "invoicingTitle": "SUNAT electronic invoicing",
+      "invoicingBody": "Administration includes SUNAT electronic invoicing and credit notes. The mobile app includes a SUNAT queue.",
+      "paymentsTitle": "Payments with Niubiz",
+      "paymentsStatus": "Sandbox",
+      "paymentsBody": "The Niubiz integration runs in a sandbox environment. It is not a certified integration and is not active in production."
+    },
+    "khiputicket": {
+      "type": "Enterprise IT Service Management Platform",
+      "summary": "A platform for managing IT services end to end: incidents, requests, changes, assets and configuration, operations, governance, and security, across 27 functional domains.",
+      "identity": "A product of my own, built independently. It is separate from the enterprise Help Desk built at Grupo Kong.",
+      "industry": "IT Service Management (ITSM)",
+      "layers": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "database": "Database"
+      },
+      "areasTitle": "27 domains in six areas",
+      "areasIntro": "Domains keep their original numbering and are grouped by area for easier reading.",
+      "areas": {
+        "service": "Service Management",
+        "configuration": "Assets and Configuration",
+        "operations": "IT Operations",
+        "governance": "Governance and Security",
+        "business": "Business and Financial Management",
+        "intelligence": "Automation, Intelligence and Experience"
+      },
+      "domains": {
+        "incidents": "Incident Management",
+        "requests": "Service Request Management and Service Catalog",
+        "problems": "Problem Management",
+        "changes": "Change Management",
+        "releases": "Release and Deployment Management",
+        "cmdb": "Configuration Management Database (CMDB)",
+        "assets": "IT Asset Management (ITAM)",
+        "selfService": "Self-Service Portal",
+        "knowledge": "Knowledge Management",
+        "serviceLevels": "Service Level Management (SLM/SLA)",
+        "analytics": "Analytics and Reporting",
+        "automation": "Automation, AI and Integrations",
+        "events": "Event Management and Monitoring",
+        "availability": "Availability Management",
+        "capacity": "Capacity and Performance Management",
+        "continuity": "IT Service Continuity Management (ITSCM)",
+        "finance": "IT Financial Management (ITFM/FinOps)",
+        "suppliers": "Supplier Management",
+        "portfolio": "Service Portfolio Management",
+        "demand": "Demand Management",
+        "security": "Information Security Management (ISM)",
+        "grc": "Governance, Risk and Compliance (GRC)",
+        "identity": "Identity and Access Management (IAM)",
+        "projects": "Project and Task Management",
+        "experience": "Surveys and Employee Experience (XLA)",
+        "rbac": "Administration, Roles and Permissions (RBAC)",
+        "audit": "Auditing and Traceability"
+      },
+      "frameworkNote": "The domains describe the product's functional scope. They do not imply ITIL certification, ISO compliance, or any other formal accreditation."
+    }
+  },
+  "Cases": {
+    "contextTitle": "Context",
+    "organization": "Organization",
+    "role": "Role",
+    "period": "Period",
+    "challengeTitle": "Challenge",
+    "contributionTitle": "My contribution",
+    "stackTitle": "Technologies",
+    "outcomesTitle": "Verified outcomes",
+    "relatedTitle": "Related experience",
+    "viewExperience": "View in experience",
+    "next": "Next project",
+    "conceptual": "Conceptual representation. It is not an infrastructure diagram or a screenshot of the system.",
+    "nodeGroup": "Node.js migration",
+    "javaGroup": "Java transactional module",
+    "capabilitiesTitle": "Functional capabilities",
+    "employmentPeriod": "Time at the organization",
+    "employmentNote": "This is the employment period, not a project schedule.",
+    "corporate-intranet": {
+      "title": "Corporate Intranet",
+      "summary": "A corporate intranet built with Laravel and Vue.js that brings together internal communications, documents, collaboration, and employee services.",
+      "category": "Enterprise Solution",
+      "challenge": "The assignment was to bring internal communications, knowledge, collaboration, and employee services together in a single corporate intranet.",
+      "groups": {
+        "communication": "Internal communications",
+        "knowledge": "Documents and knowledge",
+        "collaboration": "Collaboration",
+        "people": "People and employee services",
+        "platform": "Platform and administration"
+      },
+      "domains": {
+        "news": "News portal and internal communications",
+        "directory": "Employee directory and organizational chart",
+        "documents": "Document management and file repository",
+        "knowledge": "Knowledge base and internal wikis",
+        "workspaces": "Collaborative workspaces and groups",
+        "calendar": "Corporate calendar and event management",
+        "announcements": "Internal announcements and classifieds",
+        "culture": "Organizational culture, social wall, and kudos",
+        "surveys": "Surveys, voting, and suggestion box",
+        "onboarding": "Onboarding and basic LMS training",
+        "rooms": "Meeting room and physical space reservations",
+        "selfService": "Employee self-service for payslips, vacations, and certificates",
+        "launcher": "Application launcher, SSO, and shortcuts",
+        "search": "Intelligent global search",
+        "tasks": "Task and lightweight project management",
+        "analytics": "Usage analytics and engagement",
+        "administration": "Administration, roles, and permissions"
+      }
+    },
+    "enterprise-help-desk": {
+      "title": "Enterprise Help Desk",
+      "summary": "A Help Desk system built with Laravel and Vue.js to receive, assign, and resolve tickets from several channels under service levels.",
+      "category": "Enterprise Solution",
+      "challenge": "The assignment was to centralize support in one ticket inbox fed by several channels, with assignment, service levels, and self-service.",
+      "groups": {
+        "tickets": "Tickets and channels",
+        "service": "Service levels and administration",
+        "selfService": "Self-service and conversation",
+        "customers": "Customers and satisfaction",
+        "insights": "Metrics and integrations"
+      },
+      "domains": {
+        "inbox": "Unified ticket management inbox",
+        "omnichannel": "Omnichannel capture through email, web, chat, telephone, WhatsApp, and social networks",
+        "routing": "Automatic routing and assignment",
+        "serviceLevels": "SLA management and escalations",
+        "selfService": "User self-service portal",
+        "knowledge": "Knowledge base, FAQ, and guides",
+        "liveChat": "Live chat and instant messaging",
+        "automation": "Chatbots, automated responses, macros, and templates",
+        "customers": "Customer, user, and organization management",
+        "satisfaction": "CSAT and NPS satisfaction surveys",
+        "collision": "Agent collision detection",
+        "timeTracking": "Time tracking",
+        "reporting": "Real-time reports, metrics, and dashboards",
+        "integrations": "CRM, Slack, Teams, API integrations, and webhooks",
+        "administration": "Agent, group, and business-hours administration"
+      }
+    },
+    "enterprise-erp": {
+      "title": "Enterprise ERP",
+      "summary": "Design and implementation of an ERP with Python and React to centralize administrative, operational, and resource processes.",
+      "category": "Enterprise systems",
+      "challenge": "The engagement was to bring administrative, operational, and resource processes into one system."
+    },
+    "document-management": {
+      "title": "Document management system",
+      "summary": "Document management system built with .NET 6 and C# to centralize critical records and expose them through an API.",
+      "category": "Document management",
+      "challenge": "The system had to centralize a large volume of critical records and serve them through a REST API."
+    },
+    "pos-billing": {
+      "title": "POS and billing",
+      "summary": "Point of sale, billing, ticket issuance, and real-time inventory control.",
+      "category": "Operations",
+      "challenge": "Operations needed sales, billing, ticket issuance, and inventory control during periods of high visitor demand."
+    },
+    "legacy-modernization": {
+      "title": "Legacy modernization",
+      "summary": "Migration from Node.js v6 to v22, and a separate refactor of the Java transactional module.",
+      "category": "Modernization",
+      "challenge": "The legacy platform and the Java transactional module were modernized as separate efforts, and their results stay separate."
+    },
+    "ecommerce-platforms": {
+      "title": "E-commerce platforms",
+      "summary": "Development and maintenance of e-commerce platforms with PHP and Laravel.",
+      "category": "E-commerce",
+      "challenge": "The platforms had to support transactions, integrate payment gateways, and reduce errors in the deployment environment."
+    }
+  },
+  "Services": {
+    "chapter": "Services",
+    "title": "Services",
+    "intro": "Concrete ways to collaborate on software development, enterprise systems, and modernization.",
+    "action": "Let's talk",
+    "full-stack": {
+      "title": "Full stack software development",
+      "body": "Business products and systems across interface, API, and server logic."
+    },
+    "enterprise": {
+      "title": "Enterprise systems and ERP",
+      "body": "Design and implementation of systems that organize administrative and operational processes."
+    },
+    "apis": {
+      "title": "API development and integrations",
+      "body": "REST APIs and integrations between systems, including payment gateways when a project requires them."
+    },
+    "modernization": {
+      "title": "Legacy system modernization",
+      "body": "Migration and refactoring of existing platforms, with each system's result kept separate."
+    },
+    "performance": {
+      "title": "Performance optimization",
+      "body": "Improvement of queries, APIs, and business logic in systems that are already in use."
+    },
+    "consulting": {
+      "title": "Technical consulting",
+      "body": "Technical coordination of the development lifecycle when the engagement calls for it."
+    }
+  },
+  "ContactCta": {
+    "chapter": "Contact",
+    "headline": "Let's build something meaningful.",
+    "body": "Let's talk about professional opportunities, software projects, and technical collaborations.",
+    "action": "Let's talk"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "headline": "Let's build something meaningful.",
+    "body": "This page opens a conversation about professional opportunities, software development, and technical collaborations.",
+    "location": "Lima, Peru"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The requested page is not part of this portfolio.",
+    "home": "Back to home"
+  },
+  "Experiences": {
+    "metaTitle": "Digital experiences",
+    "metaDescription": "Original websites and landing pages built as independent web design and development studies, each with its own identity, motion, and interaction. By Ernesto Silva.",
+    "eyebrow": "Collection",
+    "title": "Digital experiences",
+    "intro": "Original websites and landing pages for different industries. Each one has its own identity, typography, palette, and interactions, and is built as an independent piece.",
+    "scope": "These are independent design and development studies. The brands, copy, and projects are fictional and do not represent clients, commercial results, or engagements.",
+    "growth": "The collection is published in phases and only shows finished experiences.",
+    "categories": {
+      "label": "Portfolio categories",
+      "current": "You are here",
+      "enterprise": "Enterprise solutions",
+      "independent": "Independent products",
+      "experiences": "Digital experiences",
+      "engineering": "Engineering and modernization"
+    },
+    "filters": {
+      "industryLabel": "Industry",
+      "styleLabel": "Visual style",
+      "allIndustries": "All",
+      "allStyles": "All",
+      "empty": "No published experience matches those filters."
+    },
+    "industries": {
+      "architecture": "Architecture",
+      "cosmetics": "Cosmetics",
+      "automotive": "Automotive",
+      "saas": "SaaS",
+      "agriculture": "Agriculture",
+      "gastronomy": "Gastronomy",
+      "creative-agency": "Creative agency",
+      "hospitality": "Hospitality"
+    },
+    "styles": {
+      "editorial": "Editorial",
+      "minimal": "Minimalist",
+      "futuristic": "Futuristic",
+      "cinematic": "Cinematic",
+      "bento": "Bento",
+      "organic": "Organic",
+      "luxury": "Luxury",
+      "brutalist": "Neo-brutalist"
+    },
+    "paletteNames": {
+      "paper": "Paper",
+      "ink": "Ink",
+      "travertine": "Travertine",
+      "terracotta": "Terracotta",
+      "pine": "Pine"
+    },
+    "card": {
+      "industry": "Industry",
+      "style": "Style",
+      "artDirection": "Art direction",
+      "technologies": "Technologies",
+      "typography": "Typography",
+      "palette": "Palette",
+      "viewProject": "View project",
+      "openSite": "Open the working site",
+      "independent": "Independent study"
+    },
+    "case": {
+      "back": "Back to digital experiences",
+      "openSite": "Open the working site",
+      "previewLabel": "Preview of the main composition",
+      "briefTitle": "Brief",
+      "directionTitle": "Art direction",
+      "paletteTitle": "Palette",
+      "typographyTitle": "Typography",
+      "displayFont": "Headlines",
+      "textFont": "Text",
+      "interactionsTitle": "Working interactions",
+      "qualityTitle": "Accessibility, motion, and performance",
+      "stackTitle": "Technologies",
+      "natureTitle": "Nature of the work",
+      "natureBody": "An independent web design and development study. The brand, copy, and projects are fictional, there is no client and no commercial result, and the graphics are original compositions. The form is a demonstration and sends no data.",
+      "qualityLabels": {
+        "accessibility": "Accessibility",
+        "motion": "Motion",
+        "performance": "Performance",
+        "seo": "SEO and languages"
+      }
+    },
+    "items": {
+      "auren": {
+        "tagline": "Editorial website for an architecture studio",
+        "description": "AUREN: an editorial contemporary architecture website with a project explorer, an interactive light atelier, and a responsive layout, in Spanish and English.",
+        "brief": "An imaginary architecture studio needs a site that reads like a publication: few words, plenty of air, and pieces that explain how light and material change a building.",
+        "artDirection": "Contemporary editorial: warm paper, near-black ink, travertine, and a single terracotta accent. Serif headlines set against a sober geometric text face, with facades drawn as vector compositions.",
+        "interactions": {
+          "first": {
+            "title": "Project explorer",
+            "body": "Six fictional projects that filter by typology. Selecting one updates its sheet with program, materials, and light strategy."
+          },
+          "second": {
+            "title": "Light atelier",
+            "body": "An hour control and a material picker change the sky, the shadow, and the color of one SVG facade."
+          },
+          "third": {
+            "title": "Demonstration form",
+            "body": "It validates the fields and prepares a summary in the browser. It states explicitly that it sends and stores nothing."
+          },
+          "fourth": {
+            "title": "Responsive navigation",
+            "body": "A sticky header with a collapsible menu on small screens, closing with Escape, and links that stay visible even if JavaScript does not load."
+          }
+        },
+        "quality": {
+          "accessibility": "Semantic HTML, visible focus, 44 pixel touch targets, and a label on every field. The main color pairs exceed 4.5:1.",
+          "motion": "Progressive section reveal and a subtle drift of the main composition. With reduced motion everything is off and the content never depends on animation.",
+          "performance": "No animation library and no bitmap images: all artwork is SVG. The fonts and the stylesheet load only on this route.",
+          "seo": "Its own metadata and language alternates, full content in Spanish and English, and a continuous heading structure."
+        }
+      }
+    },
+    "notFound": {
+      "title": "This experience does not exist",
+      "body": "The link does not match any published experience.",
+      "back": "See digital experiences"
+    }
+  },
+  "Auren": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demonstration digital experience. AUREN is a fictional brand.",
+      "back": "Back to the case in the portfolio"
+    },
+    "nav": {
+      "label": "Primary",
+      "home": "AUREN, home",
+      "language": "Language",
+      "open": "Open menu",
+      "close": "Close menu",
+      "projects": "Work",
+      "atelier": "Light atelier",
+      "process": "Method",
+      "contact": "Contact"
+    },
+    "hero": {
+      "kicker": "Contemporary architecture studio",
+      "title": "Architecture measured by <em>light</em>.",
+      "lede": "AUREN designs houses, cultural spaces, and workplaces from the path of the sun and the weight of materials.",
+      "ctaProjects": "See the work",
+      "ctaAtelier": "Try the light",
+      "caption": "Facade study, 10:00 am"
+    },
+    "manifesto": {
+      "label": "Manifesto",
+      "title": "A house is not decorated. It is <em>oriented</em>, weighed, and left to breathe.",
+      "principles": {
+        "light": {
+          "title": "Light first",
+          "body": "Every volume starts with a question: where does the sun land at ten and at four."
+        },
+        "mass": {
+          "title": "Honest mass",
+          "body": "Stone, oak, bronze, and concrete are shown as they are. Texture does the ornament."
+        },
+        "silence": {
+          "title": "Useful silence",
+          "body": "Fewer pieces and better proportions. Emptiness is designed too."
+        }
+      }
+    },
+    "projects": {
+      "label": "Work",
+      "title": "Six projects, three scales",
+      "intro": "Conceptual projects made for this visual study. Filter by typology and select one to read its idea.",
+      "filterLabel": "Filter by typology",
+      "all": "All",
+      "selected": "Selected project",
+      "concept": "A conceptual project. It does not exist as a built work.",
+      "programTitle": "Program",
+      "materialsTitle": "Materials",
+      "lightTitle": "Light strategy",
+      "typologies": {
+        "residential": "Residential",
+        "cultural": "Cultural",
+        "work": "Work"
+      },
+      "items": {
+        "casa-lomas": {
+          "name": "Casa Lomas",
+          "summary": "Three stepped volumes on a hillside.",
+          "program": "A single-family house with a service court and a lookout terrace.",
+          "materials": "Travertine, dark pine, and bands of concrete.",
+          "light": "Terraces that shade the lower floor at noon and open to the sunset."
+        },
+        "patio-seis": {
+          "name": "Patio Seis",
+          "summary": "Six rooms around a stone courtyard.",
+          "program": "Shared housing with a central courtyard and a perimeter circulation.",
+          "materials": "Travertine, pine wood, and terracotta ceramic.",
+          "light": "Overhead light filtered by the courtyard, with galleries that spread the shade."
+        },
+        "pabellon-aire": {
+          "name": "Pabellón Aire",
+          "summary": "A continuous arcade for temporary exhibitions.",
+          "program": "An open cultural pavilion with five arches and a light roof.",
+          "materials": "Pale travertine and dark steel frames.",
+          "light": "Arches facing west that frame the golden afternoon light."
+        },
+        "archivo-sur": {
+          "name": "Archivo Sur",
+          "summary": "A low vault for keeping and consulting.",
+          "program": "An archive and reading room under a curved roof.",
+          "materials": "Travertine, bronze, and a polished stone floor.",
+          "light": "A band of light at the ridge that keeps direct sun off the papers."
+        },
+        "taller-cobre": {
+          "name": "Taller Cobre",
+          "summary": "Four sawtooth bays for working in north light.",
+          "program": "A craft workshop with a sawtooth roof and a loading court.",
+          "materials": "Travertine, a copper-toned roof, and clear glass.",
+          "light": "Vertical skylights that give even light without glare."
+        },
+        "torre-fina": {
+          "name": "Torre Fina",
+          "summary": "A slender tower protected by vertical fins.",
+          "program": "High-rise offices with floor plates and a compact core.",
+          "materials": "A dark pine facade and pale stone fins.",
+          "light": "Fins that filter low sun and keep the view outward."
+        }
+      }
+    },
+    "atelier": {
+      "label": "Light atelier",
+      "title": "Move the sun. Change the material.",
+      "intro": "A model to understand how the hour and the stone change one facade.",
+      "caption": "{material} at {time}",
+      "materialLegend": "Facade material",
+      "hourLabel": "Time of day",
+      "disclaimer": "A schematic illustration. It is not a solar simulation or a technical calculation.",
+      "light": {
+        "low": "Low sun: long shadows and warm color across the facade.",
+        "mid": "Mid sun: defined shadows and a clear reading of the joints.",
+        "high": "High sun: short shadows and an almost flat facade."
+      },
+      "materials": {
+        "travertine": {
+          "name": "Travertine",
+          "note": "Pale and porous. It returns light softly."
+        },
+        "concrete": {
+          "name": "Concrete",
+          "note": "Gray and matte. It makes every shadow visible."
+        },
+        "oak": {
+          "name": "Oak",
+          "note": "Warm and grained. It gains depth at sunset."
+        },
+        "bronze": {
+          "name": "Bronze",
+          "note": "Dark and dense. It absorbs light and marks the volume."
+        }
+      }
+    },
+    "process": {
+      "label": "Method",
+      "title": "Four decisions, in order",
+      "intro": "A working order repeated on every project, from the large to the small.",
+      "steps": {
+        "site": {
+          "title": "Site",
+          "body": "The sun, the wind, and the slope are measured before a line is drawn."
+        },
+        "volume": {
+          "title": "Volume",
+          "body": "The mass of the building and its relation to the void are set."
+        },
+        "material": {
+          "title": "Material",
+          "body": "A few materials are chosen and tested for how they age in the light."
+        },
+        "detail": {
+          "title": "Detail",
+          "body": "Joints, edges, and meetings are resolved until they disappear."
+        }
+      }
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Tell us about the site.",
+      "intro": "This form is a demonstration. It validates the fields and builds a summary in your browser, without sending or saving anything.",
+      "name": "Name",
+      "email": "Email address",
+      "type": "Project type",
+      "message": "Message",
+      "demoNotice": "Demonstration: you will only see a local summary. No message is sent.",
+      "submit": "Prepare summary",
+      "summaryTitle": "Summary of your inquiry",
+      "summaryNotice": "Nothing was sent. This is only a local preview of the demonstration.",
+      "edit": "Edit"
+    },
+    "footer": {
+      "note": "AUREN is a fictional brand created as an independent web design and development study. It does not represent a client or a real studio.",
+      "back": "Back to the case in the portfolio"
+    }
+  }
+}

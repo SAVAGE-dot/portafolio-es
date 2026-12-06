@@ -1,0 +1,71 @@
+# Hoja de ruta
+
+## Fase 1 — Fundación
+
+Base de Next.js, TypeScript estricto, Tailwind, ESLint, Prettier, localización, temas, contenido tipado, cabecera, pie, 404, CI, Playwright y documentación.
+
+Criterios: `/es` y `/en` responden, la raíz negocia el idioma, los selectores de idioma y tema funcionan, ambos temas son usables, no queda el starter de Next.js, no hay errores de traducción, tipos, lint, formato ni build, y las pruebas de humo pasan.
+
+## Fase 2 — Identidad y navegación
+
+Sistema visual, monograma ES, cabecera, menú móvil, pie y composición editorial del inicio. El hero inmersivo no forma parte de esta fase.
+
+## Fase 3 — Inicio
+
+Entregada. Narrativa editorial, Engineering Core en SVG, métricas verificadas, perfil, vista previa de trabajo, experiencia, ecosistema y llamado a contacto. El movimiento es CSS. El reemplazo WebGL se entregó en la Fase 5A.
+
+## Fase 4 — Experiencia y trabajo
+
+Entregada en la narrativa pública: cinco casos con hechos ya verificados, índice de proyectos, experiencia enlazada y servicios. Las capturas reales, los repositorios y el detalle de ZEPHYRA y ARM siguen pendientes de aprobación del propietario.
+
+## Fase 5 — Movimiento
+
+La Fase 5 no está completa. Se divide en cuatro líneas: 5A, 5B, 5C y 5D.
+
+### 5A — Engineering Core 3D
+
+Entregada localmente, sin publicar. Escultura procedural en React Three Fiber con fallback SVG equivalente, materiales por tema, perfiles de calidad adaptativos, pausa accesible, movimiento reducido, pausa fuera de pantalla y liberación de recursos. El hero conserva su contenido y su contrato de layout.
+
+### 5B — Experiencia de scroll cinematográfica
+
+Entregada localmente, sin publicar. Escena de scroll con GSAP y ScrollTrigger solo en el inicio, transiciones diferenciadas por capítulo, índice de capítulos, respuesta del core al scroll, línea de tiempo de experiencia, mapa del ecosistema, cierre de contacto y contenido ampliado: intranet y Help Desk en Grupo Kong y dos productos independientes. Scroll nativo, sin Lenis.
+
+Addendum de 5B, entregado localmente y sin publicar. Incluye:
+
+- las páginas de producto de KipuKitchen y KhipuTicket, con los slugs anteriores redirigidos;
+- los casos de intranet corporativa y Help Desk empresarial en Grupo Kong;
+- la ingeniería de software asistida por IA en Sobre mí y en el ecosistema;
+- una nueva jerarquía de trabajo seleccionado y cuatro visuales SVG conceptuales.
+
+Siguen pendientes las capturas autorizadas, los detalles de arquitectura, el estado de despliegue y la disponibilidad comercial.
+
+### 5C — Pulido creativo
+
+Pendiente de autorización. Microinteracciones, transiciones de ruta y ajustes de arte sobre lo entregado en 5A y 5B.
+
+### 5D — Experiencias digitales
+
+Línea nueva: una colección de sitios y landing pages originales para distintas industrias, como estudios independientes de diseño y desarrollo web. Muestra UI/UX, frontend, desarrollo creativo, responsive, animación y WebGL. Las marcas, los textos y los proyectos son ficticios; no se atribuyen clientes, testimonios, resultados, certificaciones ni contrataciones.
+
+Las cuatro categorías del portafolio son soluciones empresariales, productos independientes, experiencias digitales e ingeniería y modernización. La meta a largo plazo son 30 experiencias. La primera colección tiene ocho y solo se publica lo terminado.
+
+- **5D.1 — Infraestructura y AUREN.** Entregada localmente, sin publicar. Layouts raíz independientes, registro tipado, galería con filtros por industria y estilo, caso creativo, navegación y AUREN (arquitectura, editorial contemporáneo) como primera experiencia funcional.
+- **5D.2 — Primeras marcas.** Pendiente de autorización. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
+- **5D.3 — Segunda tanda.** Pendiente de autorización. TERRAVIVA (agricultura, orgánico contemporáneo), MAISON 27 (gastronomía, editorial de lujo), KINETIC (agencia creativa, neobrutalismo) y OASIS (hotelería, cinematográfico premium).
+- **5D.4 — Pulido y ampliación.** Pendiente de autorización. Auditoría de accesibilidad y rendimiento por experiencia, ajustes de la galería y las experiencias siguientes hasta la meta.
+
+Cada experiencia exige identidad propia, paleta y tipografía independientes, hero original, navegación responsive, secciones coherentes, interacciones funcionales, animación acorde, accesibilidad, SEO, ES/EN y gráficos originales o con licencia. No se reutiliza una plantilla cambiando colores y textos. Los formularios de demostración nunca simulan envíos, pagos ni reservas confirmadas.
+
+Una experiencia se publica solo cuando tiene sitio funcional, caso y miniatura. El registro `experienceRoadmap` guarda las previstas sin renderizarlas.
+
+## Fase 6 — Contacto
+
+Formulario con validación en servidor, límite de tasa, protección contra spam y credenciales solo de servidor. El canal público requiere aprobación previa.
+
+## Fase 7 — Calidad
+
+SEO, accesibilidad, pruebas, rendimiento y ajuste responsive. Los objetivos de Lighthouse y Core Web Vitals se miden entonces; no se declaran antes.
+
+## Fase 8 — Publicación
+
+VPS como destino principal: Docker Compose, Next.js `standalone`, Nginx, Let's Encrypt y un subdominio todavía por confirmar. GitHub Actions para el despliegue. Vercel solo como alternativa opcional. Requiere aprobación explícita y no se configura en fases anteriores.

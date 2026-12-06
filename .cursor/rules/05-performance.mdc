@@ -1,0 +1,18 @@
+---
+description: Rendering, loading, and Core Web Vitals expectations for portfolio UI.
+globs: "src/app/**/*.tsx,src/components/**/*.tsx,src/features/**/*.tsx"
+alwaysApply: false
+---
+
+# Performance
+
+- Treat Lighthouse and Core Web Vitals figures as targets, not as measured claims, until a run records them.
+- Keep client JavaScript small. Do not mark a component as client only to read translations.
+- Load fonts with `next/font` and `display: "swap"`. Do not add unused weights.
+- Lazy-load heavy interactive modules with dynamic import. `three`, React Three Fiber, and GSAP must stay out of the initial bundle and out of routes that do not render the homepage.
+- Record performance figures with the environment: build mode, browser, and hardware or software WebGL. One machine does not prove a frame rate for every device.
+- Phase 5A reference, Playwright Chromium, production build: initial homepage JS 163,989 B transferred, lazy 3D chunk 249,115 B, CLS 0 on desktop.
+- Phase 5B reference, same setup, gzip measured from the build: initial `/es` JS 201,689 B, lazy 3D chunk 248,952 B, lazy GSAP chunk 45,689 B on the homepage only. Compare new figures with the same script, `qa/bundle-split-5b.mjs`.
+- Do not ship background video, analytics, or tracking in Phase 1.
+- Prefer static rendering. Avoid `headers()` or cookies in metadata when a build-time value is enough.
+- Optimize images through Next.js image facilities. Do not add decorative images that have no approved source.

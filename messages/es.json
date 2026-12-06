@@ -1,0 +1,858 @@
+{
+  "Metadata": {
+    "siteName": "Ernesto Silva",
+    "title": "Ernesto Silva · Ingeniero de software full stack",
+    "description": "Portafolio de Ernesto Silva, ingeniero de software full stack en Lima, Perú. Experiencia en ERP, gestión documental, punto de venta, comercio electrónico y APIs, y productos propios como KipuKitchen y KhipuTicket.",
+    "projectsTitle": "Proyectos",
+    "projectsDescription": "Casos profesionales verificados, productos independientes y proyectos personales de Ernesto Silva.",
+    "projectDescription": "Caso profesional o proyecto personal de Ernesto Silva.",
+    "contactTitle": "Contacto",
+    "contactDescription": "Conversaciones sobre oportunidades profesionales, desarrollo de software y colaboraciones técnicas."
+  },
+  "Common": {
+    "skipToContent": "Saltar al contenido",
+    "present": "Actualidad"
+  },
+  "Nav": {
+    "primary": "Principal",
+    "menu": "Menú",
+    "home": "Inicio",
+    "work": "Proyectos",
+    "experiences": "Experiencias digitales",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "contact": "Hablemos",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "Locale": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English",
+    "esShort": "ES",
+    "enShort": "EN"
+  },
+  "Theme": {
+    "switchToLight": "Cambiar a tema claro",
+    "switchToDark": "Cambiar a tema oscuro"
+  },
+  "Footer": {
+    "title": "Ingeniero de software full stack",
+    "location": "Lima, Perú",
+    "navigation": "Pie"
+  },
+  "Home": {
+    "chapter": "Introducción",
+    "eyebrow": "Ingeniero de software full stack",
+    "headlineLead": "Construyo sistemas.",
+    "headlineTail": "Genero impacto.",
+    "summary": "Transformo desafíos empresariales complejos en soluciones de software escalables, eficientes y modernas.",
+    "location": "Lima, Perú",
+    "concept": "Ingeniería más allá del código",
+    "exploreWork": "Ver proyectos",
+    "letsTalk": "Hablemos",
+    "scroll": "02 Impacto",
+    "pauseMotion": "Pausar animación",
+    "resumeMotion": "Reanudar animación"
+  },
+  "Chapters": {
+    "label": "Capítulos de la página"
+  },
+  "Impact": {
+    "chapter": "Impacto",
+    "title": "Impacto de ingeniería",
+    "intro": "Resultados reales obtenidos al desarrollar y optimizar sistemas empresariales.",
+    "critical-records": {
+      "label": "Registros críticos centralizados",
+      "context": "Sistema de gestión documental"
+    },
+    "processing-speed": {
+      "label": "Mejora en velocidad de procesamiento",
+      "context": "Modernización de Node.js"
+    },
+    "concurrent-users": {
+      "label": "Usuarios concurrentes",
+      "context": "Módulos transaccionales en Java"
+    },
+    "monthly-transactions": {
+      "label": "Transacciones mensuales",
+      "context": "Comercio electrónico con PHP y Laravel"
+    }
+  },
+  "About": {
+    "chapter": "Sobre mí",
+    "headline": "Ingeniería de software con visión de negocio.",
+    "narrative": "Llevo cerca de cuatro años desarrollando software full stack para problemas reales de negocio. El trabajo cubre sistemas empresariales, arquitectura, modernización de plataformas heredadas y optimización de rendimiento. En los encargos que lo exigieron, también coordiné el ciclo de desarrollo y la implementación, incluido un proyecto de tres meses con un asistente técnico.",
+    "philosophyTitle": "Filosofía",
+    "philosophyBody": "El software importa cuando convierte un problema de negocio en un sistema claro, rápido y posible de mantener.",
+    "sinceTitle": "Experiencia",
+    "sinceBody": "Desarrollando software profesionalmente desde 2022.",
+    "locationTitle": "Ubicación",
+    "location": "Lima, Perú",
+    "expertiseTitle": "Enfoque",
+    "expertiseBody": "Desarrollo full stack, arquitectura de software, sistemas empresariales, modernización de legado y optimización de rendimiento.",
+    "domainsLabel": "Dominios de práctica",
+    "domains": {
+      "software": "Ingeniería de software",
+      "product": "Ingeniería de producto",
+      "ai": "Ingeniería de software asistida por IA"
+    },
+    "aiTitle": "Ingeniería de software asistida por IA",
+    "aiBody": "Combino la ingeniería de software tradicional con herramientas avanzadas de inteligencia artificial para acelerar el desarrollo, mejorar la calidad del código y optimizar los procesos de implementación. Utilizo asistentes como Cursor y Claude para apoyar tareas de arquitectura, programación, refactorización, documentación y pruebas, manteniendo el criterio técnico y la validación humana como pilares del desarrollo.",
+    "workflowTitle": "Flujo de trabajo",
+    "workflowNote": "La IA acelera tareas concretas. Las decisiones técnicas, la revisión y la validación final quedan a cargo del ingeniero.",
+    "workflow": {
+      "requirements": {
+        "title": "Requisitos y arquitectura",
+        "body": "El ingeniero define el alcance y las decisiones; la IA ayuda a explorar opciones."
+      },
+      "implementation": {
+        "title": "Implementación asistida por IA",
+        "body": "La IA acelera la escritura de código; el ingeniero dirige cada cambio."
+      },
+      "review": {
+        "title": "Revisión de código y refactorización",
+        "body": "Cada cambio se revisa antes de aceptarse; la IA apoya la refactorización."
+      },
+      "testing": {
+        "title": "Pruebas y validación",
+        "body": "Pruebas automatizadas y verificación humana del comportamiento."
+      },
+      "delivery": {
+        "title": "Optimización y entrega",
+        "body": "El ingeniero responde por lo que se entrega."
+      }
+    }
+  },
+  "Profile": {
+    "education": "Formación",
+    "languages": "Idiomas",
+    "present": "Actualidad"
+  },
+  "Roles": {
+    "techLead": "Tech Lead",
+    "leadFullStack": "Líder de desarrollo full stack",
+    "dotnetBackend": "Desarrollador backend .NET",
+    "fullStack": "Desarrollador full stack"
+  },
+  "Experience": {
+    "chapter": "Experiencia",
+    "title": "Experiencia profesional",
+    "intro": "Una práctica construida entre sistemas empresariales, modernización y productos digitales.",
+    "castillo-de-chancay": {
+      "lifecycle": "Coordinación técnica del ciclo de vida del desarrollo.",
+      "supervision": "Supervisión de un asistente técnico durante un proyecto de tres meses.",
+      "erp": "Diseño e implementación de un ERP con Python y React.",
+      "documents": "Implementación de un sistema de gestión documental.",
+      "pos": "Desarrollo de soluciones de punto de venta y facturación.",
+      "inventory": "Emisión de tickets y control de inventario en tiempo real."
+    },
+    "retail-consulting": {
+      "nodeMigration": "Migración de Node.js v6 a v22.",
+      "processingSpeed": "Mejora del 40 % en la velocidad de procesamiento.",
+      "javaRefactor": "Refactorización del módulo transaccional en Java.",
+      "apiLatency": "Reducción del 25 % en la latencia de la API con cargas de más de 10 000 usuarios concurrentes.",
+      "android": "Migración de la aplicación Android y publicación en Google Play.",
+      "businessLogic": "Optimización de más de 50 funciones de lógica de negocio.",
+      "stability": "Mejora del 20 % en la estabilidad durante alta demanda transaccional."
+    },
+    "peval-group": {
+      "documents": "Desarrollo de un sistema de gestión documental con .NET 6 y C#.",
+      "records": "Centralización de más de 500 000 registros críticos.",
+      "api": "Desarrollo de una API REST.",
+      "sql": "Optimización de procedimientos almacenados en SQL Server.",
+      "queryTime": "Reducción del 35 % en los tiempos de ejecución de consultas.",
+      "solid": "Aplicación de los principios SOLID y Clean Code."
+    },
+    "grupo-kong": {
+      "ecommerce": "Desarrollo y mantenimiento de plataformas de comercio electrónico con PHP y Laravel.",
+      "transactions": "Plataformas con más de 50 000 transacciones mensuales.",
+      "payments": "Integraciones con pasarelas de pago.",
+      "conversion": "Contribución a un aumento del 12 % en la conversión de ventas digitales.",
+      "docker": "Automatización del entorno de desarrollo con Docker.",
+      "deployments": "Reducción del 30 % en errores de despliegue.",
+      "intranet": "Desarrollo de una intranet corporativa con Laravel y Vue.js.",
+      "helpDesk": "Desarrollo de un sistema de Help Desk empresarial con Laravel y Vue.js."
+    }
+  },
+  "Skills": {
+    "chapter": "Tecnología",
+    "title": "Ecosistema tecnológico",
+    "intro": "Herramientas aplicadas en sistemas de negocio, agrupadas por el dominio donde se usan.",
+    "backend": "Ingeniería backend",
+    "frontend": "Ingeniería frontend",
+    "mobile": "Desarrollo móvil",
+    "databases": "Bases de datos",
+    "cloud": "Nube y DevOps",
+    "engineering": "Arquitectura de software",
+    "architectureLabel": "Arquitectura de software",
+    "performanceLabel": "Optimización de rendimiento",
+    "databaseLabel": "Optimización de bases de datos",
+    "ai": "Desarrollo asistido por IA",
+    "aiNote": "Herramientas y prácticas de trabajo, no certificaciones.",
+    "agentsLabel": "Desarrollo asistido por agentes",
+    "contextLabel": "Ingeniería de contexto",
+    "promptingLabel": "Prompting estructurado",
+    "testingLabel": "Pruebas automatizadas",
+    "reviewLabel": "Revisión de código",
+    "documentationLabel": "Documentación técnica",
+    "diagramNote": "Dominios de práctica separados. No describe un único sistema."
+  },
+  "Languages": {
+    "es": "Español",
+    "en": "Inglés",
+    "native": "Nativo",
+    "technicalReading": "Lectura técnica"
+  },
+  "SelectedWork": {
+    "chapter": "Trabajo",
+    "title": "Trabajo seleccionado",
+    "intro": "Productos propios, sistemas de negocio entregados en la práctica profesional y proyectos personales.",
+    "personalLabel": "Proyecto personal",
+    "personalSummary": "Proyecto personal para retail.",
+    "independentHeading": "Productos independientes",
+    "independentLabel": "Producto independiente",
+    "professionalHeading": "Trabajo profesional",
+    "moreHeading": "Más proyectos",
+    "viewAll": "Ver todos los proyectos",
+    "viewCase": "Ver caso",
+    "viewProduct": "Ver producto"
+  },
+  "Projects": {
+    "title": "Proyectos",
+    "intro": "Productos independientes, casos de sistemas empresariales construidos en la práctica profesional y proyectos personales para retail.",
+    "professionalLabel": "Proyecto profesional",
+    "personalLabel": "Proyecto personal",
+    "independentLabel": "Producto independiente",
+    "summary": "Proyecto personal para retail.",
+    "back": "Volver a proyectos",
+    "filterLabel": "Filtrar proyectos",
+    "filterAll": "Todos",
+    "filterProfessional": "Profesionales",
+    "filterIndependent": "Productos independientes",
+    "filterPersonal": "Personales",
+    "professionalHeading": "Trabajo profesional",
+    "independentHeading": "Productos independientes",
+    "independentIntro": "Productos propios, separados de los encargos profesionales y de sus resultados.",
+    "personalHeading": "Proyectos personales"
+  },
+  "Products": {
+    "label": "Producto independiente",
+    "typeTitle": "Tipo",
+    "industryTitle": "Industria",
+    "platformsTitle": "Plataformas",
+    "domainsTitle": "Dominios funcionales",
+    "domainCount": "{count} dominios funcionales",
+    "stackTitle": "Tecnologías",
+    "identityTitle": "Identidad del producto",
+    "conceptual": "Representación conceptual. No es una captura del producto ni un diagrama de su topología.",
+    "relatedTitle": "Proyectos relacionados",
+    "contactTitle": "¿Conversamos sobre este producto?",
+    "contactBody": "Puedo explicar su alcance funcional y las decisiones técnicas detrás de él.",
+    "contactAction": "Hablemos",
+    "galleryTitle": "Capturas",
+    "kipukitchen": {
+      "type": "Plataforma integral de gestión gastronómica",
+      "summary": "Plataforma para gestionar la operación de un restaurante: salón y pedidos, cocina, caja, compras e inventario, personal, facturación electrónica y seguridad, con aplicaciones web, móvil y de escritorio.",
+      "identity": "Producto propio, desarrollado de forma independiente. Es distinto del punto de venta construido para Castillo de Chancay.",
+      "industry": "Restaurantes y gastronomía",
+      "platforms": "Web, móvil y escritorio",
+      "layers": {
+        "web": "Frontend web",
+        "backend": "Backend",
+        "database": "Base de datos",
+        "mobile": "Aplicación móvil",
+        "desktop": "Aplicación de escritorio",
+        "invoicing": "Facturación electrónica",
+        "payments": "Pagos"
+      },
+      "ecosystemTitle": "Ecosistema multiplataforma",
+      "ecosystemIntro": "El producto se presenta en tres superficies, cada una con su propia tecnología. El backend usa PHP y Laravel, con MySQL como base de datos.",
+      "platformNames": {
+        "web": "Web",
+        "mobile": "Móvil",
+        "desktop": "Escritorio"
+      },
+      "domainsIntro": "Las funciones se agrupan por área de la operación del restaurante.",
+      "groups": {
+        "operations": "Operación del restaurante",
+        "purchasing": "Compras e inventario",
+        "reporting": "Reportes y análisis",
+        "people": "Recursos humanos",
+        "administration": "Administración",
+        "security": "Seguridad",
+        "mobile": "Aplicación móvil"
+      },
+      "securityIntro": "Controles de acceso, trazabilidad y protección del entorno del restaurante.",
+      "mobileIntro": "La aplicación móvil, desarrollada con Flutter, lleva al salón, la cocina y el reparto estas funciones.",
+      "features": {
+        "dashboard": "Dashboard",
+        "liveOverview": "Vista operativa del restaurante en tiempo real",
+        "tables": "Mesas y salones",
+        "tableOrders": "Pedidos en mesa",
+        "takeaway": "Pedidos para llevar",
+        "menu": "Gestión de carta",
+        "dayNightMenus": "Cartas de día y de noche",
+        "kitchen": "Gestión de cocina",
+        "dishReady": "Avisos de plato listo",
+        "cashRegister": "Caja",
+        "cashClosing": "Cierre de caja diario",
+        "sales": "Ventas",
+        "reservations": "Reservas",
+        "purchases": "Registro de compras",
+        "purchaseOrders": "Órdenes de compra",
+        "suppliers": "Proveedores",
+        "ingredients": "Inventario de insumos",
+        "waste": "Gestión de mermas",
+        "assets": "Inventario de activos",
+        "expenses": "Gastos",
+        "generalReports": "Reportes generales",
+        "customReports": "Reportes personalizados",
+        "attendanceReports": "Reportes de asistencia",
+        "purchaseProjections": "Proyección de compras",
+        "historicalComparison": "Comparativos históricos",
+        "attendance": "Control de asistencia del personal",
+        "timeClock": "Marcador público de asistencia",
+        "shifts": "Turnos",
+        "humanResources": "Recursos humanos",
+        "accounts": "Gestión de cuentas y accesos",
+        "settings": "Configuración del restaurante",
+        "sunat": "Facturación electrónica SUNAT",
+        "creditNotes": "Notas de crédito",
+        "promotions": "Promociones de carta",
+        "menuSchedules": "Horarios de carta",
+        "loyalty": "Fidelización de clientes",
+        "niubiz": "Niubiz en entorno sandbox",
+        "authentication": "Autenticación y roles",
+        "permissions": "Roles y permisos",
+        "auditLogs": "Registros de auditoría",
+        "allowedNetworks": "Redes IP permitidas",
+        "videoSurveillance": "Videovigilancia",
+        "trustedDevices": "Dispositivos de confianza",
+        "mobileOrders": "Gestión de salón y pedidos",
+        "mobileKitchen": "Cocina",
+        "delivery": "Delivery",
+        "mobileAttendance": "Control de asistencia",
+        "mobileInventory": "Consulta de inventario",
+        "mobileReports": "Reportes",
+        "mobileLoyalty": "Fidelización de clientes",
+        "sunatQueue": "Cola SUNAT",
+        "qrPayments": "Pagos con QR",
+        "appLock": "Bloqueo con PIN o biometría"
+      },
+      "invoicingTitle": "Facturación electrónica SUNAT",
+      "invoicingBody": "La administración incluye facturación electrónica para SUNAT y notas de crédito. La aplicación móvil incorpora una cola SUNAT.",
+      "paymentsTitle": "Pagos con Niubiz",
+      "paymentsStatus": "Sandbox",
+      "paymentsBody": "La integración con Niubiz funciona en entorno sandbox. No es una integración certificada ni activa en producción."
+    },
+    "khiputicket": {
+      "type": "Plataforma empresarial de gestión de servicios de TI",
+      "summary": "Plataforma para gestionar servicios de TI de punta a punta: incidentes, solicitudes, cambios, activos y configuración, operaciones, gobierno y seguridad, en 27 dominios funcionales.",
+      "identity": "Producto propio, desarrollado de forma independiente. Es distinto del Help Desk empresarial construido en Grupo Kong.",
+      "industry": "Gestión de servicios de TI (ITSM)",
+      "layers": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "database": "Base de datos"
+      },
+      "areasTitle": "27 dominios en seis áreas",
+      "areasIntro": "Los dominios conservan su numeración original y se agrupan por área para facilitar la lectura.",
+      "areas": {
+        "service": "Gestión de servicios",
+        "configuration": "Activos y configuración",
+        "operations": "Operaciones de TI",
+        "governance": "Gobierno y seguridad",
+        "business": "Gestión de negocio y finanzas",
+        "intelligence": "Automatización, inteligencia y experiencia"
+      },
+      "domains": {
+        "incidents": "Gestión de incidentes",
+        "requests": "Gestión de solicitudes de servicio y catálogo de servicios",
+        "problems": "Gestión de problemas",
+        "changes": "Gestión de cambios",
+        "releases": "Gestión de versiones y despliegues",
+        "cmdb": "Base de datos de gestión de la configuración (CMDB)",
+        "assets": "Gestión de activos de TI (ITAM)",
+        "selfService": "Portal de autoservicio",
+        "knowledge": "Gestión del conocimiento",
+        "serviceLevels": "Gestión de niveles de servicio (SLM/SLA)",
+        "analytics": "Analítica y reportes",
+        "automation": "Automatización, IA e integraciones",
+        "events": "Gestión de eventos y monitoreo",
+        "availability": "Gestión de la disponibilidad",
+        "capacity": "Gestión de la capacidad y el rendimiento",
+        "continuity": "Gestión de la continuidad del servicio de TI (ITSCM)",
+        "finance": "Gestión financiera de TI (ITFM/FinOps)",
+        "suppliers": "Gestión de proveedores",
+        "portfolio": "Gestión del portafolio de servicios",
+        "demand": "Gestión de la demanda",
+        "security": "Gestión de la seguridad de la información (ISM)",
+        "grc": "Gobierno, riesgo y cumplimiento (GRC)",
+        "identity": "Gestión de identidades y accesos (IAM)",
+        "projects": "Gestión de proyectos y tareas",
+        "experience": "Encuestas y experiencia del empleado (XLA)",
+        "rbac": "Administración, roles y permisos (RBAC)",
+        "audit": "Auditoría y trazabilidad"
+      },
+      "frameworkNote": "Los dominios describen el alcance funcional del producto. No implican certificación ITIL, cumplimiento ISO ni otra acreditación formal."
+    }
+  },
+  "Cases": {
+    "contextTitle": "Contexto",
+    "organization": "Organización",
+    "role": "Rol",
+    "period": "Periodo",
+    "challengeTitle": "Desafío",
+    "contributionTitle": "Mi aporte",
+    "stackTitle": "Tecnologías",
+    "outcomesTitle": "Resultados verificados",
+    "relatedTitle": "Experiencia relacionada",
+    "viewExperience": "Ver en la experiencia",
+    "next": "Siguiente proyecto",
+    "conceptual": "Representación conceptual. No es un diagrama de infraestructura ni una captura del sistema.",
+    "nodeGroup": "Migración de Node.js",
+    "javaGroup": "Módulo transaccional en Java",
+    "capabilitiesTitle": "Capacidades funcionales",
+    "employmentPeriod": "Periodo en la organización",
+    "employmentNote": "Corresponde al periodo de la experiencia laboral, no a un cronograma del proyecto.",
+    "corporate-intranet": {
+      "title": "Intranet corporativa",
+      "summary": "Intranet corporativa desarrollada con Laravel y Vue.js para reunir comunicación interna, documentos, colaboración y servicios al empleado.",
+      "category": "Solución empresarial",
+      "challenge": "El encargo consistía en reunir comunicación interna, conocimiento, colaboración y servicios al empleado en una sola intranet corporativa.",
+      "groups": {
+        "communication": "Comunicación interna",
+        "knowledge": "Documentos y conocimiento",
+        "collaboration": "Colaboración",
+        "people": "Personas y servicios al empleado",
+        "platform": "Plataforma y administración"
+      },
+      "domains": {
+        "news": "Portal de noticias y comunicaciones internas",
+        "directory": "Directorio de empleados y organigrama",
+        "documents": "Gestión documental y repositorio de archivos",
+        "knowledge": "Base de conocimiento y wikis internas",
+        "workspaces": "Espacios de trabajo colaborativos y grupos",
+        "calendar": "Calendario corporativo y gestión de eventos",
+        "announcements": "Anuncios internos y clasificados",
+        "culture": "Cultura organizacional, muro social y reconocimientos",
+        "surveys": "Encuestas, votaciones y buzón de sugerencias",
+        "onboarding": "Onboarding y capacitación básica (LMS)",
+        "rooms": "Reserva de salas de reuniones y espacios físicos",
+        "selfService": "Autoservicio del empleado: boletas de pago, vacaciones y certificados",
+        "launcher": "Lanzador de aplicaciones, SSO y accesos directos",
+        "search": "Búsqueda global inteligente",
+        "tasks": "Gestión de tareas y proyectos ligeros",
+        "analytics": "Analítica de uso y participación",
+        "administration": "Administración, roles y permisos"
+      }
+    },
+    "enterprise-help-desk": {
+      "title": "Help Desk empresarial",
+      "summary": "Sistema de Help Desk desarrollado con Laravel y Vue.js para recibir, asignar y resolver tickets de varios canales con niveles de servicio.",
+      "category": "Solución empresarial",
+      "challenge": "El encargo consistía en centralizar la atención en una bandeja de tickets alimentada por varios canales, con asignación, niveles de servicio y autoservicio.",
+      "groups": {
+        "tickets": "Tickets y canales",
+        "service": "Niveles de servicio y administración",
+        "selfService": "Autoservicio y conversación",
+        "customers": "Clientes y satisfacción",
+        "insights": "Métricas e integraciones"
+      },
+      "domains": {
+        "inbox": "Bandeja unificada de gestión de tickets",
+        "omnichannel": "Captura omnicanal: correo, web, chat, teléfono, WhatsApp y redes sociales",
+        "routing": "Enrutamiento y asignación automática",
+        "serviceLevels": "Gestión de SLA y escalamientos",
+        "selfService": "Portal de autoservicio para usuarios",
+        "knowledge": "Base de conocimiento, preguntas frecuentes y guías",
+        "liveChat": "Chat en vivo y mensajería instantánea",
+        "automation": "Chatbots, respuestas automáticas, macros y plantillas",
+        "customers": "Gestión de clientes, usuarios y organizaciones",
+        "satisfaction": "Encuestas de satisfacción CSAT y NPS",
+        "collision": "Detección de colisión entre agentes",
+        "timeTracking": "Registro de tiempo",
+        "reporting": "Reportes, métricas y dashboards en tiempo real",
+        "integrations": "Integraciones con CRM, Slack, Teams, API y webhooks",
+        "administration": "Administración de agentes, grupos y horarios de atención"
+      }
+    },
+    "enterprise-erp": {
+      "title": "ERP empresarial",
+      "summary": "Diseño e implementación de un ERP con Python y React para centralizar procesos administrativos, operativos y de recursos.",
+      "category": "Sistemas empresariales",
+      "challenge": "El encargo consistía en reunir procesos administrativos, operativos y de recursos en un sistema propio."
+    },
+    "document-management": {
+      "title": "Sistema de gestión documental",
+      "summary": "Sistema de gestión documental con .NET 6 y C# para centralizar registros críticos y exponerlos por API.",
+      "category": "Gestión documental",
+      "challenge": "Había que centralizar un volumen alto de registros críticos y consultarlos con una API REST."
+    },
+    "pos-billing": {
+      "title": "Punto de venta y facturación",
+      "summary": "Punto de venta, facturación, emisión de tickets y control de inventario en tiempo real.",
+      "category": "Operaciones",
+      "challenge": "La operación necesitaba vender, facturar, emitir tickets y controlar el inventario en periodos de alta afluencia de visitantes."
+    },
+    "legacy-modernization": {
+      "title": "Modernización de legado",
+      "summary": "Migración de Node.js v6 a v22 y, por separado, refactorización del módulo transaccional en Java.",
+      "category": "Modernización",
+      "challenge": "La plataforma heredada y el módulo transaccional en Java se modernizaron como trabajos distintos, con resultados que no se mezclan."
+    },
+    "ecommerce-platforms": {
+      "title": "Plataformas de comercio electrónico",
+      "summary": "Desarrollo y mantenimiento de plataformas de comercio electrónico con PHP y Laravel.",
+      "category": "Comercio electrónico",
+      "challenge": "Las plataformas debían sostener transacciones, integrar pasarelas de pago y reducir errores del entorno de despliegue."
+    }
+  },
+  "Services": {
+    "chapter": "Servicios",
+    "title": "Servicios",
+    "intro": "Formas concretas de trabajar en desarrollo de software, sistemas empresariales y modernización.",
+    "action": "Conversemos",
+    "full-stack": {
+      "title": "Desarrollo de software full stack",
+      "body": "Productos y sistemas de negocio con interfaz, API y lógica de servidor."
+    },
+    "enterprise": {
+      "title": "Sistemas empresariales y ERP",
+      "body": "Diseño e implementación de sistemas que ordenan procesos administrativos y operativos."
+    },
+    "apis": {
+      "title": "APIs e integraciones",
+      "body": "APIs REST e integraciones entre sistemas, incluido el intercambio con pasarelas de pago cuando el proyecto lo requiere."
+    },
+    "modernization": {
+      "title": "Modernización de sistemas heredados",
+      "body": "Migración y refactorización de plataformas existentes, con el resultado de cada sistema por separado."
+    },
+    "performance": {
+      "title": "Optimización de rendimiento",
+      "body": "Mejora de consultas, APIs y lógica de negocio en sistemas que ya están en uso."
+    },
+    "consulting": {
+      "title": "Consultoría técnica",
+      "body": "Acompañamiento técnico del ciclo de desarrollo cuando el encargo lo requiere."
+    }
+  },
+  "ContactCta": {
+    "chapter": "Contacto",
+    "headline": "Construyamos algo que genere impacto.",
+    "body": "Conversemos sobre oportunidades profesionales, proyectos de software y colaboraciones técnicas.",
+    "action": "Hablemos"
+  },
+  "Contact": {
+    "eyebrow": "Contacto",
+    "headline": "Construyamos algo que genere impacto.",
+    "body": "Este espacio abre la conversación sobre oportunidades profesionales, desarrollo de software y colaboraciones técnicas.",
+    "location": "Lima, Perú"
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "body": "La página solicitada no forma parte de este portafolio.",
+    "home": "Volver al inicio"
+  },
+  "Experiences": {
+    "metaTitle": "Experiencias digitales",
+    "metaDescription": "Sitios y landing pages originales de diseño y desarrollo web, con identidad, animación e interacción propias. Estudios independientes de Ernesto Silva.",
+    "eyebrow": "Colección",
+    "title": "Experiencias digitales",
+    "intro": "Sitios y landing pages originales para distintas industrias. Cada uno tiene su propia identidad, tipografía, paleta e interacciones, y se construye como una pieza independiente.",
+    "scope": "Son estudios independientes de diseño y desarrollo. Las marcas, los textos y los proyectos son ficticios y no representan clientes, resultados comerciales ni contrataciones.",
+    "growth": "La colección se publica por fases y solo muestra experiencias terminadas.",
+    "categories": {
+      "label": "Categorías del portafolio",
+      "current": "Estás aquí",
+      "enterprise": "Soluciones empresariales",
+      "independent": "Productos independientes",
+      "experiences": "Experiencias digitales",
+      "engineering": "Ingeniería y modernización"
+    },
+    "filters": {
+      "industryLabel": "Industria",
+      "styleLabel": "Estilo visual",
+      "allIndustries": "Todas",
+      "allStyles": "Todos",
+      "empty": "Ninguna experiencia publicada coincide con esos filtros."
+    },
+    "industries": {
+      "architecture": "Arquitectura",
+      "cosmetics": "Cosmética",
+      "automotive": "Automotriz",
+      "saas": "SaaS",
+      "agriculture": "Agricultura",
+      "gastronomy": "Gastronomía",
+      "creative-agency": "Agencia creativa",
+      "hospitality": "Hotelería"
+    },
+    "styles": {
+      "editorial": "Editorial",
+      "minimal": "Minimalista",
+      "futuristic": "Futurista",
+      "cinematic": "Cinematográfico",
+      "bento": "Bento",
+      "organic": "Orgánico",
+      "luxury": "Lujo",
+      "brutalist": "Neobrutalista"
+    },
+    "paletteNames": {
+      "paper": "Papel",
+      "ink": "Tinta",
+      "travertine": "Travertino",
+      "terracotta": "Terracota",
+      "pine": "Pino"
+    },
+    "card": {
+      "industry": "Industria",
+      "style": "Estilo",
+      "artDirection": "Dirección de arte",
+      "technologies": "Tecnologías",
+      "typography": "Tipografía",
+      "palette": "Paleta",
+      "viewProject": "Ver proyecto",
+      "openSite": "Abrir sitio funcional",
+      "independent": "Estudio independiente"
+    },
+    "case": {
+      "back": "Volver a experiencias digitales",
+      "openSite": "Abrir sitio funcional",
+      "previewLabel": "Vista previa de la composición principal",
+      "briefTitle": "Planteamiento",
+      "directionTitle": "Dirección de arte",
+      "paletteTitle": "Paleta",
+      "typographyTitle": "Tipografía",
+      "displayFont": "Titulares",
+      "textFont": "Texto",
+      "interactionsTitle": "Interacciones funcionales",
+      "qualityTitle": "Accesibilidad, movimiento y rendimiento",
+      "stackTitle": "Tecnologías",
+      "natureTitle": "Naturaleza del trabajo",
+      "natureBody": "Estudio independiente de diseño y desarrollo web. La marca, los textos y los proyectos son ficticios, no hay cliente ni resultados comerciales, y los gráficos son composiciones originales. El formulario es una demostración y no envía datos.",
+      "qualityLabels": {
+        "accessibility": "Accesibilidad",
+        "motion": "Movimiento",
+        "performance": "Rendimiento",
+        "seo": "SEO e idiomas"
+      }
+    },
+    "items": {
+      "auren": {
+        "tagline": "Sitio editorial para un estudio de arquitectura",
+        "description": "AUREN: sitio editorial de arquitectura contemporánea con explorador de obra, taller de luz interactivo y diseño responsive, en español e inglés.",
+        "brief": "Un estudio de arquitectura imaginario necesita un sitio que se lea como una publicación: pocas palabras, mucho aire y piezas que expliquen cómo la luz y el material cambian un edificio.",
+        "artDirection": "Editorial contemporáneo: papel cálido, tinta casi negra, travertino y un único acento terracota. Titulares serif en contraste con un texto geométrico sobrio, y composiciones de fachadas dibujadas en vector.",
+        "interactions": {
+          "first": {
+            "title": "Explorador de obra",
+            "body": "Seis proyectos ficticios que se filtran por tipología. Al seleccionar uno se actualiza su ficha con programa, materiales y estrategia de luz."
+          },
+          "second": {
+            "title": "Taller de luz",
+            "body": "Un control de hora y un selector de material cambian el cielo, la sombra y el color de una misma fachada dibujada en SVG."
+          },
+          "third": {
+            "title": "Formulario de demostración",
+            "body": "Valida los campos y prepara un resumen en el navegador. Avisa de forma explícita que no envía ni guarda nada."
+          },
+          "fourth": {
+            "title": "Navegación responsive",
+            "body": "Cabecera fija con menú plegable en pantallas pequeñas, cierre con Escape y enlaces visibles aunque no cargue JavaScript."
+          }
+        },
+        "quality": {
+          "accessibility": "HTML semántico, foco visible, objetivos táctiles de 44 píxeles y etiquetas en cada campo. Los pares de color principales superan 4.5:1.",
+          "motion": "Aparición progresiva de secciones y un desplazamiento sutil de la composición principal. Con movimiento reducido se desactiva todo y el contenido nunca depende de la animación.",
+          "performance": "Sin librerías de animación ni imágenes de mapa de bits: todo el arte es SVG. Las fuentes y la hoja de estilos se cargan solo en esta ruta.",
+          "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y estructura de encabezados continua."
+        }
+      }
+    },
+    "notFound": {
+      "title": "Esta experiencia no existe",
+      "body": "El enlace no corresponde a ninguna experiencia publicada.",
+      "back": "Ver experiencias digitales"
+    }
+  },
+  "Auren": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Experiencia digital de demostración. AUREN es una marca ficticia.",
+      "back": "Volver al caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "home": "AUREN, inicio",
+      "language": "Idioma",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "projects": "Obra",
+      "atelier": "Taller de luz",
+      "process": "Método",
+      "contact": "Contacto"
+    },
+    "hero": {
+      "kicker": "Estudio de arquitectura contemporánea",
+      "title": "Arquitectura que se <em>mide</em> con la luz.",
+      "lede": "AUREN proyecta casas, espacios culturales y lugares de trabajo a partir del recorrido del sol y del peso de los materiales.",
+      "ctaProjects": "Ver obra",
+      "ctaAtelier": "Probar la luz",
+      "caption": "Estudio de fachada, 10:00 h"
+    },
+    "manifesto": {
+      "label": "Manifiesto",
+      "title": "Una casa no se decora. Se <em>orienta</em>, se pesa y se deja respirar.",
+      "principles": {
+        "light": {
+          "title": "Luz primero",
+          "body": "Cada volumen empieza con una pregunta: dónde entra el sol a las diez y a las cuatro."
+        },
+        "mass": {
+          "title": "Masa honesta",
+          "body": "Piedra, roble, bronce y concreto se muestran como son. La textura hace de ornamento."
+        },
+        "silence": {
+          "title": "Silencio útil",
+          "body": "Menos piezas y mejores proporciones. El vacío también se proyecta."
+        }
+      }
+    },
+    "projects": {
+      "label": "Obra",
+      "title": "Seis proyectos, tres escalas",
+      "intro": "Proyectos conceptuales creados para este estudio visual. Filtra por tipología y selecciona uno para leer su idea.",
+      "filterLabel": "Filtrar por tipología",
+      "all": "Todos",
+      "selected": "Proyecto seleccionado",
+      "concept": "Proyecto conceptual. No existe como obra construida.",
+      "programTitle": "Programa",
+      "materialsTitle": "Materiales",
+      "lightTitle": "Estrategia de luz",
+      "typologies": {
+        "residential": "Residencial",
+        "cultural": "Cultural",
+        "work": "Trabajo"
+      },
+      "items": {
+        "casa-lomas": {
+          "name": "Casa Lomas",
+          "summary": "Tres volúmenes escalonados sobre una ladera.",
+          "program": "Vivienda unifamiliar con patio de servicio y terraza mirador.",
+          "materials": "Travertino, pino oscuro y bandas de concreto.",
+          "light": "Terrazas que sombrean la planta inferior al mediodía y abren el atardecer."
+        },
+        "patio-seis": {
+          "name": "Patio Seis",
+          "summary": "Seis habitaciones alrededor de un patio de piedra.",
+          "program": "Vivienda compartida con patio central y circulación perimetral.",
+          "materials": "Travertino, madera de pino y cerámica terracota.",
+          "light": "Luz cenital filtrada por el patio, con galerías que reparten la sombra."
+        },
+        "pabellon-aire": {
+          "name": "Pabellón Aire",
+          "summary": "Una arcada continua para exposiciones temporales.",
+          "program": "Pabellón cultural abierto con cinco arcos y cubierta ligera.",
+          "materials": "Travertino claro y marcos de acero oscuro.",
+          "light": "Arcos orientados al poniente que enmarcan la luz dorada de la tarde."
+        },
+        "archivo-sur": {
+          "name": "Archivo Sur",
+          "summary": "Una bóveda baja para guardar y consultar.",
+          "program": "Archivo y sala de lectura bajo una cubierta curva.",
+          "materials": "Travertino, bronce y piso de piedra pulida.",
+          "light": "Franja de luz en la cumbrera que evita el sol directo sobre los papeles."
+        },
+        "taller-cobre": {
+          "name": "Taller Cobre",
+          "summary": "Cuatro dientes de sierra para trabajar con luz del norte.",
+          "program": "Taller de oficio con cubierta en diente de sierra y patio de carga.",
+          "materials": "Travertino, cubierta cobriza y vidrio claro.",
+          "light": "Claraboyas verticales que dan luz pareja sin deslumbrar."
+        },
+        "torre-fina": {
+          "name": "Torre Fina",
+          "summary": "Una torre delgada protegida por aletas verticales.",
+          "program": "Oficinas en altura con plataformas y núcleo compacto.",
+          "materials": "Fachada de pino oscuro y aletas de piedra clara.",
+          "light": "Aletas que filtran el sol bajo y mantienen la vista hacia afuera."
+        }
+      }
+    },
+    "atelier": {
+      "label": "Taller de luz",
+      "title": "Mueve el sol. Cambia el material.",
+      "intro": "Una maqueta para entender cómo la hora y la piedra cambian una misma fachada.",
+      "caption": "{material} a las {time}",
+      "materialLegend": "Material de fachada",
+      "hourLabel": "Hora del día",
+      "disclaimer": "Ilustración esquemática. No es una simulación solar ni un cálculo técnico.",
+      "light": {
+        "low": "Sol bajo: sombras largas y color cálido sobre la fachada.",
+        "mid": "Sol medio: sombras definidas y buena lectura de las juntas.",
+        "high": "Sol alto: sombras cortas y una fachada casi plana."
+      },
+      "materials": {
+        "travertine": {
+          "name": "Travertino",
+          "note": "Claro y poroso. Devuelve la luz con suavidad."
+        },
+        "concrete": {
+          "name": "Concreto",
+          "note": "Gris y mate. Hace visible cada sombra."
+        },
+        "oak": {
+          "name": "Roble",
+          "note": "Cálido y veteado. Gana profundidad al atardecer."
+        },
+        "bronze": {
+          "name": "Bronce",
+          "note": "Oscuro y denso. Absorbe la luz y marca el volumen."
+        }
+      }
+    },
+    "process": {
+      "label": "Método",
+      "title": "Cuatro decisiones, en orden",
+      "intro": "Un orden de trabajo que se repite en cada proyecto, de lo grande a lo pequeño.",
+      "steps": {
+        "site": {
+          "title": "Lugar",
+          "body": "Se mide el sol, el viento y la pendiente antes de dibujar una línea."
+        },
+        "volume": {
+          "title": "Volumen",
+          "body": "Se define la masa del edificio y su relación con el vacío."
+        },
+        "material": {
+          "title": "Material",
+          "body": "Se eligen pocos materiales y se prueba cómo envejecen con la luz."
+        },
+        "detail": {
+          "title": "Detalle",
+          "body": "Se resuelven las juntas, los bordes y los encuentros hasta que desaparezcan."
+        }
+      }
+    },
+    "contact": {
+      "label": "Contacto",
+      "title": "Cuéntanos el lugar.",
+      "intro": "Este formulario es una demostración. Valida los campos y arma un resumen en tu navegador, sin enviar ni guardar nada.",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "type": "Tipo de proyecto",
+      "message": "Mensaje",
+      "demoNotice": "Demostración: solo verás un resumen local. No se envía ningún mensaje.",
+      "submit": "Preparar resumen",
+      "summaryTitle": "Resumen de tu consulta",
+      "summaryNotice": "No se envió nada. Esto es solo una vista previa local de la demostración.",
+      "edit": "Editar"
+    },
+    "footer": {
+      "note": "AUREN es una marca ficticia creada como estudio independiente de diseño y desarrollo web. No representa a un cliente ni a un estudio real.",
+      "back": "Volver al caso en el portafolio"
+    }
+  }
+}

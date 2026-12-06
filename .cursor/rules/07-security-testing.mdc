@@ -1,0 +1,15 @@
+---
+description: Security, privacy, environment files, and verification requirements.
+globs: "tests/**/*.ts,playwright.config.ts,src/proxy.ts,.github/**/*.yml,.env.example"
+alwaysApply: false
+---
+
+# Security and testing
+
+- Never expose secrets or credentials in client code, messages, or committed env files.
+- Commit `.env.example` only. Ignore real `.env` files.
+- Do not add analytics or tracking during Phase 1.
+- A future contact form needs server validation, rate limiting, spam protection, and server-only mail credentials.
+- `pnpm check` runs lint, typecheck, format check, and production build. `pnpm test:e2e` needs that build because Playwright starts `pnpm start`.
+- Report a check as passed only after it exits successfully. State environmental gaps as unverified.
+- Do not skip Playwright smoke coverage for locale routing, theme switching, or the localized 404.
