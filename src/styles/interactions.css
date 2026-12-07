@@ -1,0 +1,158 @@
+/*
+ * Microinteractions and art-direction polish of the portfolio (Phase 5C).
+ *
+ * Everything here is progressive: a browser without a feature keeps the
+ * complete static interface, and nothing runs under reduced motion. Effects
+ * that the home scroll scene already animates (reveals, rules, chapter rail)
+ * are not repeated; the scroll reveal below is for the other pages.
+ */
+
+/* Typographic rhythm: balanced headings, no lonely last words in prose. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+
+/* Links: an underline that draws in from the left instead of popping. */
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0 1px;
+  box-decoration-break: clone;
+  transition: background-size var(--duration-base) var(--ease-standard);
+}
+.link-underline:hover,
+.link-underline:focus-visible {
+  background-size: 100% 1px;
+}
+
+/* Primary navigation: a rule marks the hovered, focused or current link. */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  position: absolute;
+  inset-inline: 0.75rem;
+  bottom: 0.55rem;
+  height: 1px;
+  content: "";
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration-base) var(--ease-standard);
+}
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link[aria-current]::after {
+  transform: scaleX(1);
+}
+
+/* Theme toggle: the icon turns toward the other theme. */
+.theme-toggle svg {
+  transition: transform var(--duration-slow) var(--ease-standard);
+}
+.theme-toggle:hover svg,
+.theme-toggle:focus-visible svg {
+  transform: rotate(24deg);
+}
+
+/* Cards: light that follows the cursor (position set by MicroInteractions). */
+:where(.project-card, .impact-card, [data-spotlight]) {
+  position: relative;
+}
+.project-card::after,
+.impact-card::after,
+[data-spotlight]::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  content: "";
+  background: radial-gradient(
+    16rem circle at var(--px, 50%) var(--py, 50%),
+    color-mix(in srgb, var(--primary) 13%, transparent),
+    transparent 72%
+  );
+  opacity: 0;
+  transition: opacity var(--duration-slow) var(--ease-standard);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-card:hover::after,
+  .impact-card:hover::after,
+  [data-spotlight]:hover::after {
+    opacity: 1;
+  }
+
+  /* Gallery cards lift, and their thumbnail drifts closer. */
+  [data-spotlight] {
+    transition:
+      transform var(--duration-slow) var(--ease-standard),
+      border-color var(--duration-base) var(--ease-standard),
+      box-shadow var(--duration-slow) var(--ease-standard);
+  }
+  [data-spotlight]:hover {
+    border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+    box-shadow: var(--elevation);
+    transform: translateY(-3px);
+  }
+  [data-spotlight] [data-thumb] > * {
+    transition: transform 900ms var(--ease-standard);
+  }
+  [data-spotlight]:hover [data-thumb] > * {
+    transform: scale(1.03);
+  }
+}
+
+/* Header: depth grows with the scroll, with no script. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .site-header {
+      animation: header-depth linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 96px;
+    }
+  }
+}
+@keyframes header-depth {
+  from {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  to {
+    box-shadow: 0 14px 32px -22px
+      color-mix(in srgb, var(--foreground) 55%, transparent);
+  }
+}
+
+/* Lists on inner pages arrive as they enter the viewport. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-scroll-reveal] {
+      animation: scroll-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+@keyframes scroll-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+}
+
+/* Theme change: the new theme fades in over the old one, header included. */
+:root:active-view-transition-type(theme)::view-transition-old(root),
+:root:active-view-transition-type(theme)::view-transition-old(site-header) {
+  display: block;
+  animation: none;
+}
+:root:active-view-transition-type(theme)::view-transition-new(root),
+:root:active-view-transition-type(theme)::view-transition-new(site-header) {
+  animation: 320ms var(--route-ease-out) both route-in;
+}

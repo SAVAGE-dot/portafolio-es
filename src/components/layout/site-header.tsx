@@ -16,7 +16,7 @@ export async function SiteHeader() {
 
   return (
     <header
-      className="sticky top-0 z-40 border-b border-border bg-background"
+      className="site-header sticky top-0 z-40 border-b border-border bg-background"
       style={{ viewTransitionName: "site-header" }}
     >
       <Container className="relative flex h-[var(--header-height)] items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr]">
@@ -31,7 +31,9 @@ export async function SiteHeader() {
           </Suspense>
           <ThemeSwitcher />
           <div className="hidden lg:contents">
-            <ButtonLink href={contactHref}>{t("contact")}</ButtonLink>
+            <ButtonLink data-magnetic="" href={contactHref}>
+              {t("contact")}
+            </ButtonLink>
           </div>
           <MobileNav />
         </div>

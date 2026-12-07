@@ -59,6 +59,7 @@ export async function ProjectsPage() {
               <li key={project.slug}>
                 <Link
                   href={`/projects/${project.slug}`}
+                  data-scroll-reveal
                   className="project-card group flex h-full flex-col border border-border bg-background motion-safe:transition hover:border-primary"
                 >
                   <ProjectVisual
@@ -105,6 +106,7 @@ export async function ProjectsPage() {
               <li key={project.slug} className="lg:first:col-span-2">
                 <Link
                   href={`/projects/${project.slug}`}
+                  data-scroll-reveal
                   className="project-card group flex h-full flex-col border border-border bg-background motion-safe:transition hover:border-primary"
                 >
                   <ProjectVisual
@@ -143,6 +145,7 @@ export async function ProjectsPage() {
               <li key={project.slug}>
                 <Link
                   href={`/projects/${project.slug}`}
+                  data-scroll-reveal
                   className="project-card flex h-full flex-col gap-4 border border-border bg-background p-6 motion-safe:transition hover:border-primary"
                 >
                   <span className="font-mono text-label text-accent uppercase">

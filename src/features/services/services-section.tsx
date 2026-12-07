@@ -76,7 +76,9 @@ export async function ServicesSection() {
           })}
         </ul>
         <div className="mt-10">
-          <ButtonLink href="/contact">{t("action")}</ButtonLink>
+          <ButtonLink data-magnetic="" href="/contact">
+            {t("action")}
+          </ButtonLink>
         </div>
       </Container>
     </Section>

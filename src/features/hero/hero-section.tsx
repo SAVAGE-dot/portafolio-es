@@ -42,8 +42,10 @@ export async function HeroSection() {
             {t("summary")}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="/#work">{t("exploreWork")}</ButtonLink>
-            <ButtonLink href="/contact" variant="secondary">
+            <ButtonLink data-magnetic="" href="/#work">
+              {t("exploreWork")}
+            </ButtonLink>
+            <ButtonLink data-magnetic="" href="/contact" variant="secondary">
               {t("letsTalk")}
             </ButtonLink>
           </div>

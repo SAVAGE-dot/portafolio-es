@@ -29,7 +29,9 @@ export async function ContactCta() {
           className="flex max-w-md flex-col items-start gap-6"
         >
           <p className="text-body-l text-secondary">{t("body")}</p>
-          <ButtonLink href="/contact">{t("action")}</ButtonLink>
+          <ButtonLink data-magnetic="" href="/contact">
+            {t("action")}
+          </ButtonLink>
         </div>
         <ClosingBase />
       </Container>

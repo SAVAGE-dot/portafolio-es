@@ -102,12 +102,16 @@ export function ExperienceGallery() {
       ) : (
         <ul className="grid gap-6 lg:grid-cols-2">
           {visible.map((experience) => (
-            <li key={experience.slug}>
+            <li key={experience.slug} data-scroll-reveal>
               <article
                 data-experience={experience.slug}
+                data-spotlight
                 className="flex h-full flex-col border border-border bg-background"
               >
-                <div className="aspect-[4/3] w-full overflow-hidden border-b border-border bg-surface">
+                <div
+                  data-thumb
+                  className="aspect-[4/3] w-full overflow-hidden border-b border-border bg-surface"
+                >
                   <ExperienceThumbnail
                     slug={experience.slug}
                     className="block size-full"

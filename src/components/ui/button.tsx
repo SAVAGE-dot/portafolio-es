@@ -14,7 +14,7 @@ export function buttonClassName(
   variant: ButtonVariant = "primary",
   className = "",
 ) {
-  return `inline-flex min-h-11 items-center justify-center rounded-md px-4 py-2 text-body-sm font-medium transition duration-200 ease-out motion-safe:hover:-translate-y-px motion-safe:active:translate-y-0 disabled:pointer-events-none disabled:opacity-45 ${variantClass[variant]} ${className}`;
+  return `inline-flex min-h-11 items-center justify-center rounded-md px-4 py-2 text-body-sm font-medium transition duration-200 ease-out motion-safe:hover:-translate-y-px motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] disabled:pointer-events-none disabled:opacity-45 ${variantClass[variant]} ${className}`;
 }
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {

@@ -41,7 +41,7 @@ Siguen pendientes las capturas autorizadas, los detalles de arquitectura, el est
 
 ### 5C — Pulido creativo
 
-Las transiciones de ruta del portafolio están entregadas localmente (sin dependencias nuevas): `ViewTransition` de React 19.3 con la API de View Transitions del navegador, con fundido y desplazamiento direccional (hacia dentro y hacia atrás), cabecera fija, fundido simple al cambiar de idioma, movimiento reducido y alternativa sin soporte. Los showcases siguen siendo documentos aislados y no se animan. Microinteracciones y ajustes de arte no forman parte de esta entrega y siguen pendientes de autorización.
+Las transiciones de ruta del portafolio están entregadas localmente (sin dependencias nuevas): `ViewTransition` de React 19.3 con la API de View Transitions del navegador, con fundido y desplazamiento direccional (hacia dentro y hacia atrás), cabecera fija, fundido simple al cambiar de idioma, movimiento reducido y alternativa sin soporte. Los showcases siguen siendo documentos aislados y no se animan. También están entregadas las microinteracciones y los ajustes de arte: botones magnéticos, luz y elevación en tarjetas, subrayados y navegación animados, sombra de cabecera por scroll, revelados en páginas interiores, cambio de tema con transición y ritmo tipográfico. Todo es progresivo y respeta el movimiento reducido. Con esto queda cerrada la Fase 5C.
 
 ### 5D — Experiencias digitales
 

@@ -11,12 +11,27 @@ export function ThemeSwitcher() {
     <button
       type="button"
       onClick={() => {
-        const next = document.documentElement.classList.contains("light")
-          ? "dark"
-          : "light";
-        setTheme(next);
+        const root = document.documentElement;
+        const next = root.classList.contains("light") ? "dark" : "light";
+        const apply = () => {
+          // The class is set here so the browser captures the new theme at
+          // once; next-themes then confirms it and stores the choice.
+          root.classList.remove("light", "dark");
+          root.classList.add(next);
+          root.style.colorScheme = next;
+          setTheme(next);
+        };
+        const animated =
+          typeof document.startViewTransition === "function" &&
+          CSS.supports("selector(:active-view-transition-type(theme))") &&
+          !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (animated) {
+          document.startViewTransition({ update: apply, types: ["theme"] });
+        } else {
+          apply();
+        }
       }}
-      className="inline-flex size-11 items-center justify-center rounded-md border border-border text-foreground hover:bg-surface-interactive"
+      className="theme-toggle inline-flex size-11 items-center justify-center rounded-md border border-border text-foreground hover:bg-surface-interactive"
     >
       <span className="theme-when-dark sr-only">{t("switchToLight")}</span>
       <span className="theme-when-light sr-only">{t("switchToDark")}</span>

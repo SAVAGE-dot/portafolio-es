@@ -21,7 +21,7 @@ export function SiteNav({ id, className = "", onNavigate }: SiteNavProps) {
             <Link
               href={item.href}
               onClick={onNavigate}
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-body-sm text-secondary hover:text-foreground"
+              className="nav-link inline-flex min-h-11 items-center rounded-md px-3 text-body-sm text-secondary hover:text-foreground"
             >
               {t(item.key)}
             </Link>

@@ -9,6 +9,7 @@ import { routing } from "@/i18n/routing";
 import { getMetadataBase, localizedAlternates } from "@/lib/metadata";
 import "@/styles/globals.css";
 import "@/styles/view-transitions.css";
+import "@/styles/interactions.css";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],

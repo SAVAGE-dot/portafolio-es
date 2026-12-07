@@ -1,6 +1,19 @@
 # Progreso
 
-Actualizado al entregar las transiciones de ruta de la Fase 5C (`typecheck`, `lint`, `build` y las pruebas específicas de transiciones). La Fase 5D sigue cerrada. De la 5C quedan pendientes las microinteracciones y los ajustes de arte, que no forman parte de esta entrega.
+Actualizado al cerrar la Fase 5C (transiciones de ruta, microinteracciones y ajustes de arte). La Fase 5D sigue cerrada. Quedan pendientes las Fases 6 a 8, el formulario de contacto, el dominio y el despliegue.
+
+## Fase 5C - Microinteracciones y dirección artística
+
+- **Alcance y verificación:** solo `typecheck` (sin errores), `lint` (0 errores) y `build` correctos, por instrucción; sin capturas, auditorías, Lighthouse ni E2E. Sin dependencias nuevas y sin tocar los showcases.
+- **Magnético (`MicroInteractions`, un único listener delegado):** los botones marcados con `data-magnetic` (CTA del héroe, «Hablemos» de la cabecera, CTA de contacto y de servicios) se inclinan hasta 9 px hacia el cursor; el suavizado lo da la `transition` del propio botón, sin bucle de animación. Solo con ratón fino y nunca con movimiento reducido.
+- **Profundidad de tarjetas:** luz que sigue al cursor (`--px`, `--py`) en tarjetas de proyecto, de impacto y de la galería; las tarjetas de la galería además se elevan y su miniatura se acerca un 3 %. Solo con hover y sin movimiento reducido.
+- **Enlaces y navegación:** el subrayado de los enlaces de texto se dibuja de izquierda a derecha y la navegación principal marca el enlace en hover, foco o página actual con una regla; el botón de tema gira su icono; los botones tienen respuesta al pulsar (`scale` 0.98).
+- **Cabecera:** la sombra gana profundidad con el scroll mediante `animation-timeline: scroll()`, sin JavaScript.
+- **Revelados:** las listas de `/projects` y de la galería de `/experiences` aparecen al entrar en el viewport (`animation-timeline: view()`); la portada no se toca porque su escena GSAP ya anima sus revelados.
+- **Cambio de tema:** `startViewTransition` con tipo `theme` funde el tema nuevo sobre el anterior, cabecera incluida; sin la API o con movimiento reducido el cambio es inmediato.
+- **Jerarquía tipográfica:** `text-wrap: balance` en títulos y `pretty` en párrafos y listas.
+- **Accesibilidad y alternativas:** todo es progresivo (`@supports`, `hover: hover`, `prefers-reduced-motion`); sin soporte queda la interfaz estática completa. Las transiciones de ruta y los showcases no cambian.
+- **Pendiente real:** no se verificó visualmente ni se midió el rendimiento en esta fase; conviene revisarla en navegador antes de publicar.
 
 ## Fase 5C - Transiciones de ruta
 
