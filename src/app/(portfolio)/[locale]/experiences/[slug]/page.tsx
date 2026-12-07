@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { experiences, getExperience } from "@/content/experiences";
 import { ExperienceCase } from "@/features/experiences/experience-case";
 import { routing } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, withSocial } from "@/lib/metadata";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -24,11 +24,11 @@ export async function generateMetadata(
 
   const t = await getTranslations({ locale, namespace: "Experiences.items" });
 
-  return {
+  return withSocial(locale, {
     title: `${experience.brand} · ${t(`${experience.slug}.tagline`)}`,
     description: t(`${experience.slug}.description`),
     alternates: localizedAlternates(locale, `/experiences/${experience.slug}`),
-  };
+  });
 }
 
 export default async function Experience(

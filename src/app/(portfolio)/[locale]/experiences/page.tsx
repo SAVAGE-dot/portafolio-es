@@ -3,7 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { ExperiencesPage } from "@/features/experiences/experiences-page";
 import { routing } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, withSocial } from "@/lib/metadata";
 
 export async function generateMetadata(
   props: PageProps<"/[locale]/experiences">,
@@ -15,11 +15,11 @@ export async function generateMetadata(
 
   const t = await getTranslations({ locale, namespace: "Experiences" });
 
-  return {
+  return withSocial(locale, {
     title: t("metaTitle"),
     description: t("metaDescription"),
     alternates: localizedAlternates(locale, "/experiences"),
-  };
+  });
 }
 
 export default function Experiences() {

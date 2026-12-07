@@ -1,6 +1,24 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.6B (`typecheck`, `lint`, `build` y barridos automatizados). La Fase 5 no está completa: 5C, 5D.6C y 5D.6D siguen pendientes.
+Actualizado al cerrar la Fase 5D.6C (`typecheck`, `lint`, `build`, Lighthouse 13.7 sobre el build de producción). La Fase 5 no está completa: 5C y 5D.6D siguen pendientes.
+
+## Fase 5D.6C - Rendimiento y SEO
+
+- **Aislamiento por marca:** se eliminó la ruta dinámica `showcase/[slug]` y `registry.ts` (importaba las doce marcas). Ahora cada experiencia tiene su página estática (`showcase/<slug>/page.tsx`) con helpers compartidos en `src/showcases/route.ts`. Un slug desconocido sigue respondiendo 404.
+- **Antes / después** (producción local, transferencia descomprimida en KB, medida con `qa/weigh.mjs`):
+
+  | Ruta                   | CSS      | JS          | Fuentes  |
+  | ---------------------- | -------- | ----------- | -------- |
+  | `/es/showcase/voltage` | 274 → 20 | 1687 → 1498 | 905 → 58 |
+  | `/es/showcase/ark`     | 274 → 23 | 699 → 505   | 905 → 60 |
+  | `/es/showcase/aether`  | 274 → 15 | 1612 → 1419 | 905 → 53 |
+  | `/es`                  | 45 → 45  | 1672 → 1672 | 81 → 81  |
+
+- **Lighthouse móvil** (throttling por defecto, un equipo Windows; la varianza entre corridas es alta, sobre todo en TBT): VOLTAGE perf 86 → 88-91, FCP 1368 → 764 ms; ARK 96 → 95-96, FCP 1366 → 760 ms; AETHER 85 → 78-84, FCP 1817 → 1210 ms; portafolio `/es` 74 → 76. Accesibilidad y buenas prácticas 100 en todas.
+- **AETHER sin WebGL:** se comprueba WebGL2 antes de montar el canvas (`src/showcases/shared/webgl.ts`); sin WebGL se queda el póster, no se descarga el chunk de three y desaparece el `console.error`. VOLTAGE reutiliza el mismo chequeo (y respeta `saveData`).
+- **SEO:** `generateMetadata` con Open Graph y Twitter (`summary`, sin imagen de vista previa porque no hay una aprobada) en portafolio y en las 12 experiencias; `robots.txt` y `sitemap.xml` (ES/EN con `alternates`). Con `NEXT_PUBLIC_SITE_URL=http://localhost:3000` (build temporal, no commiteado) Lighthouse SEO sube de 83 a 100 y el sitemap lista todas las URLs ES/EN; sin la variable, SEO queda en 83 (canonical y hreflang relativos) y el sitemap sale vacío. Hay que definir la variable al desplegar.
+- **Sin cambio medible / límites:** (1) el TBT de `/es` (~1100-1200 ms en móvil con CPU ×4) y de AETHER (~600-1000 ms) lo domina three/R3F (907 KB) y GSAP, que ya cargan diferidos tras idle; diferirlos más retrasaría el héroe, y reemplazar R3F no se justifica. Un intento de armar el canvas de AETHER en idle no mejoró las cifras y se descartó. (2) CLS de VOLTAGE (0,095) y ARK (0,106, intermitente) viene del cambio de fuente de Google con fallback ajustado en conexiones lentas; se queda en `display: swap` para no sacrificar la tipografía de marca. (3) El GLB de VOLTAGE (1,7 MB) ya carga solo cerca del viewport; no se comprimió (Draco) por riesgo para la calidad. (4) El aviso `THREE.Clock` deprecado viene de la librería R3F.
+- **Pendiente 5D.6D:** prueba que garantice una página por cada experiencia (el compilador ya no lo exige) y E2E.
 
 ## Fase 5D.6B - Funcionalidad, responsive y accesibilidad
 
@@ -110,7 +128,7 @@ Se partió de todo lo anterior sin reiniciar nada ni instalar dependencias. Engi
   - Pasar de un sitio al portafolio es una navegación completa del documento; los enlaces a `/showcase` son `<a>`.
   - El build con dos layouts raíz, `_not-found` y `next/root-params` compila sin ajustes adicionales.
 - **Hallazgo y corrección en `next.config.ts`.** La regla `*.css` de Turbopack convertía cualquier `*.module.css` en CSS global (clases sin hash, `styles.root` indefinido). Se excluyó `**/*.module.css`. Sin esto, el aislamiento de AUREN era falso aunque el diseño se veía bien.
-- **Registro tipado** en `src/content/experiences.ts`: categorías del portafolio, industrias, estilos, fases 5D.1 a 5D.4, `experiences` (solo AUREN) y `experienceRoadmap` (las ocho, sin renderizar). `Record<ExperienceSlug, …>` en `src/showcases/registry.ts` y un `switch` exhaustivo en la miniatura hacen que una experiencia sin sitio o sin miniatura no compile.
+- **Registro tipado** en `src/content/experiences.ts`: categorías del portafolio, industrias, estilos, fases 5D.1 a 5D.4, `experiences` (solo AUREN) y `experienceRoadmap` (las ocho, sin renderizar). un `switch` exhaustivo en la miniatura hace que una experiencia sin miniatura no compile (desde 5D.6C cada sitio tiene su página estática; ver ARCHITECTURE).
 - **Galería** en `/[locale]/experiences`: barra de las cuatro categorías, filtros por industria y por estilo con `aria-pressed`, y tarjetas con miniatura, marca, descripción, tecnologías, dirección de arte, paleta, «Ver proyecto» y «Abrir sitio funcional». Hoy hay una tarjeta y ningún enlace roto.
 - **Caso creativo** en `/[locale]/experiences/[slug]`: planteamiento, dirección de arte, paleta, tipografía, interacciones, accesibilidad y rendimiento, tecnologías y la naturaleza ficticia del trabajo.
 - **Navegación.** «Experiencias digitales» se añadió a la cabecera, al menú móvil y al pie, después de «Proyectos».

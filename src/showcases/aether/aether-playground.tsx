@@ -14,6 +14,7 @@ import {
   type FormEvent,
   type ReactNode,
 } from "react";
+import { hasWebGL2 } from "../shared/webgl";
 import { AetherGlyph, AetherHeroArt } from "./aether-art";
 import {
   aetherPaletteColors,
@@ -98,6 +99,10 @@ function useAether() {
   return value;
 }
 
+function noopSubscribe() {
+  return () => {};
+}
+
 function useMediaQuery(query: string, server: boolean) {
   return useSyncExternalStore(
     (onChange) => {
@@ -144,8 +149,9 @@ export function AetherPlayground() {
     }
   };
 
-  const showCanvas = !failed;
-
+  // Without WebGL the poster stays and the three.js chunk is never fetched.
+  const webgl = useSyncExternalStore(noopSubscribe, hasWebGL2, () => true);
+  const showCanvas = webgl && !failed;
   return (
     <div className={styles.playground}>
       <div className={styles.stageWrap}>
@@ -174,7 +180,7 @@ export function AetherPlayground() {
             </div>
           ) : null}
         </div>
-        {failed ? (
+        {!showCanvas ? (
           <p className={styles.fallback}>{t("stage.fallback")}</p>
         ) : null}
         <p className={styles.stageHint}>{t("stage.hint")}</p>

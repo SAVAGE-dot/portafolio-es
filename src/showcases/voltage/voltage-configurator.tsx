@@ -9,6 +9,7 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import { hasWebGL2, prefersSavedData } from "../shared/webgl";
 import { VoltageCar } from "./voltage-art";
 import {
   getFinish,
@@ -32,17 +33,7 @@ function subscribeReduced(onChange: () => void) {
 }
 
 function canUseWebGL() {
-  const connection = (
-    navigator as Navigator & { connection?: { saveData?: boolean } }
-  ).connection;
-  if (connection?.saveData) {
-    return false;
-  }
-  try {
-    return Boolean(document.createElement("canvas").getContext("webgl2"));
-  } catch {
-    return false;
-  }
+  return !prefersSavedData() && hasWebGL2();
 }
 
 /**

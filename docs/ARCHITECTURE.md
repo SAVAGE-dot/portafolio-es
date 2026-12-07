@@ -7,7 +7,7 @@ La aplicación usa Next.js 16.4 con App Router, React 19, TypeScript estricto y 
 ## Directorios
 
 - `src/app`: rutas, layouts localizados, metadatos y 404. `(portfolio)` contiene el portafolio y `(showcase)` los sitios funcionales de Experiencias digitales. Una ruta `[...rest]` en `(portfolio)` convierte las URLs desconocidas dentro de un idioma en el 404 localizado.
-- `src/showcases`: un directorio por experiencia (`auren`) con su contenido, fuentes, hoja de estilos de CSS Modules, arte SVG y componentes, más `registry.ts` con el cargador dinámico por marca.
+- `src/showcases`: un directorio por experiencia (`auren`) con su contenido, fuentes, hoja de estilos de CSS Modules, arte SVG y componentes, más `route.ts` compartido (metadatos, viewport y parámetros estáticos). Cada marca tiene su propia página estática en `src/app/(showcase)/[locale]/showcase/<slug>/page.tsx`, de modo que una ruta solo carga el CSS y las fuentes de su marca.
 - `src/features/experiences`: galería, caso creativo y miniaturas de Experiencias digitales dentro del portafolio.
 - `src/components/ui`: primitivas de composición, botón y enlace.
 - `src/components/brand`: monograma y wordmark.
@@ -115,7 +115,7 @@ Categoría de estudios independientes de diseño y desarrollo web. Las marcas, l
 
 **Rutas.** `/[locale]/experiences` (galería), `/[locale]/experiences/[slug]` (caso creativo, dentro del portafolio) y `/[locale]/showcase/[slug]` (sitio funcional, sin portafolio). `generateStaticParams` sale del registro, así que solo se prerrenderiza lo construido y un slug desconocido devuelve 404.
 
-**Registro tipado.** `src/content/experiences.ts` tiene `experiences`, con solo lo construido, y `experienceRoadmap`, con las ocho previstas y que nunca se renderiza. La galería, el caso y el sitio leen `experiences`, de modo que una tarjeta sin sitio o un enlace roto no pueden existir. `ExperienceSlug` se deriva de ese registro y `Record<ExperienceSlug, …>` en `src/showcases/registry.ts` y el `switch` exhaustivo de `ExperienceThumbnail` hacen que registrar una experiencia sin cargador o sin miniatura sea un error de compilación.
+**Registro tipado.** `src/content/experiences.ts` tiene `experiences`, con solo lo construido, y `experienceRoadmap`, con las ocho previstas y que nunca se renderiza. La galería, el caso y el sitio leen `experiences`, de modo que una tarjeta sin sitio o un enlace roto no pueden existir. `ExperienceSlug` se deriva de ese registro y el `switch` exhaustivo de `ExperienceThumbnail` hacen que registrar una experiencia sin miniatura sea un error de compilación. La existencia de la página `showcase/<slug>` de cada experiencia ya no la comprueba el compilador; se cubrirá con una prueba en 5D.6D.
 
 **Aislamiento.** Dos layouts raíz. El del portafolio conserva `SiteShell`, el tema, las tres fuentes y `globals.css`. El de los sitios es un `<html>` y un `<body>` sin márgenes. Cada marca aporta su propio documento: sin cabecera, pie, tema, Tailwind, `MotionProvider` ni escena GSAP del portafolio. Ir de un sitio al portafolio, o al revés, es una navegación completa del documento, y por eso los enlaces a `/showcase` son `<a>` y no `Link`. Los tokens, las fuentes (`next/font`, variables dentro del componente de la marca) y la hoja (CSS Modules) viven bajo la clase raíz de cada marca, y `:where(.root)` mantiene los reinicios con especificidad cero.
 

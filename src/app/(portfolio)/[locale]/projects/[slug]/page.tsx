@@ -10,7 +10,7 @@ import {
 } from "@/features/projects/case-copy";
 import { ProjectPage } from "@/features/projects/project-page";
 import { routing } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, withSocial } from "@/lib/metadata";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -49,11 +49,11 @@ export async function generateMetadata(
       ? t("projectDescription")
       : projectSummary(copy, project);
 
-  return {
+  return withSocial(locale, {
     title,
     description,
     alternates: localizedAlternates(locale, `/projects/${project.slug}`),
-  };
+  });
 }
 
 export default async function Project(

@@ -3,7 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { ContactPage } from "@/features/contact/contact-page";
 import { routing } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, withSocial } from "@/lib/metadata";
 
 export async function generateMetadata(
   props: PageProps<"/[locale]/contact">,
@@ -15,11 +15,11 @@ export async function generateMetadata(
 
   const t = await getTranslations({ locale, namespace: "Metadata" });
 
-  return {
+  return withSocial(locale, {
     title: t("contactTitle"),
     description: t("contactDescription"),
     alternates: localizedAlternates(locale, "/contact"),
-  };
+  });
 }
 
 export default function Contact() {
