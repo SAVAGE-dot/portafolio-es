@@ -426,7 +426,7 @@
   font-family: var(--display);
   font-size: 0.9rem;
   font-weight: 700;
-  color: var(--vermilion);
+  color: #c32d14;
 }
 
 .spreadKicker {
@@ -460,7 +460,7 @@
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ash);
+  color: #5f5c56;
 }
 
 .plate[data-slot="2"] {

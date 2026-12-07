@@ -56,8 +56,8 @@ Las cuatro categorías del portafolio son soluciones empresariales, productos in
 - **5D.5 — Cuarta tanda.** Entregada localmente, sin publicar. NEXLOG (logística industrial moderna con fotos CC0 acreditadas, mapa de rutas, seguimiento con línea de tiempo y simulador de cotización) y PULSE (festival neobrutalista con tipografía cinética, cartel de artistas, programación con plan y selección simulada de entradas).
 - **5D.6 — Auditoría integral**, dividida en cuatro partes:
   - **5D.6A — Revisión y mejoras visuales.** Entregada localmente, sin publicar. Avisos conceptuales discretos, modelo 3D en VOLTAGE, fotografía en WANDER, AUREN, NŌRA y ORIGEN, y Big Shoulders resuelto.
-  - **5D.6B — Funcionalidad, responsive y accesibilidad.** Pendiente de autorización (incluye los errores de lint de AETHER).
-  - **5D.6C — Rendimiento y SEO.** Pendiente de autorización.
+  - **5D.6B — Funcionalidad, responsive y accesibilidad.** Entregada localmente, sin publicar. Lint de AETHER resuelto, barridos automatizados con axe, teclado, formularios y fallbacks, y correcciones de contraste y nombres accesibles.
+  - **5D.6C — Rendimiento y SEO.** Pendiente de autorización (incluye separar la hoja de estilos de las doce marcas).
   - **5D.6D — Pruebas automatizadas y cierre.** Pendiente de autorización.
 
 Durante las fases de implementación (5D.3 a 5D.5) no se toman capturas, no se abren navegadores para revisión visual, no se ejecutan E2E, auditorías ni Lighthouse; solo `typecheck` y `build`. Las revisiones completas quedan reservadas para 5D.6.

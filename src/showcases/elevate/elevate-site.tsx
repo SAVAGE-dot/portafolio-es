@@ -40,9 +40,7 @@ export async function ElevateSite({ locale }: ElevateSiteProps) {
         <div className={styles.layout}>
           <header className={styles.rail}>
             <a href="#top" className={styles.logo} aria-label={t("nav.home")}>
-              <span className={styles.logoMark} aria-hidden="true">
-                E
-              </span>
+              <span className={styles.logoMark} aria-hidden="true" />
               <span>ELEVATE</span>
             </a>
             <ElevateNav />

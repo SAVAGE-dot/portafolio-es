@@ -24,6 +24,7 @@ export function LocaleSwitcher({ className = "" }: LocaleSwitcherProps) {
     >
       {routing.locales.map((entry) => {
         const active = locale === entry;
+        const short = entry === "es" ? t("esShort") : t("enShort");
 
         return (
           <Link
@@ -33,14 +34,14 @@ export function LocaleSwitcher({ className = "" }: LocaleSwitcherProps) {
             hrefLang={entry}
             lang={entry}
             aria-current={active ? "true" : undefined}
-            aria-label={t(entry)}
+            aria-label={`${short}, ${t(entry)}`}
             className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-2 font-mono text-label ${
               active
                 ? "bg-surface-elevated text-foreground"
                 : "text-muted hover:text-foreground"
             }`}
           >
-            {entry === "es" ? t("esShort") : t("enShort")}
+            {short}
           </Link>
         );
       })}

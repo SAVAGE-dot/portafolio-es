@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useId, useState, type KeyboardEvent } from "react";
+import { Fragment, useId, useState, type KeyboardEvent } from "react";
 import {
   edgeInPlan,
   hubIds,
@@ -91,31 +91,46 @@ export function NexlogRoutes() {
               hub.id === from ? "from" : hub.id === to ? "to" : undefined;
             const onPath = plan?.path.includes(hub.id);
             return (
-              <g
-                key={hub.id}
-                role="button"
-                tabIndex={0}
-                aria-label={t("hubLabel", { name: hub.name })}
-                aria-pressed={Boolean(role)}
-                className={styles.mapHub}
-                data-role={role}
-                data-path={onPath ? "" : undefined}
-                onClick={() => pick(hub.id)}
-                onKeyDown={(event) => onKey(event, hub.id)}
-              >
-                <rect x={x - 11} y={y - 11} width="22" height="22" />
-                <text x={x} y={y + 4} textAnchor="middle">
+              <Fragment key={hub.id}>
+                <g
+                  role="button"
+                  tabIndex={0}
+                  aria-label={t("hubLabel", { name: hub.name })}
+                  aria-pressed={Boolean(role)}
+                  className={styles.mapHub}
+                  data-role={role}
+                  data-path={onPath ? "" : undefined}
+                  onClick={() => pick(hub.id)}
+                  onKeyDown={(event) => onKey(event, hub.id)}
+                >
+                  <rect x={x - 11} y={y - 11} width="22" height="22" />
+                  <rect
+                    className={styles.mapFocus}
+                    x={x - 17}
+                    y={y - 17}
+                    width="34"
+                    height="34"
+                  />
+                  <text
+                    x={x + (hub.x > 0.7 ? -18 : 18)}
+                    y={y + 4}
+                    textAnchor={hub.x > 0.7 ? "end" : "start"}
+                    className={styles.mapName}
+                  >
+                    {hub.name}
+                  </text>
+                </g>
+                {/* The A/B badge sits outside the button so its visible text is only the hub name. */}
+                <text
+                  x={x}
+                  y={y + 4}
+                  textAnchor="middle"
+                  className={styles.mapBadge}
+                  aria-hidden="true"
+                >
                   {role === "from" ? "A" : role === "to" ? "B" : ""}
                 </text>
-                <text
-                  x={x + (hub.x > 0.7 ? -18 : 18)}
-                  y={y + 4}
-                  textAnchor={hub.x > 0.7 ? "end" : "start"}
-                  className={styles.mapName}
-                >
-                  {hub.name}
-                </text>
-              </g>
+              </Fragment>
             );
           })}
         </svg>

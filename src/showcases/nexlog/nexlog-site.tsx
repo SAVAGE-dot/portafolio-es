@@ -198,7 +198,13 @@ export async function NexlogSite({ locale }: NexlogSiteProps) {
                 <p className={styles.lede}>{t("services.intro")}</p>
               </header>
             </div>
-            <ul className={styles.serviceRail} data-reveal>
+            {/* Scrolls horizontally on small screens, so it must take focus. */}
+            <ul
+              className={styles.serviceRail}
+              tabIndex={0}
+              aria-labelledby="nexlog-services-title"
+              data-reveal
+            >
               {nexlogServiceCards.map((id, index) => {
                 const photo = nexlogPhoto(nexlogServicePhotos[id]);
                 return (

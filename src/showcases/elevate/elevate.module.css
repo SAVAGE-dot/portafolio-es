@@ -160,6 +160,11 @@
   font-size: 1rem;
 }
 
+/* The letter is decorative; drawing it here keeps it out of the link text. */
+.logoMark::before {
+  content: "E";
+}
+
 .navWrap {
   display: contents;
 }
@@ -326,6 +331,7 @@
 /* Shared */
 .sticker {
   display: inline-block;
+  color: var(--ink);
   padding: 0.25rem 0.9rem;
   background: var(--lime);
   border: var(--edge);
@@ -917,6 +923,7 @@
 
 .method p {
   margin-top: 0.5rem;
+  color: var(--ink);
 }
 
 /* Join */

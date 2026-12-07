@@ -134,6 +134,49 @@ function paletteColors(scene: AetherScene) {
   return aetherPaletteColors[scene.palette].map((hex) => new Color(hex));
 }
 
+type StepInput = {
+  delta: number;
+  still: boolean;
+  pixelRatio: number;
+  pointerX: number;
+  pointerY: number;
+  strengthTarget: number;
+  mix: number;
+  energy: number;
+  colors: Color[];
+};
+
+/**
+ * Advances the shader uniforms for one frame and returns the new morph mix.
+ * Kept outside the component: the material belongs to the renderer, not to
+ * React state, and its uniforms are updated imperatively every frame.
+ */
+function stepUniforms(material: ShaderMaterial, input: StepInput) {
+  const { uniforms } = material;
+  const { delta, still, colors } = input;
+  let mix = input.mix;
+  uniforms.uPixelRatio.value = input.pixelRatio;
+
+  if (!still) {
+    uniforms.uTime.value += delta;
+    mix = Math.min(1, mix + delta / MORPH_SECONDS);
+    const pointer = uniforms.uPointer.value as [number, number];
+    pointer[0] += (input.pointerX - pointer[0]) * 0.18;
+    pointer[1] += (input.pointerY - pointer[1]) * 0.18;
+    uniforms.uPointerStrength.value +=
+      (input.strengthTarget - uniforms.uPointerStrength.value) * 0.1;
+  }
+  uniforms.uMix.value = mix;
+
+  const ease = still ? 1 : 1 - Math.exp(-3 * delta);
+  uniforms.uEnergy.value +=
+    (input.energy - (uniforms.uEnergy.value as number)) * ease;
+  (uniforms.uColorA.value as Color).lerp(colors[0], ease);
+  (uniforms.uColorB.value as Color).lerp(colors[1], ease);
+  (uniforms.uColorC.value as Color).lerp(colors[2], ease);
+  return mix;
+}
+
 function Particles({
   scene,
   count,
@@ -251,29 +294,17 @@ function Particles({
   }, [gl]);
 
   useFrame((state, rawDelta) => {
-    const delta = Math.min(rawDelta, 0.05);
-    const uniforms = material.uniforms;
-    uniforms.uPixelRatio.value = state.gl.getPixelRatio();
-
-    if (!still) {
-      uniforms.uTime.value += delta;
-      mixRef.current = Math.min(1, mixRef.current + delta / MORPH_SECONDS);
-      const pointer = uniforms.uPointer.value as [number, number];
-      const reachX = state.viewport.width / 2;
-      const reachY = state.viewport.height / 2;
-      pointer[0] += (state.pointer.x * reachX - pointer[0]) * 0.18;
-      pointer[1] += (state.pointer.y * reachY - pointer[1]) * 0.18;
-      uniforms.uPointerStrength.value +=
-        (strengthTarget.current - uniforms.uPointerStrength.value) * 0.1;
-    }
-    uniforms.uMix.value = mixRef.current;
-
-    const ease = still ? 1 : 1 - Math.exp(-3 * delta);
-    uniforms.uEnergy.value +=
-      (scene.energy - (uniforms.uEnergy.value as number)) * ease;
-    (uniforms.uColorA.value as Color).lerp(targetColors[0], ease);
-    (uniforms.uColorB.value as Color).lerp(targetColors[1], ease);
-    (uniforms.uColorC.value as Color).lerp(targetColors[2], ease);
+    mixRef.current = stepUniforms(material, {
+      delta: Math.min(rawDelta, 0.05),
+      still,
+      pixelRatio: state.gl.getPixelRatio(),
+      pointerX: state.pointer.x * (state.viewport.width / 2),
+      pointerY: state.pointer.y * (state.viewport.height / 2),
+      strengthTarget: strengthTarget.current,
+      mix: mixRef.current,
+      energy: scene.energy,
+      colors: targetColors,
+    });
   });
 
   return (

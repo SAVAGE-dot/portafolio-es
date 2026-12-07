@@ -1,6 +1,16 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.6A (`typecheck`, `build` y revisión visual puntual en navegador). La Fase 5 no está completa: 5C, 5D.6B, 5D.6C y 5D.6D siguen pendientes.
+Actualizado al cerrar la Fase 5D.6B (`typecheck`, `lint`, `build` y barridos automatizados). La Fase 5 no está completa: 5C, 5D.6C y 5D.6D siguen pendientes.
+
+## Fase 5D.6B - Funcionalidad, responsive y accesibilidad
+
+- **Lint:** los dos errores `react-hooks/immutability` de `aether-canvas.tsx` se resolvieron moviendo la actualización de uniforms a una función `stepUniforms` fuera del componente; la lógica de WebGL no cambió. `pnpm lint` global queda sin errores.
+- **Barrido automatizado** (producción local, Playwright + `@axe-core/playwright`, nueva devDependency solo de pruebas): 12 experiencias en ES/EN a 375, 768 y 1280 px, movimiento reducido, sin WebGL, teclado hasta el pie, formularios, enlaces ES/EN y de vuelta al caso, y el portafolio principal con sus proyectos. Sin desbordes horizontales, sin errores de consola ni respuestas 4xx, y ningún formulario envía peticiones.
+- **Corregido (reales):** contraste en ORIGEN (etiqueta, leyendas y textos de "Tu taza"), ELEVATE (sticker y paso "Compartir"), NŌRA (índices de pestañas), MONOGRAPH (número de capítulo y pies de lámina) y NEXLOG (etiquetas sobre papel, subtexto del servicio elegido); nombre accesible que no contenía el texto visible en el logo de ELEVATE, las paradas del mapa de NEXLOG (la insignia A/B pasó fuera del botón) y el selector de idioma del portafolio (ahora "ES, Español"); carrusel de servicios de NEXLOG enfocable con teclado; anillo de foco visible en las paradas del mapa de NEXLOG.
+- **Verificado sin cambios:** AETHER, ARK, MONOGRAPH, ELEVATE y ORBIT sin violaciones de axe tras los ajustes; foco visible y recorrido completo con teclado en las 12; sin animaciones infinitas con movimiento reducido; sin WebGL, VOLTAGE, ORBIT y AETHER caen a sus alternativas (AETHER registra un `console.error` de three al intentar crear el contexto, sin error de página); formularios con validación nativa y resúmenes en regiones vivas que declaran que no se envía nada; fuentes sin fugas entre portafolio y experiencias.
+- **Decisiones:** los textos gigantes decorativos (`aria-hidden`) de AUREN, NŌRA y MONOGRAPH mantienen contraste bajo a propósito (marca de agua, exenta de WCAG 1.4.3); axe los sigue señalando.
+- **Hallazgo para 5D.6C:** todas las rutas `/showcase/*` cargan una sola hoja de estilos con las doce marcas (unas 2000 reglas) porque el registro importa todos los módulos CSS; no hay fugas de estilo (clases con ámbito), pero conviene separarlas. AETHER podría omitir el chunk de three si no hay WebGL.
+- **No ejecutado:** E2E completos (5D.6D) ni Lighthouse (5D.6C).
 
 ## Fase 5D.6A - Revisión y mejoras visuales
 

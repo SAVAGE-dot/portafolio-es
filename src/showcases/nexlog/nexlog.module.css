@@ -11,6 +11,7 @@
   --concrete: #dcd9d1;
   --paper: #f4f1ea;
   --orange: #ff5a1f;
+  --orange-ink: #c2410c;
   --yellow: #ffc20e;
   --soft: #5d6670;
   --soft-dark: #a9b2ba;
@@ -783,6 +784,14 @@
   pointer-events: none;
 }
 
+.mapBadge {
+  fill: var(--asphalt);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
 .mapHub .mapName {
   font-family: var(--display);
   font-size: 19px;
@@ -797,9 +806,16 @@
   outline: none;
 }
 
-.mapHub:focus-visible rect {
-  stroke: var(--orange);
-  stroke-width: 5;
+.mapHub rect.mapFocus {
+  fill: none;
+  stroke: var(--asphalt);
+  stroke-width: 3;
+  stroke-dasharray: 5 4;
+  opacity: 0;
+}
+
+.mapHub:focus-visible rect.mapFocus {
+  opacity: 1;
 }
 
 .mapKey {
@@ -977,6 +993,10 @@
 .serviceChoices small {
   font-size: 0.8125rem;
   color: var(--soft);
+}
+
+.serviceChoices input:checked + span small {
+  color: var(--asphalt);
 }
 
 .serviceChoices input:checked + span {
@@ -1183,7 +1203,7 @@
   font-family: var(--mono);
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--orange);
+  color: var(--orange-ink);
 }
 
 .serviceRail h3 {
@@ -1331,4 +1351,9 @@
   to {
     transform: translateY(4rem) scale(1.08);
   }
+}
+
+/* On paper sections the bright orange is too light for text. */
+.quoteLayout .label {
+  color: var(--orange-ink);
 }
