@@ -24,6 +24,8 @@ const loaders: Record<ExperienceSlug, ShowcaseLoader> = {
   monograph: async () =>
     (await import("./monograph/monograph-site")).MonographSite,
   aether: async () => (await import("./aether/aether-site")).AetherSite,
+  nexlog: async () => (await import("./nexlog/nexlog-site")).NexlogSite,
+  pulse: async () => (await import("./pulse/pulse-site")).PulseSite,
 };
 
 export function loadShowcase(slug: ExperienceSlug) {

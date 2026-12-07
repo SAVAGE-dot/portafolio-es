@@ -592,7 +592,9 @@
       "education": "Educación",
       "security": "Ciberseguridad",
       "photography": "Fotografía",
-      "ai": "Inteligencia artificial"
+      "ai": "Inteligencia artificial",
+      "logistics": "Logística",
+      "events": "Eventos"
     },
     "styles": {
       "editorial": "Editorial",
@@ -605,7 +607,8 @@
       "brutalist": "Neobrutalista",
       "retro": "Retro",
       "creative": "Creativo",
-      "immersive": "Inmersivo"
+      "immersive": "Inmersivo",
+      "industrial": "Industrial"
     },
     "paletteNames": {
       "paper": "Papel",
@@ -657,7 +660,17 @@
       "aurora": "Violeta aurora",
       "plasma": "Rosa plasma",
       "icecyan": "Cian hielo",
-      "mist": "Bruma"
+      "mist": "Bruma",
+      "asphalt": "Asfalto",
+      "steelgrey": "Gris acero",
+      "concretegrey": "Concreto",
+      "safetyorange": "Naranja de seguridad",
+      "signalyellow": "Amarillo de señal",
+      "acid": "Ácido",
+      "hotpink": "Rosa intenso",
+      "electricblue": "Azul eléctrico",
+      "rawblack": "Negro crudo",
+      "rawwhite": "Blanco crudo"
     },
     "card": {
       "industry": "Industria",
@@ -991,6 +1004,66 @@
           "motion": "Con movimiento reducido no hay bucle continuo: las transformaciones son instantáneas y la escena solo se redibuja cuando la cambias. El canvas además deja de renderizar cuando está fuera de pantalla.",
           "performance": "El código de WebGL se carga solo en esta página. La cantidad de partículas baja en pantallas pequeñas, la densidad de píxeles tiene tope y una imagen estática lo reemplaza hasta que el canvas esté listo o si falla.",
           "seo": "Metadatos y alternativas de idioma propios, titular, explicación y estudios en el HTML del servidor, y el playground rotulado con claridad como simulación."
+        }
+      },
+      "nexlog": {
+        "tagline": "Logística con cara: rutas, seguimiento y una cotización con la que se puede jugar",
+        "description": "Sitio para una empresa de carga imaginaria con fotografía de puerto a pantalla completa, mapa de rutas clicable, seguimiento de envíos con línea de tiempo y simulador de cotizaciones.",
+        "brief": "Ejercicio de diseño para una empresa ficticia de logística y transporte. El reto: que la carga se sienta tangible y no abstracta. La ruta que eliges en el mapa pasa a la cotización, un código de seguimiento cuenta la historia de un envío paso a paso y la página dice con claridad que los datos y las tarifas son de muestra.",
+        "artDirection": "Estética industrial moderna: negro asfalto, naranja de seguridad y amarillo de señal, concreto y papel, mayúsculas condensadas, datos en monoespaciada y franjas de peligro. La fotografía hace el trabajo pesado: puertos, contenedores y carreteras, siempre a todo el ancho y nunca decorativas.",
+        "interactions": {
+          "first": {
+            "title": "Mapa de rutas",
+            "body": "Un mapa esquemático de nueve centros. Haz clic en dos y se traza la ruta más corta, con tramos terrestres y aéreos y las horas en tránsito."
+          },
+          "second": {
+            "title": "Seguimiento y línea de tiempo",
+            "body": "Tres códigos de muestra abren una guía con una línea de tiempo vertical de siete pasos que marca lo hecho, lo actual y lo pendiente."
+          },
+          "third": {
+            "title": "Simulador de cotización",
+            "body": "Servicio, tamaño del paquete, peso y extras actualizan un recibo en tiempo real. La ruta elegida en el mapa ya viene rellenada."
+          },
+          "fourth": {
+            "title": "Fotografía con crédito",
+            "body": "Seis fotografías CC0 de Wikimedia Commons, cada una con su autor y un enlace a la fuente en la propia página."
+          }
+        },
+        "quality": {
+          "accessibility": "Los centros del mapa son botones reales con nombre, cada ruta existe también como lista de texto, la línea de tiempo es una lista ordenada con etiquetas de estado y el formulario usa controles nativos.",
+          "motion": "Con movimiento reducido se detienen las franjas de peligro y las revelaciones. Las rutas y la línea de tiempo se actualizan al instante.",
+          "performance": "Las fotografías pasan por next/image con tamaños explícitos. El código interactivo solo se carga en esta página y el mapa es SVG simple.",
+          "seo": "Metadatos propios y alternativas de idioma, el titular, las secciones y los créditos fotográficos en el HTML del servidor, y los datos de seguimiento claramente marcados como muestra."
+        }
+      },
+      "pulse": {
+        "tagline": "Un festival que grita: tipografía cinética, cartel de artistas y un plan que armas tú",
+        "description": "Sitio para un festival de música imaginario con un titular que se ensancha bajo el puntero, una programación en forma de cartel, un horario interactivo con detección de cruces y una selección simulada de entradas.",
+        "brief": "Ejercicio de diseño para un festival ficticio. El reto: una página brutalista que sea ruidosa sin volverse inusable. El titular es una fuente variable que reacciona al puntero, el cartel se lee como uno impreso y el horario te deja armar un plan, te avisa si dos conciertos se cruzan y luego sugiere qué entrada te conviene. Artistas, precios y fechas son inventados y la página lo dice.",
+        "artDirection": "Neobrutalismo crudo: fondo ácido, rosa intenso y azul eléctrico, tinta negra, sombras duras desplazadas, esquinas rectas y bloques rotados. La tipografía es la imagen: Archivo como fuente variable ensanchada y engrosada por el movimiento, y Space Mono para cada dato.",
+        "interactions": {
+          "first": {
+            "title": "Tipografía cinética",
+            "body": "Cada letra del titular es un glifo de fuente variable cuyo ancho y grosor crecen al acercar el puntero. Sin puntero, respira sola."
+          },
+          "second": {
+            "title": "Cartel de artistas",
+            "body": "Doce artistas inventados en tres tamaños y una composición escalonada, como un cartel impreso. Pasa el puntero para resaltar un nombre."
+          },
+          "third": {
+            "title": "Horario y plan",
+            "body": "Filtra por día y escenario, añade conciertos a tu plan y recibe un aviso cuando dos se cruzan."
+          },
+          "fourth": {
+            "title": "Entradas simuladas",
+            "body": "Cantidades y un extra de transporte arman un resumen, y tu plan sugiere un pase diario o el de tres días. No se reserva ni se cobra nada."
+          }
+        },
+        "quality": {
+          "accessibility": "El titular grande se oculta a las tecnologías de asistencia porque el nombre se expone una sola vez. Los filtros usan botones presionables, el plan es una lista viva y cada control tiene un foco visible.",
+          "motion": "Con movimiento reducido se detienen la onda, la marquesina y la insignia, y la tipografía mantiene un grosor fijo. Se desactivan las revelaciones. El efecto del puntero solo corre con un puntero.",
+          "performance": "Un solo archivo de fuente variable cubre todos los anchos y grosores. Todo es CSS y unos pocos componentes de cliente pequeños, sin imágenes ni librerías extra.",
+          "seo": "Metadatos propios y alternativas de idioma, el cartel completo y el horario en el HTML del servidor, y el festival claramente marcado como ficticio."
         }
       }
     },
@@ -2696,6 +2769,338 @@
     },
     "footer": {
       "note": "AETHER es un estudio ficticio creado para este portafolio. El playground es una simulación que corre en tu navegador: no interviene ningún modelo de IA y nada se envía a ningún lado.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Nexlog": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: NEXLOG es una empresa ficticia creada para este portafolio. Los envíos, las horas y las tarifas son de muestra y no se envía nada.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "language": "Idioma",
+      "home": "NEXLOG, inicio",
+      "open": "Menú",
+      "close": "Cerrar",
+      "track": "Seguimiento",
+      "network": "Red",
+      "quote": "Cotizar",
+      "services": "Servicios",
+      "credits": "Créditos"
+    },
+    "hero": {
+      "kicker": "Empresa de carga imaginaria",
+      "title": "Carga que <em>nunca deja de moverse</em>",
+      "lede": "Nueve centros, carretera y aire, y un código de seguimiento que te dice exactamente dónde está tu paquete.",
+      "ctaTrack": "Rastrear un envío",
+      "ctaQuote": "Cotizar de muestra",
+      "chips": {
+        "hubs": "9 centros",
+        "services": "3 servicios",
+        "sample": "Datos de muestra"
+      }
+    },
+    "photos": {
+      "port": {
+        "title": "Contenedores en un puerto",
+        "alt": "Filas de contenedores apilados en un puerto bajo un cielo nublado"
+      },
+      "aerial": {
+        "title": "Terminal de contenedores desde el aire",
+        "alt": "Vista aérea de una terminal de contenedores con pilas de contenedores junto al agua"
+      },
+      "pattern": {
+        "title": "Patrón de contenedores",
+        "alt": "Vista cercana de contenedores de colores apilados en un patrón regular"
+      },
+      "crates": {
+        "title": "Cajones",
+        "alt": "Cajones de madera y plástico apilados en un espacio de almacenamiento"
+      },
+      "cargo": {
+        "title": "Gran puerto de carga",
+        "alt": "Un gran puerto de carga con grúas y buques portacontenedores"
+      },
+      "highway": {
+        "title": "Carretera",
+        "alt": "Una larga carretera recta que cruza un terreno abierto"
+      }
+    },
+    "track": {
+      "label": "01 · Seguimiento",
+      "title": "¿Dónde está mi paquete?",
+      "intro": "Escribe un código de seguimiento o abre una de las muestras. Cada envío tiene su propia ruta y su propia línea de tiempo.",
+      "form": {
+        "label": "Código de seguimiento",
+        "placeholder": "NX-48201",
+        "submit": "Rastrear",
+        "hint": "Prueba con uno de los códigos de muestra de abajo."
+      },
+      "samples": {
+        "label": "Envíos de muestra"
+      },
+      "empty": "Escribe un código para ver la guía y la línea de tiempo.",
+      "notFound": "Ningún envío de muestra coincide con {code}. Usa uno de los códigos de arriba.",
+      "service": {
+        "economy": "Económico",
+        "standard": "Estándar",
+        "express": "Exprés"
+      },
+      "state": {
+        "delivered": "Entregado",
+        "latest": "Último: {step}"
+      },
+      "progress": "Avance del envío",
+      "steps": {
+        "registered": "Registrado",
+        "pickup": "Recogido",
+        "originHub": "En centro de origen",
+        "transit": "En tránsito",
+        "destHub": "En centro de destino",
+        "outForDelivery": "En reparto",
+        "delivered": "Entregado"
+      },
+      "pending": "Pendiente",
+      "when": "Día {day}, {time}",
+      "stateLabel": {
+        "done": "Completado",
+        "current": "Paso actual",
+        "pending": "Pendiente"
+      },
+      "mapNote": "Datos de muestra: las fechas y horas son inventadas para la demostración."
+    },
+    "network": {
+      "label": "02 · Red",
+      "title": "Elige dos centros y obtén una ruta",
+      "intro": "Haz clic en un centro del mapa o usa los selectores. La ruta más corta se traza con sus tramos terrestres y aéreos.",
+      "mapLabel": "Mapa esquemático de la red NEXLOG con nueve centros",
+      "hubLabel": "{name}",
+      "road": "Terrestre",
+      "air": "Aéreo",
+      "from": "Origen",
+      "to": "Destino",
+      "pickHint": "Haz clic en un centro del mapa para fijar: {target}.",
+      "sameHub": "Origen y destino son el mismo centro. Elige otro.",
+      "noRoute": "No hay ruta entre estos centros en la red de muestra.",
+      "total": "{hours} h en tránsito, unos {days, plural, one {# día} other {# días}}",
+      "hours": "{hours} h",
+      "sample": "Mapa esquemático. Las horas son valores de muestra, no tiempos de viaje reales.",
+      "allRoutes": "Ver todas las rutas como lista"
+    },
+    "quote": {
+      "label": "03 · Cotizar",
+      "title": "Una cotización con la que se puede jugar",
+      "intro": "La ruta viene del mapa. Cambia servicio, tamaño y peso y mira cómo se actualiza el recibo. Las tarifas son de muestra.",
+      "from": "Origen",
+      "to": "Destino",
+      "service": "Servicio",
+      "size": "Tamaño del paquete",
+      "weight": "Peso: {kg} kg",
+      "fragile": "Manejo de frágiles",
+      "pickup": "Recojo en puerta",
+      "stamp": "Estimado",
+      "services": {
+        "economy": {
+          "name": "Económico",
+          "note": "El más lento y barato"
+        },
+        "standard": {
+          "name": "Estándar",
+          "note": "Equilibrado"
+        },
+        "express": {
+          "name": "Exprés",
+          "note": "Usa tramos aéreos"
+        }
+      },
+      "sizes": {
+        "small": "Pequeño (sobre o caja)",
+        "medium": "Caja mediana",
+        "large": "Caja grande",
+        "pallet": "Pallet"
+      },
+      "lines": {
+        "base": "Tarifa base",
+        "weight": "Peso",
+        "air": "Recargo por tramo aéreo",
+        "fragile": "Manejo de frágiles",
+        "pickup": "Recojo en puerta"
+      },
+      "receipt": {
+        "title": "Recibo de muestra",
+        "total": "Total",
+        "eta": "Tránsito estimado: {hours} h, unos {days, plural, one {# día} other {# días}}",
+        "empty": "Elige dos centros distintos para ver una cotización.",
+        "note": "Tarifas de demostración en soles. No se envía, reserva ni cobra nada."
+      }
+    },
+    "services": {
+      "label": "04 · Servicios",
+      "title": "Tres formas de mover cosas",
+      "intro": "Un catálogo pequeño, mostrado como un carril horizontal de fotografías.",
+      "items": {
+        "road": {
+          "title": "Transporte terrestre",
+          "body": "Salidas diarias entre centros para paquetes, cajas y pallets."
+        },
+        "port": {
+          "title": "Puerto y contenedores",
+          "body": "Manejo y consolidación de contenedores para carga marítima."
+        },
+        "storage": {
+          "title": "Almacenaje",
+          "body": "Espacio de almacén de corta duración entre tramos de una ruta."
+        }
+      }
+    },
+    "credits": {
+      "label": "05 · Créditos",
+      "title": "Fotografía",
+      "intro": "Todas las fotografías son de dominio público bajo <license>CC0 1.0</license> y provienen de Wikimedia Commons. El crédito no es obligatorio, pero se indica aquí.",
+      "source": "Fuente"
+    },
+    "footer": {
+      "note": "NEXLOG es una empresa ficticia diseñada para este portafolio. Los envíos, centros, horas y tarifas son de muestra.",
+      "back": "Volver al caso en el portafolio"
+    }
+  },
+  "Pulse": {
+    "skip": "Saltar al contenido",
+    "demo": {
+      "label": "Sitio de demostración: PULSE es un festival ficticio creado para este portafolio. Artistas, precios y horarios son inventados y no se vende ni reserva nada.",
+      "back": "Ver el caso en el portafolio"
+    },
+    "nav": {
+      "label": "Principal",
+      "language": "Idioma",
+      "home": "PULSE, inicio",
+      "open": "Menú",
+      "close": "Cerrar",
+      "lineup": "Cartel",
+      "schedule": "Horario",
+      "tickets": "Entradas",
+      "manifesto": "Manifiesto"
+    },
+    "hero": {
+      "kicker": "Festival imaginario",
+      "title": "Tres días. Tres escenarios. <em>Sin filtro.</em>",
+      "lede": "Doce artistas, un plan propio y una entrada para lo que decidas. Arma tu fin de semana y mira si te cuadra.",
+      "ctaSchedule": "Arma tu plan",
+      "ctaTickets": "Elige entradas",
+      "badge": "3 días ✦ 3 escenarios ✦ ficticio ✦ "
+    },
+    "marquee": {
+      "days": "3 días",
+      "stages": "3 escenarios",
+      "fictional": "Festival ficticio",
+      "noFilter": "Sin filtro"
+    },
+    "lineup": {
+      "label": "01 · Cartel",
+      "title": "Doce nombres, a todo volumen",
+      "intro": "Todos inventados. Los nombres más grandes cierran cada noche en el escenario principal.",
+      "meta": "Día {day} · {stage} · {genre}"
+    },
+    "schedule": {
+      "label": "02 · Horario",
+      "title": "Arma tu fin de semana",
+      "intro": "Añade conciertos con el botón de más. Si dos se cruzan, el plan te lo dice.",
+      "dayLabel": "Filtrar por día",
+      "stageLabel": "Filtrar por escenario",
+      "allDays": "Todos los días",
+      "allStages": "Todos los escenarios",
+      "day": "Día {day}",
+      "stages": {
+        "foundry": "La Fundición",
+        "basement": "El Sótano",
+        "rooftop": "La Azotea"
+      },
+      "genres": {
+        "techno": "Techno",
+        "cumbia": "Cumbia",
+        "punk": "Punk",
+        "electronica": "Electrónica",
+        "hiphop": "Hip hop",
+        "folk": "Folk"
+      },
+      "emptyDay": "No hay conciertos en este escenario este día.",
+      "add": "Añadir a {name} a mi plan",
+      "remove": "Quitar a {name} de mi plan",
+      "plan": {
+        "title": "Mi plan ({count})",
+        "empty": "Aún nada. Añade un concierto para empezar.",
+        "when": "Día {day}, {time}",
+        "clashTitle": "{count, plural, one {# cruce} other {# cruces}} en tu plan",
+        "clash": "{first} y {second} se cruzan.",
+        "noClash": "Sin cruces. Puedes ver todo lo que elegiste.",
+        "clear": "Vaciar plan",
+        "note": "Tu plan se queda solo en esta página. No se guarda ni se envía nada."
+      }
+    },
+    "tickets": {
+      "label": "03 · Entradas",
+      "title": "Elige un pase",
+      "intro": "Una selección simulada que suma un resumen y sugiere un pase a partir de tu plan.",
+      "quantity": "Cantidad de {name}",
+      "less": "Una menos de {name}",
+      "more": "Una más de {name}",
+      "rates": "Tarifas de demostración en soles, no una lista de precios real.",
+      "tiers": {
+        "day": {
+          "name": "Pase diario",
+          "note": "Un día a elegir, todos los escenarios."
+        },
+        "weekend": {
+          "name": "Pase de tres días",
+          "note": "Los tres días, todos los escenarios."
+        },
+        "front": {
+          "name": "Zona frontal, tres días",
+          "note": "Lo más cerca del escenario principal."
+        },
+        "shuttle": {
+          "name": "Extra de transporte",
+          "note": "Por persona, todo el fin de semana."
+        }
+      },
+      "summary": {
+        "title": "Resumen",
+        "empty": "Aún no has elegido nada.",
+        "total": "Total",
+        "shuttleNote": "Tienes más extras de transporte que pases.",
+        "stamp": "Demo: sin compra",
+        "note": "No se reserva, retiene ni cobra nada. Esto solo suma un total de muestra."
+      },
+      "suggest": {
+        "label": "Lo que dice tu plan",
+        "none": "Añade conciertos a tu plan y aquí se sugerirá un pase.",
+        "single": "Tu plan cabe en un día, así que un pase diario lo cubre.",
+        "passes": "Tu plan abarca {days} días. {days} pases diarios cuestan {passes}, que es la mejor opción.",
+        "weekend": "Tu plan abarca {days} días. {days} pases diarios cuestan {passes} y el pase de tres días cuesta {weekend}. Ahorras {saving}."
+      }
+    },
+    "manifesto": {
+      "label": "04 · Manifiesto",
+      "title": "Tres reglas",
+      "items": {
+        "loud": {
+          "title": "Ruidoso",
+          "body": "Tipografía enorme, bordes duros y un color que no pide perdón. La página debe sonar como el festival."
+        },
+        "close": {
+          "title": "Cerca",
+          "body": "Tres escenarios pequeños en lugar de uno lejano. Cada concierto queda a pocos pasos del siguiente."
+        },
+        "raw": {
+          "title": "Crudo",
+          "body": "Sin brillo y sin filtros. Lo que ves es el plan, el precio y el hecho honesto de que todo es de mentira."
+        }
+      }
+    },
+    "footer": {
+      "note": "PULSE es un festival ficticio diseñado para este portafolio. Artistas, horario y precios son inventados.",
       "back": "Volver al caso en el portafolio"
     }
   }

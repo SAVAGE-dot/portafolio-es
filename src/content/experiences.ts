@@ -29,6 +29,8 @@ export const industries = [
   "security",
   "photography",
   "ai",
+  "logistics",
+  "events",
 ] as const;
 export type Industry = (typeof industries)[number];
 
@@ -44,6 +46,7 @@ export const visualStyles = [
   "retro",
   "creative",
   "immersive",
+  "industrial",
 ] as const;
 export type VisualStyle = (typeof visualStyles)[number];
 
@@ -66,7 +69,9 @@ export type ExperienceSlug =
   | "elevate"
   | "ark"
   | "monograph"
-  | "aether";
+  | "aether"
+  | "nexlog"
+  | "pulse";
 
 type Swatch = {
   id: string;
@@ -339,6 +344,57 @@ export const experiences = [
     ],
     themeColor: "#07060F",
   },
+  {
+    slug: "nexlog",
+    brand: "NEXLOG",
+    industry: "logistics",
+    styles: ["industrial"],
+    phase: "5D.5",
+    order: 11,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "SVG",
+      "next/image",
+      "next/font",
+      "CC0 photography",
+    ],
+    fonts: { display: "Big Shoulders Display", text: "IBM Plex Sans" },
+    palette: [
+      { id: "asphalt", hex: "#14181C" },
+      { id: "steelgrey", hex: "#1E252B" },
+      { id: "concretegrey", hex: "#DCD9D1" },
+      { id: "safetyorange", hex: "#FF5A1F" },
+      { id: "signalyellow", hex: "#FFC20E" },
+    ],
+    themeColor: "#14181C",
+  },
+  {
+    slug: "pulse",
+    brand: "PULSE",
+    industry: "events",
+    styles: ["brutalist"],
+    phase: "5D.5",
+    order: 12,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "CSS Modules",
+      "Variable fonts",
+      "React context",
+      "next/font",
+    ],
+    fonts: { display: "Archivo", text: "Space Mono" },
+    palette: [
+      { id: "acid", hex: "#D7FF1F" },
+      { id: "hotpink", hex: "#FF2E93" },
+      { id: "electricblue", hex: "#2B3BFF" },
+      { id: "rawblack", hex: "#0A0A0A" },
+      { id: "rawwhite", hex: "#F4F4EE" },
+    ],
+    themeColor: "#D7FF1F",
+  },
 ] as const satisfies readonly Experience[];
 export type ExperienceEntry = (typeof experiences)[number];
 
@@ -422,8 +478,20 @@ export const experienceRoadmap = [
     styles: ["futuristic", "immersive"],
     phase: "5D.4",
   },
-  { slug: "nexlog", brand: "NEXLOG", phase: "5D.5" },
-  { slug: "pulse", brand: "PULSE", phase: "5D.5" },
+  {
+    slug: "nexlog",
+    brand: "NEXLOG",
+    industry: "logistics",
+    styles: ["industrial"],
+    phase: "5D.5",
+  },
+  {
+    slug: "pulse",
+    brand: "PULSE",
+    industry: "events",
+    styles: ["brutalist"],
+    phase: "5D.5",
+  },
 ] as const satisfies readonly PlannedExperience[];
 
 export function getExperience(slug: string) {

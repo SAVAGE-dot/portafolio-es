@@ -5,8 +5,10 @@ import { AetherHeroArt } from "@/showcases/aether/aether-art";
 import { ArkHeroArt } from "@/showcases/ark/ark-art";
 import { ElevateHeroArt } from "@/showcases/elevate/elevate-art";
 import { MonographHeroArt } from "@/showcases/monograph/monograph-art";
+import { NexlogHeroArt } from "@/showcases/nexlog/nexlog-art";
 import { OrbitHeroArt } from "@/showcases/orbit/orbit-art";
 import { OrigenHeroArt } from "@/showcases/origen/origen-art";
+import { PulseHeroArt } from "@/showcases/pulse/pulse-art";
 import { WanderHeroArt } from "@/showcases/wander/wander-art";
 import { VoltageHeroArt } from "@/showcases/voltage/voltage-art";
 
@@ -17,7 +19,7 @@ type ExperienceThumbnailProps = {
 
 /**
  * Preview of each experience's main composition: SVG art, plus a photo collage
- * for MONOGRAPH. It imports art only, never a showcase stylesheet or font, so
+ * for MONOGRAPH and a photo ground for NEXLOG. It imports art only, never a showcase stylesheet or font, so
  * the gallery stays free of brand code.
  */
 export function ExperienceThumbnail({
@@ -45,6 +47,10 @@ export function ExperienceThumbnail({
       return <MonographHeroArt className={className} />;
     case "aether":
       return <AetherHeroArt className={className} />;
+    case "nexlog":
+      return <NexlogHeroArt className={className} />;
+    case "pulse":
+      return <PulseHeroArt className={className} />;
     default: {
       const unhandled: never = slug;
       return unhandled;

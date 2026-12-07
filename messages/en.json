@@ -592,7 +592,9 @@
       "education": "Education",
       "security": "Cybersecurity",
       "photography": "Photography",
-      "ai": "Artificial intelligence"
+      "ai": "Artificial intelligence",
+      "logistics": "Logistics",
+      "events": "Events"
     },
     "styles": {
       "editorial": "Editorial",
@@ -605,7 +607,8 @@
       "brutalist": "Neo-brutalist",
       "retro": "Retro",
       "creative": "Creative",
-      "immersive": "Immersive"
+      "immersive": "Immersive",
+      "industrial": "Industrial"
     },
     "paletteNames": {
       "paper": "Paper",
@@ -657,7 +660,17 @@
       "aurora": "Aurora violet",
       "plasma": "Plasma pink",
       "icecyan": "Ice cyan",
-      "mist": "Mist"
+      "mist": "Mist",
+      "asphalt": "Asphalt",
+      "steelgrey": "Steel grey",
+      "concretegrey": "Concrete",
+      "safetyorange": "Safety orange",
+      "signalyellow": "Signal yellow",
+      "acid": "Acid",
+      "hotpink": "Hot pink",
+      "electricblue": "Electric blue",
+      "rawblack": "Raw black",
+      "rawwhite": "Raw white"
     },
     "card": {
       "industry": "Industry",
@@ -991,6 +1004,66 @@
           "motion": "With reduced motion there is no continuous loop: morphs are instant and the scene only redraws when you change it. The canvas also stops rendering while it is off screen.",
           "performance": "The WebGL code loads only on this page. Particle count drops on small screens, the pixel ratio is capped and a static render stands in until the canvas is ready or if it fails.",
           "seo": "Own metadata and language alternates, the headline, explanation and studies in the server HTML, and the playground clearly labelled as a simulation."
+        }
+      },
+      "nexlog": {
+        "tagline": "Logistics with a face: routes, tracking and a quote you can play with",
+        "description": "Website for an imaginary freight company with a full-bleed port photograph, a clickable route map, shipment tracking with a timeline and a quote simulator.",
+        "brief": "A design exercise for a fictional logistics and transport company. The challenge: make freight feel tangible and not abstract. A route you choose on the map carries over to the quote, a tracking code tells a shipment's story step by step, and the page says plainly that the data and the rates are samples.",
+        "artDirection": "Modern industrial aesthetic: asphalt black, safety orange and signal yellow, concrete and paper, condensed capitals, mono data and hazard stripes. Photography does the heavy lifting: ports, containers and highways, always full width and never decorative.",
+        "interactions": {
+          "first": {
+            "title": "Route map",
+            "body": "A schematic map of nine hubs. Click two of them and the shortest route is traced, with road and air legs and the hours in transit."
+          },
+          "second": {
+            "title": "Tracking and timeline",
+            "body": "Three sample codes open a waybill with a seven-step vertical timeline that marks what is done, what is current and what is pending."
+          },
+          "third": {
+            "title": "Quote simulator",
+            "body": "Service, parcel size, weight and extras update a receipt in real time. The route you picked on the map is already filled in."
+          },
+          "fourth": {
+            "title": "Photography with credit",
+            "body": "Six CC0 photographs from Wikimedia Commons, each with its author and a link to the source on the page itself."
+          }
+        },
+        "quality": {
+          "accessibility": "Map hubs are real buttons with names, every route also exists as a text list, the timeline is an ordered list with state labels and the form uses native controls.",
+          "motion": "With reduced motion the hazard stripes and the reveals stop. Routes and the timeline update instantly.",
+          "performance": "Photographs go through next/image with explicit sizes. Interactive code loads only on this page and the map is plain SVG.",
+          "seo": "Own metadata and language alternates, the headline, sections and photo credits in the server HTML, and the tracking data clearly labelled as samples."
+        }
+      },
+      "pulse": {
+        "tagline": "A festival that shouts: kinetic type, a poster lineup and a plan you build yourself",
+        "description": "Website for an imaginary music festival with a headline that swells under the pointer, a lineup set as a poster, an interactive schedule with clash detection and a simulated ticket selection.",
+        "brief": "A design exercise for a fictional festival. The challenge: make a brutalist page that is loud without being unusable. The headline is a variable font that reacts to the pointer, the lineup reads like a printed poster, and the schedule lets you build a plan, warns you about overlapping sets and then suggests which ticket fits. Artists, prices and dates are invented and the page says so.",
+        "artDirection": "Raw neo-brutalism: an acid ground, hot pink and electric blue, black ink, hard offset shadows, square corners and rotated blocks. Type is the image: Archivo as a variable font stretched and weighted by motion, and Space Mono for every piece of data.",
+        "interactions": {
+          "first": {
+            "title": "Kinetic typography",
+            "body": "Each letter of the headline is a variable-font glyph whose width and weight swell as the pointer gets close. Without a pointer it breathes on its own."
+          },
+          "second": {
+            "title": "Poster lineup",
+            "body": "Twelve invented artists set at three sizes in a staggered composition, like a printed poster. Hover to highlight a name."
+          },
+          "third": {
+            "title": "Schedule and plan",
+            "body": "Filter by day and stage, add sets to your plan and get a warning when two of them overlap."
+          },
+          "fourth": {
+            "title": "Simulated tickets",
+            "body": "Quantities and a shuttle add-on build a summary, and your plan suggests a day pass or the three-day pass. Nothing is reserved or charged."
+          }
+        },
+        "quality": {
+          "accessibility": "The big headline is hidden from assistive technology because the name is exposed once. Filters use pressed buttons, the plan is a live list and every control has a visible focus ring.",
+          "motion": "With reduced motion the wave, the marquee and the badge stop and type keeps a fixed weight. Reveals are disabled. The pointer effect only runs on a pointer.",
+          "performance": "One variable font file covers every width and weight. Everything is CSS and a handful of small client components, with no images and no extra libraries.",
+          "seo": "Own metadata and language alternates, the full lineup and schedule in the server HTML, and the festival clearly labelled as fictional."
         }
       }
     },
@@ -2696,6 +2769,338 @@
     },
     "footer": {
       "note": "AETHER is a fictional studio created for this portfolio. The playground is a simulation that runs in your browser: no AI model is involved and nothing is sent anywhere.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Nexlog": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: NEXLOG is a fictional company created for this portfolio. Shipments, hours and rates are samples and nothing is sent.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "NEXLOG, home",
+      "open": "Menu",
+      "close": "Close",
+      "track": "Tracking",
+      "network": "Network",
+      "quote": "Quote",
+      "services": "Services",
+      "credits": "Credits"
+    },
+    "hero": {
+      "kicker": "Imaginary freight company",
+      "title": "Freight that <em>never stops moving</em>",
+      "lede": "Nine hubs, road and air, and a tracking number that tells you exactly where your parcel is.",
+      "ctaTrack": "Track a shipment",
+      "ctaQuote": "Get a sample quote",
+      "chips": {
+        "hubs": "9 hubs",
+        "services": "3 services",
+        "sample": "Sample data"
+      }
+    },
+    "photos": {
+      "port": {
+        "title": "Containers in a port",
+        "alt": "Rows of stacked shipping containers in a port under a cloudy sky"
+      },
+      "aerial": {
+        "title": "Container terminal from above",
+        "alt": "Aerial view of a container terminal with stacks of containers beside the water"
+      },
+      "pattern": {
+        "title": "Container pattern",
+        "alt": "Close view of colourful shipping containers stacked in a regular pattern"
+      },
+      "crates": {
+        "title": "Crates",
+        "alt": "Wooden and plastic crates stacked in a storage space"
+      },
+      "cargo": {
+        "title": "Large cargo port",
+        "alt": "A large cargo port with cranes and container ships"
+      },
+      "highway": {
+        "title": "Highway",
+        "alt": "A long straight highway running across open land"
+      }
+    },
+    "track": {
+      "label": "01 · Tracking",
+      "title": "Where is my parcel?",
+      "intro": "Enter a tracking code or open one of the samples. Each shipment has its own route and its own timeline.",
+      "form": {
+        "label": "Tracking code",
+        "placeholder": "NX-48201",
+        "submit": "Track",
+        "hint": "Try one of the sample codes below."
+      },
+      "samples": {
+        "label": "Sample shipments"
+      },
+      "empty": "Enter a code to see the waybill and the timeline.",
+      "notFound": "No sample shipment matches {code}. Use one of the codes above.",
+      "service": {
+        "economy": "Economy",
+        "standard": "Standard",
+        "express": "Express"
+      },
+      "state": {
+        "delivered": "Delivered",
+        "latest": "Latest: {step}"
+      },
+      "progress": "Shipment progress",
+      "steps": {
+        "registered": "Registered",
+        "pickup": "Picked up",
+        "originHub": "At origin hub",
+        "transit": "In transit",
+        "destHub": "At destination hub",
+        "outForDelivery": "Out for delivery",
+        "delivered": "Delivered"
+      },
+      "pending": "Pending",
+      "when": "Day {day}, {time}",
+      "stateLabel": {
+        "done": "Completed",
+        "current": "Current step",
+        "pending": "Pending"
+      },
+      "mapNote": "Sample data: dates and times are invented for the demo."
+    },
+    "network": {
+      "label": "02 · Network",
+      "title": "Pick two hubs, get a route",
+      "intro": "Click a hub on the map or use the selectors. The shortest route is traced with its road and air legs.",
+      "mapLabel": "Schematic map of the NEXLOG network with nine hubs",
+      "hubLabel": "{name}",
+      "road": "Road",
+      "air": "Air",
+      "from": "Origin",
+      "to": "Destination",
+      "pickHint": "Click a hub on the map to set: {target}.",
+      "sameHub": "Origin and destination are the same hub. Pick another one.",
+      "noRoute": "No route between these hubs in the sample network.",
+      "total": "{hours} h in transit, about {days, plural, one {# day} other {# days}}",
+      "hours": "{hours} h",
+      "sample": "Schematic map. Hours are sample values, not real travel times.",
+      "allRoutes": "See every route as a list"
+    },
+    "quote": {
+      "label": "03 · Quote",
+      "title": "A quote you can play with",
+      "intro": "The route comes from the map. Change service, size and weight and watch the receipt update. Rates are samples.",
+      "from": "Origin",
+      "to": "Destination",
+      "service": "Service",
+      "size": "Parcel size",
+      "weight": "Weight: {kg} kg",
+      "fragile": "Fragile handling",
+      "pickup": "Pickup at door",
+      "stamp": "Estimate",
+      "services": {
+        "economy": {
+          "name": "Economy",
+          "note": "Slowest, cheapest"
+        },
+        "standard": {
+          "name": "Standard",
+          "note": "Balanced"
+        },
+        "express": {
+          "name": "Express",
+          "note": "Uses air legs"
+        }
+      },
+      "sizes": {
+        "small": "Small (envelope or box)",
+        "medium": "Medium box",
+        "large": "Large box",
+        "pallet": "Pallet"
+      },
+      "lines": {
+        "base": "Base rate",
+        "weight": "Weight",
+        "air": "Air leg surcharge",
+        "fragile": "Fragile handling",
+        "pickup": "Pickup at door"
+      },
+      "receipt": {
+        "title": "Sample receipt",
+        "total": "Total",
+        "eta": "Estimated transit: {hours} h, about {days, plural, one {# day} other {# days}}",
+        "empty": "Pick two different hubs to see a quote.",
+        "note": "Demo rates in soles. Nothing is sent, reserved or charged."
+      }
+    },
+    "services": {
+      "label": "04 · Services",
+      "title": "Three ways to move things",
+      "intro": "A small catalogue, shown as a horizontal rail of photographs.",
+      "items": {
+        "road": {
+          "title": "Road freight",
+          "body": "Daily departures between hubs for parcels, boxes and pallets."
+        },
+        "port": {
+          "title": "Port and containers",
+          "body": "Container handling and consolidation for sea freight."
+        },
+        "storage": {
+          "title": "Storage",
+          "body": "Short-term warehouse space between legs of a route."
+        }
+      }
+    },
+    "credits": {
+      "label": "05 · Credits",
+      "title": "Photography",
+      "intro": "All photographs are in the public domain under <license>CC0 1.0</license> and come from Wikimedia Commons. Credit is not required but is given here.",
+      "source": "Source"
+    },
+    "footer": {
+      "note": "NEXLOG is a fictional company designed for this portfolio. Shipments, hubs, hours and rates are samples.",
+      "back": "Back to the case in the portfolio"
+    }
+  },
+  "Pulse": {
+    "skip": "Skip to content",
+    "demo": {
+      "label": "Demo site: PULSE is a fictional festival created for this portfolio. Artists, prices and times are invented and nothing is sold or reserved.",
+      "back": "View the case in the portfolio"
+    },
+    "nav": {
+      "label": "Main",
+      "language": "Language",
+      "home": "PULSE, home",
+      "open": "Menu",
+      "close": "Close",
+      "lineup": "Lineup",
+      "schedule": "Schedule",
+      "tickets": "Tickets",
+      "manifesto": "Manifesto"
+    },
+    "hero": {
+      "kicker": "Imaginary festival",
+      "title": "Three days. Three stages. <em>No filter.</em>",
+      "lede": "Twelve artists, one plan of your own and a ticket for whatever you decide. Build your weekend and see if it fits.",
+      "ctaSchedule": "Build your plan",
+      "ctaTickets": "Pick tickets",
+      "badge": "3 days ✦ 3 stages ✦ fictional ✦ "
+    },
+    "marquee": {
+      "days": "3 days",
+      "stages": "3 stages",
+      "fictional": "Fictional festival",
+      "noFilter": "No filter"
+    },
+    "lineup": {
+      "label": "01 · Lineup",
+      "title": "Twelve names, loud",
+      "intro": "All invented. The biggest names close each night on the main stage.",
+      "meta": "Day {day} · {stage} · {genre}"
+    },
+    "schedule": {
+      "label": "02 · Schedule",
+      "title": "Build your weekend",
+      "intro": "Add sets with the plus button. If two overlap, the plan tells you.",
+      "dayLabel": "Filter by day",
+      "stageLabel": "Filter by stage",
+      "allDays": "All days",
+      "allStages": "All stages",
+      "day": "Day {day}",
+      "stages": {
+        "foundry": "The Foundry",
+        "basement": "The Basement",
+        "rooftop": "The Rooftop"
+      },
+      "genres": {
+        "techno": "Techno",
+        "cumbia": "Cumbia",
+        "punk": "Punk",
+        "electronica": "Electronica",
+        "hiphop": "Hip hop",
+        "folk": "Folk"
+      },
+      "emptyDay": "No sets on this stage this day.",
+      "add": "Add {name} to my plan",
+      "remove": "Remove {name} from my plan",
+      "plan": {
+        "title": "My plan ({count})",
+        "empty": "Nothing yet. Add a set to start.",
+        "when": "Day {day}, {time}",
+        "clashTitle": "{count, plural, one {# clash} other {# clashes}} in your plan",
+        "clash": "{first} and {second} overlap.",
+        "noClash": "No overlaps. You can see everything you picked.",
+        "clear": "Clear plan",
+        "note": "Your plan stays on this page only. Nothing is saved or sent."
+      }
+    },
+    "tickets": {
+      "label": "03 · Tickets",
+      "title": "Pick a pass",
+      "intro": "A simulated selection that adds up a summary and suggests a pass from your plan.",
+      "quantity": "Quantity of {name}",
+      "less": "One less {name}",
+      "more": "One more {name}",
+      "rates": "Demo rates in soles, not a real price list.",
+      "tiers": {
+        "day": {
+          "name": "Day pass",
+          "note": "Any one day, all stages."
+        },
+        "weekend": {
+          "name": "Three-day pass",
+          "note": "All three days, all stages."
+        },
+        "front": {
+          "name": "Front zone, three days",
+          "note": "Closest to the main stage."
+        },
+        "shuttle": {
+          "name": "Shuttle add-on",
+          "note": "Per person, for the whole weekend."
+        }
+      },
+      "summary": {
+        "title": "Summary",
+        "empty": "Nothing selected yet.",
+        "total": "Total",
+        "shuttleNote": "You have more shuttle add-ons than passes.",
+        "stamp": "Demo: no purchase",
+        "note": "Nothing is reserved, held or charged. This only adds up a sample total."
+      },
+      "suggest": {
+        "label": "What your plan says",
+        "none": "Add sets to your plan and a pass will be suggested here.",
+        "single": "Your plan fits in one day, so a day pass covers it.",
+        "passes": "Your plan spans {days} days. {days} day passes cost {passes}, which is the better deal.",
+        "weekend": "Your plan spans {days} days. {days} day passes cost {passes}, the three-day pass costs {weekend}. You save {saving}."
+      }
+    },
+    "manifesto": {
+      "label": "04 · Manifesto",
+      "title": "Three rules",
+      "items": {
+        "loud": {
+          "title": "Loud",
+          "body": "Big type, hard edges and colour that does not apologise. The page should sound like the festival."
+        },
+        "close": {
+          "title": "Close",
+          "body": "Three small stages instead of one distant one. Every set is a few steps from the next."
+        },
+        "raw": {
+          "title": "Raw",
+          "body": "No gloss and no filters. What you see is the plan, the price and the honest fact that it is all pretend."
+        }
+      }
+    },
+    "footer": {
+      "note": "PULSE is a fictional festival designed for this portfolio. Artists, schedule and prices are invented.",
       "back": "Back to the case in the portfolio"
     }
   }

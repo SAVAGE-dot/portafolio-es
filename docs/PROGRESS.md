@@ -1,6 +1,16 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.4 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C, 5D.5 y 5D.6 siguen pendientes.
+Actualizado al cerrar la Fase 5D.5 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C y 5D.6 siguen pendientes.
+
+## Fase 5D.5 - NEXLOG y PULSE
+
+- **NEXLOG** (logística industrial moderna): hero con fotografía de puerto a todo el ancho, seguimiento con guía y línea de tiempo vertical de siete pasos (tres códigos de muestra), mapa SVG esquemático de nueve centros con ruta más corta (Dijkstra, tramos terrestres y aéreos) y simulador de cotización con recibo. Una sola fuente de estado enlaza mapa y cotización. Seis fotografías CC0 de Wikimedia Commons en `public/showcase/nexlog/`, licencia verificada vía API y créditos con enlace a la fuente en la propia página. Horas, tarifas y envíos son de muestra y se declaran así.
+- **PULSE** (festival neobrutalista): titular cinético con fuente variable Archivo (ancho y peso reaccionan al puntero, onda en reposo), marquesina inclinada, cartel de doce artistas inventados en tres tamaños, horario filtrable por día y escenario con plan personal y detección de cruces, y selección simulada de entradas con resumen y sugerencia según el plan. No se vende, reserva ni cobra nada y la página lo dice.
+- Registro: industrias `logistics`/`events` y estilo `industrial` añadidos; galería, caso, metadatos y miniaturas actualizados. `tests/experiences.spec.ts` ajustado a doce experiencias (no ejecutado).
+- Sin dependencias nuevas.
+- Resultados: `pnpm typecheck` correcto; `pnpm build` correcto, 81 páginas estáticas (aviso de Next sobre valores de ajuste de fuente de respaldo para Big Shoulders, sin efecto).
+- No ejecutado por la regla de fase: lint, E2E, capturas, navegador, Lighthouse. El comportamiento visual, de accesibilidad y de rendimiento de ambas marcas queda sin verificar hasta 5D.6.
+- No hubo push ni despliegue.
 
 ## Fase 5D.4 - ARK, MONOGRAPH y AETHER
 

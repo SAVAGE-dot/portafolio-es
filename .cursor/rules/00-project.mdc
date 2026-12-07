@@ -8,7 +8,7 @@ alwaysApply: true
 - The product is an immersive portfolio for Ernesto Silva, Full Stack Software Engineer, Lima, Peru.
 - Reply to the user in Spanish. Write code identifiers, file names, and technical terms in English.
 - Do not use Tech Lead as the public title. Use it only inside verified experience.
-- Implement only the phase the user explicitly authorizes. Phase 5A delivered the WebGL Engineering Core. Phase 5B delivers the homepage scroll scene and the expanded verified content. Route transitions belong to Phase 5C. Phase 5D.1 delivered the Digital Experiences infrastructure and AUREN; Phase 5D.2 delivered NŌRA, VOLTAGE, and ORBIT; Phase 5D.3 delivered ORIGEN, WANDER, and ELEVATE; Phase 5D.4 delivered ARK, MONOGRAPH, and AETHER. Remaining scope: 5D.5 NEXLOG, PULSE; 5D.6 full audit. The contact form and production deployment stay later.
+- Implement only the phase the user explicitly authorizes. Phase 5A delivered the WebGL Engineering Core. Phase 5B delivers the homepage scroll scene and the expanded verified content. Route transitions belong to Phase 5C. Phase 5D.1 delivered the Digital Experiences infrastructure and AUREN; Phase 5D.2 delivered NŌRA, VOLTAGE, and ORBIT; Phase 5D.3 delivered ORIGEN, WANDER, and ELEVATE; Phase 5D.4 delivered ARK, MONOGRAPH, and AETHER. Phase 5D.5 delivered NEXLOG and PULSE. Remaining scope: 5D.6 full audit. The contact form and production deployment stay later.
 - Do not render editorial instructions or internal development notes in the public interface.
 - Do not invent employers, metrics, certifications, testimonials, project results, screenshots, or social URLs.
 - Do not render private phone numbers, private email addresses, the original CV, or confidential business data.

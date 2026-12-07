@@ -18,9 +18,9 @@ const builtBrands = [
   { slug: "ark", brand: "ARK" },
   { slug: "monograph", brand: "MONOGRAPH" },
   { slug: "aether", brand: "AETHER" },
+  { slug: "nexlog", brand: "NEXLOG" },
+  { slug: "pulse", brand: "PULSE" },
 ] as const;
-
-const plannedBrands = [/NEXLOG/, /\bPULSE\b/];
 
 function keys(value: object, prefix = ""): string[] {
   return Object.entries(value).flatMap(([key, child]) =>
@@ -42,6 +42,8 @@ test("Experiences and every showcase namespace have the same keys in both langua
   expect(keys(es.Ark).sort()).toEqual(keys(en.Ark).sort());
   expect(keys(es.Monograph).sort()).toEqual(keys(en.Monograph).sort());
   expect(keys(es.Aether).sort()).toEqual(keys(en.Aether).sort());
+  expect(keys(es.Nexlog).sort()).toEqual(keys(en.Nexlog).sort());
+  expect(keys(es.Pulse).sort()).toEqual(keys(en.Pulse).sort());
 });
 
 test("gallery lists only the built experiences, with working links, in both languages", async ({
@@ -84,11 +86,6 @@ test("gallery lists only the built experiences, with working links, in both lang
       ).toHaveAttribute("href", `/${locale}/showcase/${slug}`);
     }
 
-    const body = await page.locator("main").innerText();
-    for (const brand of plannedBrands) {
-      expect(body).not.toMatch(brand);
-    }
-
     for (const link of await page.locator("main a[href^='/']").all()) {
       const href = await link.getAttribute("href");
       if (href) {
@@ -124,8 +121,8 @@ test("gallery filters by industry and visual style", async ({ page }) => {
   const styles = page.getByRole("group", {
     name: es.Experiences.filters.styleLabel,
   });
-  await expect(industries.getByRole("button")).toHaveCount(11);
-  await expect(styles.getByRole("button")).toHaveCount(9);
+  await expect(industries.getByRole("button")).toHaveCount(13);
+  await expect(styles.getByRole("button")).toHaveCount(11);
 
   const all = industries.getByRole("button", {
     name: es.Experiences.filters.allIndustries,

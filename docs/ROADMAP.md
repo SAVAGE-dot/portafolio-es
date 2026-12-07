@@ -53,7 +53,7 @@ Las cuatro categorías del portafolio son soluciones empresariales, productos in
 - **5D.2 — Primeras marcas.** Entregada localmente, sin publicar. NŌRA (cosmética, minimalista), VOLTAGE (automotriz, futurista cinematográfico) y ORBIT (SaaS, Bento moderno).
 - **5D.3 — Segunda tanda.** Entregada localmente, sin publicar. ORIGEN (cafetería retro/vintage, carta interactiva y personalización de bebidas), WANDER (turismo cinematográfico, destinos inmersivos y planificador de viajes) y ELEVATE (educación online, moderno creativo, catálogo de cursos y progreso interactivo).
 - **5D.4 — Tercera tanda.** Entregada localmente, sin publicar. ARK (ciberseguridad futurista, mapa de amenazas, terminal y dashboard simulado), MONOGRAPH (fotografía editorial con fotos CC0 acreditadas y galería inmersiva) y AETHER (IA con partículas WebGL, shaders y playground simulado).
-- **5D.5 — Cuarta tanda.** Pendiente de autorización. NEXLOG y PULSE.
+- **5D.5 — Cuarta tanda.** Entregada localmente, sin publicar. NEXLOG (logística industrial moderna con fotos CC0 acreditadas, mapa de rutas, seguimiento con línea de tiempo y simulador de cotización) y PULSE (festival neobrutalista con tipografía cinética, cartel de artistas, programación con plan y selección simulada de entradas).
 - **5D.6 — Auditoría integral.** Pendiente de autorización. Capturas, revisión visual en navegador, E2E, accesibilidad, rendimiento y Lighthouse de todas las experiencias.
 
 Durante las fases de implementación (5D.3 a 5D.5) no se toman capturas, no se abren navegadores para revisión visual, no se ejecutan E2E, auditorías ni Lighthouse; solo `typecheck` y `build`. Las revisiones completas quedan reservadas para 5D.6.
