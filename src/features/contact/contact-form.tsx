@@ -8,7 +8,7 @@ import {
   contactTopics,
   initialContactState,
   type ContactField,
-} from "@/lib/contact/schema";
+} from "@/lib/contact/limits";
 import { submitContact } from "./actions";
 
 const fieldClass =

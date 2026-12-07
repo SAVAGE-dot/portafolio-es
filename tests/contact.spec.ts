@@ -92,6 +92,14 @@ test.describe("contact: server rules", () => {
     expect(mail.text).toContain(valid.message);
   });
 
+  test("the limiter never keeps more than its hard cap of keys", () => {
+    const limiter = new RateLimiter(() => 0);
+    for (let i = 0; i < 6000; i++) limiter.take(`k${i}`, 1, 1000);
+    const size = (limiter as unknown as { hits: Map<string, number[]> }).hits
+      .size;
+    expect(size).toBeLessThanOrEqual(5000);
+  });
+
   test("the limiter blocks the excess and recovers after the window", () => {
     let clock = 0;
     const limiter = new RateLimiter(() => clock);

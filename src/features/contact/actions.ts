@@ -3,11 +3,8 @@
 import { headers } from "next/headers";
 import { getContactConfig } from "@/lib/contact/config";
 import { contactLimiter, contactRates } from "@/lib/contact/rate-limit";
-import {
-  contactLimits,
-  validateContact,
-  type ContactState,
-} from "@/lib/contact/schema";
+import { contactLimits, type ContactState } from "@/lib/contact/limits";
+import { validateContact } from "@/lib/contact/schema";
 import { sendContactMail } from "@/lib/contact/send";
 
 function text(data: FormData, key: string) {
@@ -15,11 +12,17 @@ function text(data: FormData, key: string) {
   return typeof value === "string" ? value : "";
 }
 
-/** Behind Nginx the first `x-forwarded-for` hop is the visitor. */
+/**
+ * Behind Nginx the visitor is `x-real-ip` (set from `$remote_addr`, so the
+ * client cannot forge it). Without it, the LAST `x-forwarded-for` hop is the
+ * one the proxy appended; earlier hops are client-supplied and ignored, so
+ * rotating a forged header cannot dodge the per-visitor limits.
+ */
 async function visitorKey() {
   const list = await headers();
-  const forwarded = list.get("x-forwarded-for")?.split(",")[0]?.trim();
-  return forwarded || list.get("x-real-ip") || "unknown";
+  const hops = list.get("x-forwarded-for")?.split(",") ?? [];
+  const address = list.get("x-real-ip")?.trim() || hops.at(-1)?.trim();
+  return address ? address.slice(0, 64) : "unknown";
 }
 
 /**

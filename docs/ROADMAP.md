@@ -78,6 +78,8 @@ Formulario con validación en servidor, límite de tasa, protección contra spam
 
 SEO, accesibilidad, pruebas, rendimiento y ajuste responsive. Los objetivos de Lighthouse y Core Web Vitals se miden entonces; no se declaran antes.
 
+**Entregada en local (sin push):** validación final con E2E 277/277, pnpm check correcto, correcciones del formulario (IP del visitante tras proxy, tope del limitador, cabeceras de seguridad, Zod fuera del navegador) y comprobación del envío detrás de un proxy tipo Nginx en 127.0.0.1:3020. Abierto: TBT del inicio en CPU limitada, CSP y NEXT_PUBLIC_SITE_URL (SEO 83 sin dominio); Nginx, Docker y correo reales pasan a la Fase 8.
+
 ## Fase 8 — Publicación
 
 VPS como destino principal: Docker Compose, Next.js `standalone`, Nginx, Let's Encrypt y un subdominio todavía por confirmar. GitHub Actions para el despliegue. Vercel solo como alternativa opcional. Requiere aprobación explícita y no se configura en fases anteriores.

@@ -42,6 +42,13 @@ export class RateLimiter {
         this.hits.delete(key);
       }
     }
+    // Hard cap: even a flood of distinct keys cannot grow memory without bound.
+    for (const key of this.hits.keys()) {
+      if (this.hits.size <= 5000) {
+        break;
+      }
+      this.hits.delete(key);
+    }
   }
 }
 

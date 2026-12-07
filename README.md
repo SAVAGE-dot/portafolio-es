@@ -62,6 +62,21 @@ Variables de entorno, solo de servidor y leídas en cada petición (nunca con pr
 
 Sin las tres, el formulario responde «no disponible» y no envía nada. El límite de tasa vive en la memoria del proceso: sirve para un solo contenedor (el destino previsto); varias instancias necesitarían un almacén compartido. Tras Nginx, `x-forwarded-for` debe llevar la IP real del visitante. El canal público (correo visible) sigue sin aprobarse y no se muestra.
 
+Detrás de Nginx (la app escucha solo en `127.0.0.1:3020`, nunca expuesta a la red), el `location` debe llevar estas cabeceras. `X-Real-IP` es la IP que usa el límite de tasa y no puede falsificarla el cliente; `Host` y `X-Forwarded-Host` deben coincidir con el `Origin` del navegador, o Next rechaza el envío.
+
+```nginx
+location / {
+    proxy_pass http://127.0.0.1:3020;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Host $host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+```
+
+La app añade `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy` y `Permissions-Policy`, y oculta `X-Powered-By`. No hay CSP todavía: los scripts en línea de Next la harían depender de nonces y se decide en la Fase 8.
+
 ## Publicación prevista
 
 La producción prevista es una VPS propia, con Docker Compose, el output `standalone` de Next.js, Nginx y Let's Encrypt. El subdominio aún no está confirmado. Vercel es una alternativa opcional. Esta fase no añade archivos de infraestructura ni un dominio.

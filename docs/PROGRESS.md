@@ -1,6 +1,19 @@
 # Progreso
 
-Actualizado al entregar la Fase 6 (formulario de contacto). Las Fases 5C y 5D siguen cerradas. Quedan pendientes las Fases 7 y 8, la configuración de correo en el servidor, el dominio y el despliegue.
+Actualizado al entregar la Fase 7 (calidad final). Las Fases 5C, 5D y 6 siguen cerradas. Queda pendiente la Fase 8: configuración de correo en el servidor, dominio y despliegue.
+
+## Fase 7 - Calidad
+
+- **Alcance:** validación final apoyada en las auditorías de 5D.6; sin capturas masivas ni repetir revisiones visuales. Solo se corrigió lo que falló.
+- **Correcciones reales (formulario):**
+  - El visitante del límite de tasa tomaba el primer salto de `x-forwarded-for`, que el cliente puede falsificar. Ahora se usa `x-real-ip` y, si falta, el último salto (el que añade el proxy). Con 4 envíos y primer salto distinto cada vez, el 4.º devuelve `rateLimited`.
+  - El mapa del limitador tiene un tope duro de 5000 claves y la clave se recorta a 64 caracteres.
+  - Cabeceras de seguridad en la app (`nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`) y sin `X-Powered-By`.
+  - Rendimiento: `contact-form` importaba Zod en el navegador (108 KB sin comprimir). Las constantes y tipos pasaron a `src/lib/contact/limits.ts`; `/es/contact` pasó de perf 87-93 a 97 y de 399 a 370 KB.
+- **Detrás de Nginx (simulado, puerto 3020 en loopback):** un proxy Node con las cabeceras recomendadas (README) delante de `next start -H 127.0.0.1 -p 3020`. El envío funciona con `Host`/`Origin` coincidentes; un `Origin` ajeno entrega 0 correos; el puerto 3020 no es alcanzable por la IP de la red local; las cabeceras de seguridad llegan al cliente. No hay Nginx ni Docker Compose en esta máquina, así que el `location` real queda para la Fase 8.
+- **Comprobaciones:** `pnpm check` (lint 0 errores y 4 avisos previos, typecheck, formato y build) correcto; E2E completo 277/277 (incluye 14 de contacto); Lighthouse móvil: `/es/contact` perf 97, a11y 100, bp 100, LCP 1,07 s, CLS 0,003; `/es/contact` en EN 93 antes del recorte de Zod. Inicio `/es`: a11y 100, bp 100, LCP 1,2 s, CLS 0,003, TBT 1,4-2,8 s entre dos ejecuciones iguales (antes 1,1 s; la escena WebGL es sensible a la carga de la máquina, sin cambios de inicio en esta fase).
+- **SEO 83:** sigue por `canonical` y `hreflang` absolutos, que dependen de `NEXT_PUBLIC_SITE_URL`; se completa al fijar el dominio (Fase 8).
+- **Pendiente real:** TBT del inicio con CPU limitada (la medición de lab no es un dato de campo), CSP, Nginx/Docker reales, correo real con Resend y dominio.
 
 ## Fase 6 - Contacto
 

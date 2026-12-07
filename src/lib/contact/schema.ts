@@ -1,32 +1,10 @@
 import { z } from "zod";
-
-export const contactTopics = [
-  "opportunity",
-  "project",
-  "collaboration",
-  "other",
-] as const;
-export type ContactTopic = (typeof contactTopics)[number];
-
-export const contactLimits = {
-  nameMin: 2,
-  nameMax: 80,
-  emailMax: 254,
-  messageMin: 20,
-  messageMax: 2000,
-  maxLinks: 2,
-  /** A human cannot read, type 20 characters and send in under this. */
-  minFillMs: 1500,
-} as const;
-
-/**
- * Error codes, not sentences: the server never decides the language, the form
- * maps each code to a translated message.
- */
-export type ContactErrorCode =
-  "required" | "tooShort" | "tooLong" | "invalid" | "tooManyLinks";
-
-export type ContactField = "name" | "email" | "topic" | "message";
+import {
+  contactLimits,
+  contactTopics,
+  type ContactErrorCode,
+  type ContactField,
+} from "./limits";
 
 const linkPattern = /(?:https?:\/\/|www\.)/gi;
 // Control characters have no place in a name and enable header tricks.
@@ -61,24 +39,6 @@ export const contactSchema = z.object({
 });
 
 export type ContactInput = z.infer<typeof contactSchema>;
-
-export type ContactStatus =
-  | "idle"
-  | "success"
-  | "invalid"
-  | "unavailable"
-  | "rateLimited"
-  | "tooFast"
-  | "failed";
-
-export type ContactState = {
-  status: ContactStatus;
-  fieldErrors?: Partial<Record<ContactField, ContactErrorCode>>;
-  /** Echoed back so a failed attempt keeps what the person typed. */
-  values?: { name: string; email: string; topic: string; message: string };
-};
-
-export const initialContactState: ContactState = { status: "idle" };
 
 /** Validates raw form values and returns the first error code per field. */
 export function validateContact(raw: Record<keyof ContactInput, unknown>) {
