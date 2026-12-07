@@ -1,6 +1,17 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.5 (solo `typecheck` y `build`). La Fase 5 no está completa: 5C y 5D.6 siguen pendientes.
+Actualizado al cerrar la Fase 5D.6A (`typecheck`, `build` y revisión visual puntual en navegador). La Fase 5 no está completa: 5C, 5D.6B, 5D.6C y 5D.6D siguen pendientes.
+
+## Fase 5D.6A - Revisión y mejoras visuales
+
+- **Avisos de demostración:** las doce franjas pasaron a una sola línea fina, "Proyecto conceptual · …" (y "Concept project · …"), que conserva la verdad específica de cada marca (sin tienda, sin reservas, sin pagos, ficticia).
+- **VOLTAGE:** el configurador usa un modelo 3D real (CarConcept, Khronos glTF Sample Assets, CC BY 4.0, 11,8 MB optimizados a 1,76 MB con meshopt y WebP) con `three` y R3F. Se carga solo al acercarse a la sección, respeta movimiento reducido, se puede girar arrastrando, cambia pintura, acabado de llanta y luces, y conserva el SVG como base y alternativa si no hay WebGL. Crédito y licencia visibles. Las pistas de llantas pasaron a describir el acabado de llanta.
+- **WANDER:** las escenas SVG se sustituyeron por cuatro fotografías CC0 (Wikimedia Commons) con gradación por hora del día (filtro y velo CSS), paralaje por puntero y créditos con enlace en la página.
+- **AUREN, NŌRA y ORIGEN:** una banda de fotografías de referencia CC0 por marca (disposición asimétrica, arcos y instantáneas), declaradas como referencias y no como obras ni productos de la marca ficticia, con crédito y enlace.
+- **NEXLOG:** advertencia de Big Shoulders resuelta (`adjustFontFallback: false` con fallback explícito); el build ya no la emite. Fotos recomprimidas y dimensiones corregidas. El seguimiento arranca con un envío de muestra visible.
+- **Copy:** `Experiences.items.*` de las marcas con fotografía se actualizó (ya no afirma que todo sea SVG).
+- **Ejecutado:** `pnpm typecheck`, `pnpm build`, ESLint sobre las carpetas tocadas (sin errores) y capturas puntuales de WANDER, VOLTAGE, AUREN, NŌRA y ORIGEN.
+- **Pendiente para 5D.6B:** `pnpm lint` global informa dos errores `react-hooks/immutability` en `src/showcases/aether/aether-canvas.tsx` (preexistentes de 5D.4, no se tocó AETHER para preservar su WebGL). ARK, MONOGRAPH, ELEVATE, ORBIT, AETHER y el portafolio principal no se revisaron visualmente en esta fase.
 
 ## Fase 5D.5 - NEXLOG y PULSE
 

@@ -1,20 +1,55 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useEffect,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import { VoltageCar } from "./voltage-art";
 import {
   getFinish,
   voltageFinishes,
+  voltageModelCredit,
   voltageWheels,
   type VoltageFinish,
   type VoltageWheel,
 } from "./voltage-content";
 import styles from "./voltage.module.css";
 
+/** The 3D model is a separate chunk, fetched only when the stage is near. */
+const VoltageCar3D = lazy(() => import("./voltage-car-3d"));
+
+const reducedQuery = "(prefers-reduced-motion: reduce)";
+
+function subscribeReduced(onChange: () => void) {
+  const query = window.matchMedia(reducedQuery);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
+
+function canUseWebGL() {
+  const connection = (
+    navigator as Navigator & { connection?: { saveData?: boolean } }
+  ).connection;
+  if (connection?.saveData) {
+    return false;
+  }
+  try {
+    return Boolean(document.createElement("canvas").getContext("webgl2"));
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Finish, wheel and lights for the V-One concept. The range shown is an
- * illustrative number for the fictional car, not a measurement.
+ * illustrative number for the fictional car, not a measurement. The SVG car is
+ * the base; a glTF model takes over when WebGL is available and the stage
+ * is close to the viewport.
  */
 export function VoltageConfigurator() {
   const t = useTranslations("Voltage.configure");
@@ -24,15 +59,70 @@ export function VoltageConfigurator() {
   const range = voltageWheels.find((entry) => entry.id === wheel)?.range ?? 0;
   const current = getFinish(finish);
 
+  const stageRef = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(false);
+  const [visible, setVisible] = useState(false);
+  const [ready, setReady] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const still = useSyncExternalStore(
+    subscribeReduced,
+    () => window.matchMedia(reducedQuery).matches,
+    () => false,
+  );
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage || !canUseWebGL()) {
+      return;
+    }
+    const nearObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setNear(true);
+          nearObserver.disconnect();
+        }
+      },
+      { rootMargin: "500px 0px" },
+    );
+    const viewObserver = new IntersectionObserver(([entry]) =>
+      setVisible(Boolean(entry?.isIntersecting)),
+    );
+    nearObserver.observe(stage);
+    viewObserver.observe(stage);
+    return () => {
+      nearObserver.disconnect();
+      viewObserver.disconnect();
+    };
+  }, []);
+
+  const show3D = ready && !failed;
+
   return (
     <div className={styles.configurator} data-configurator>
       <div
+        ref={stageRef}
         className={styles.stage}
         data-finish={finish}
         data-wheel={wheel}
         data-lights={lights ? "on" : "off"}
+        data-3d={show3D ? "on" : "off"}
       >
         <VoltageCar wheel={wheel} className={styles.stageCar} />
+        {near && !failed ? (
+          <div className={styles.stage3d} aria-hidden="true">
+            <Suspense fallback={null}>
+              <VoltageCar3D
+                paint={current.hex}
+                wheel={wheel}
+                lights={lights}
+                still={still}
+                visible={visible}
+                onReady={() => setReady(true)}
+                onFailure={() => setFailed(true)}
+              />
+            </Suspense>
+          </div>
+        ) : null}
         <p className={styles.stageTag} aria-hidden="true">
           V-ONE · {t(`finishes.${finish}`)}
         </p>
@@ -113,6 +203,28 @@ export function VoltageConfigurator() {
           </div>
         </dl>
         <p className={styles.note}>{t("note")}</p>
+        <p className={styles.note}>
+          {t.rich("credit", {
+            license: (chunks) => (
+              <a
+                href={voltageModelCredit.license}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {chunks}
+              </a>
+            ),
+            source: (chunks) => (
+              <a
+                href={voltageModelCredit.source}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {chunks}
+              </a>
+            ),
+          })}
+        </p>
       </div>
     </div>
   );

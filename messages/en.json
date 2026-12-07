@@ -710,7 +710,7 @@
         "tagline": "Editorial website for an architecture studio",
         "description": "AUREN: an editorial contemporary architecture website with a project explorer, an interactive light atelier, and a responsive layout, in Spanish and English.",
         "brief": "An imaginary architecture studio needs a site that reads like a publication: few words, plenty of air, and pieces that explain how light and material change a building.",
-        "artDirection": "Contemporary editorial: warm paper, near-black ink, travertine, and a single terracotta accent. Serif headlines set against a sober geometric text face, with facades drawn as vector compositions.",
+        "artDirection": "Contemporary editorial: warm paper, near-black ink, travertine and a single terracotta accent. Serif headlines against a sober geometric text, facade compositions drawn in vector and a band of warmly treated reference photographs.",
         "interactions": {
           "first": {
             "title": "Project explorer",
@@ -732,7 +732,7 @@
         "quality": {
           "accessibility": "Semantic HTML, visible focus, 44 pixel touch targets, and a label on every field. The main color pairs exceed 4.5:1.",
           "motion": "Progressive section reveal and a subtle drift of the main composition. With reduced motion everything is off and the content never depends on animation.",
-          "performance": "No animation library and no bitmap images: all artwork is SVG. The fonts and the stylesheet load only on this route.",
+          "performance": "No animation libraries. The original art is SVG and the three reference photographs are served optimized with next/image. Fonts and the stylesheet load only on this route.",
           "seo": "Its own metadata and language alternates, full content in Spanish and English, and a continuous heading structure."
         }
       },
@@ -740,7 +740,7 @@
         "tagline": "Minimalist skincare, told calmly",
         "description": "Minimalist cosmetics site with a ritual finder, a filterable shelf, explorable ingredients and a demo tray.",
         "brief": "A design exercise for an imaginary cosmetics brand. The challenge: convey calm and clarity with very few elements, without relying on claims or a simulated shop, and with interactions that help people decide instead of overwhelming them.",
-        "artDirection": "Porcelain, blush and sage with a single light geometric typeface and an italic serif accent. Centered header, arch shapes, plenty of air and slow movement. AUREN's editorial grid is deliberately avoided.",
+        "artDirection": "Porcelain, blush and sage with a single light geometric typeface and an italic serif accent. Centered header, arch shapes, reference botanical photographs in arched frames, lots of air and slow motion. It deliberately avoids the editorial grid of AUREN.",
         "interactions": {
           "first": {
             "title": "Ritual finder",
@@ -762,13 +762,13 @@
         "quality": {
           "accessibility": "Labelled option groups, visible focus, 44-pixel touch targets, keyboard tabs and focus that follows each question.",
           "motion": "Text that fills in as you scroll and a composition with a gentle drift, both only when the browser supports it and motion is not reduced.",
-          "performance": "All artwork is SVG and there are no animation libraries. Each tool keeps its state in the browser and fonts only load on this route.",
+          "performance": "The original art is SVG, the three botanical photographs are served optimized with next/image and there are no animation libraries. Each tool keeps its state in the browser and the fonts load only on this route.",
           "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
         }
       },
       "voltage": {
         "tagline": "An electric concept, told with tension and clarity",
-        "description": "Cinematic electric-automotive site with canvas airflow, horizontal chapters, a configurator and a charge simulator.",
+        "description": "Cinematic electric automotive site with canvas airflow, horizontal chapters, a configurator with a 3D model and a charging simulator.",
         "brief": "A design exercise for an imaginary electric coupé. The challenge: convey speed and technical precision without the open-road cliché, with interactions that explain the product and figures clearly marked as illustrative.",
         "artDirection": "Obsidian and graphite with a single electric accent. Angular type, cut corners and an instrument-panel header. A dark, cinematic, horizontal composition, set against NŌRA's air and calm and AUREN's editorial grid.",
         "interactions": {
@@ -792,7 +792,7 @@
         "quality": {
           "accessibility": "Labelled controls, visible focus, 44-pixel touch targets, a keyboard-reachable scroll region and results announced through live regions.",
           "motion": "Canvas, wheels and the headline drift only when motion is not reduced. Under reduced motion the flow is drawn once and nothing animates.",
-          "performance": "2D canvas instead of WebGL: it is a few hundred line segments, so a 3D scene is not justified. It pauses off screen and in hidden tabs. Artwork is SVG.",
+          "performance": "Canvas 2D for the airflow. The configurator 3D model (1.8 MB) loads only when the section approaches; if WebGL is unavailable the SVG remains. Everything pauses off screen and in hidden tabs.",
           "seo": "Dedicated metadata and language alternates, complete content in Spanish and English and continuous headings."
         }
       },
@@ -830,7 +830,7 @@
         "tagline": "A retro café with a living menu and drinks made your way",
         "description": "Website for an imaginary café with an interactive menu, a drink builder with live preview and a demonstration order slip.",
         "brief": "A design exercise for a fictional café with a vintage air. The challenge: make the retro more than a costume, with a menu you can touch, a cup that changes with every choice and an order slip that makes clear nothing is ordered.",
-        "artDirection": "Sixties signage: striped awning, radial sun, stamps and hard shadows in cream, espresso, brick, mustard and teal. Headlines in Abril Fatface and typewriter text in Courier Prime, far from the restraint of AUREN or NŌRA.",
+        "artDirection": "Sixties signage: striped awning, radial sun, stamps and hard shadows in cream, espresso, brick, mustard and petrol green, with coffee snapshots in paper frames. Abril Fatface headlines and Courier Prime typewritten text, far from the sobriety of AUREN or NORA.",
         "interactions": {
           "first": {
             "title": "Interactive menu",
@@ -852,15 +852,15 @@
         "quality": {
           "accessibility": "Option groups use fieldset and legend, buttons expose a pressed state, the slip uses native details, focus is visible and touch targets are 44 pixels.",
           "motion": "Steam, spins and the ticker run only when motion is allowed. With reduced motion everything stays still and complete.",
-          "performance": "No animation libraries or bitmap images. All illustration is SVG and only the interactive parts are client code.",
+          "performance": "No animation libraries. The illustration is SVG, the three reference photographs are served optimized with next/image and only the interactive parts are client code.",
           "seo": "Own metadata and language alternates, the full menu renders on the server and headings are continuous."
         }
       },
       "wander": {
         "tagline": "Cinematic travel: immersive destinations and a trip at your pace",
-        "description": "Website for an imaginary travel studio with full-screen scenes, a time-of-day switch, parallax and a planner that drafts an itinerary.",
-        "brief": "A design exercise for a fictional travel studio. The challenge: let the landscape lead without relying on third-party photographs, with illustrated scenes of light, mist and film grain, and a planner that really responds.",
-        "artDirection": "Night cinema: widescreen bars, Bodoni italics and an amber accent over night and fog. The destinations are invented places drawn in layers with atmospheric haze, vignette and grain, far from the warmth of ORIGEN or the clarity of NŌRA.",
+        "description": "Site of an imaginary travel agency with full-screen photography, time-of-day switching, parallax and a planner that drafts an itinerary.",
+        "brief": "A design exercise for a fictional travel agency. The challenge: let the landscape lead with cinematic public domain photography, graded by time of day, and a planner that really responds.",
+        "artDirection": "Night cinema: widescreen bars, Bodoni italics and an amber accent over night and mist. The destinations are invented places, portrayed with reference photographs graded with light, vignette and grain, far from the warmth of ORIGEN or the clarity of NORA.",
         "interactions": {
           "first": {
             "title": "Immersive destinations",
@@ -881,8 +881,8 @@
         },
         "quality": {
           "accessibility": "Controls use fieldset and legend, buttons expose a pressed state, results sit in an aria-live region, focus is visible and touch targets are 44 pixels.",
-          "motion": "Parallax, mist, lighthouse and entrance run only when motion is allowed. With reduced motion every scene stays fixed and complete.",
-          "performance": "No animation libraries or photographs: the scenes are SVG with gradients and a grain filter, and parallax uses CSS variables without re-rendering.",
+          "motion": "Parallax and per-hour colour fades only when motion is allowed. With reduced motion the photographs stay still.",
+          "performance": "Four recompressed photographs served with next/image, only the cover with priority. No animation libraries: the time grading uses CSS filters and the parallax uses CSS variables.",
           "seo": "Own metadata and language alternates, descriptions of all four destinations in the server HTML and continuous headings."
         }
       },
@@ -1076,8 +1076,8 @@
   "Auren": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demonstration digital experience. AUREN is a fictional brand.",
-      "back": "Back to the case in the portfolio"
+      "label": "Concept project · AUREN is a fictional brand.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Primary",
@@ -1249,13 +1249,22 @@
     "footer": {
       "note": "AUREN is a fictional brand created as an independent web design and development study. It does not represent a client or a real studio.",
       "back": "Back to the case in the portfolio"
+    },
+    "reference": {
+      "label": "References for light and material",
+      "credit": "Public domain reference photographs (<license>CC0</license>); they are not AUREN works. Credits:",
+      "items": {
+        "slab": "Concrete slab in a piece of contemporary architecture",
+        "frames": "Architectural frames repeating in perspective",
+        "angular": "Modern architecture with angular lines"
+      }
     }
   },
   "Nora": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: NŌRA is a fictional brand created for this portfolio. There is no shop and no orders.",
-      "back": "See the case in the portfolio"
+      "label": "Concept project · NŌRA is a fictional brand; there is no shop.",
+      "back": "View the case"
     },
     "nav": {
       "label": "NŌRA sections",
@@ -1441,13 +1450,22 @@
     "footer": {
       "note": "NŌRA is a fictional brand created as a design and development exercise. There is no real client, product for sale or commercial result.",
       "back": "Back to the case in the portfolio"
+    },
+    "reference": {
+      "label": "Botanical references",
+      "credit": "Public domain reference photographs (<license>CC0</license>); they are not NŌRA products. Credits:",
+      "items": {
+        "blossom": "White flowers in close-up",
+        "succulent": "Center of a succulent in macro",
+        "cosmos": "A delicate white flower"
+      }
     }
   },
   "Voltage": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: VOLTAGE and the V-One are a fictional brand and concept. There is no vehicle, no reservations and no orders.",
-      "back": "See the case in the portfolio"
+      "label": "Concept project · VOLTAGE and the V-One are fictional; there is no vehicle.",
+      "back": "View the case"
     },
     "nav": {
       "label": "VOLTAGE sections",
@@ -1514,11 +1532,11 @@
       "wheels": {
         "aero": {
           "name": "Aero",
-          "hint": "Closed, smoother"
+          "hint": "Smooth rim finish"
         },
         "turbine": {
           "name": "Turbine",
-          "hint": "Open spokes"
+          "hint": "Open rim finish"
         }
       },
       "lightsOn": "Turn lights on",
@@ -1529,7 +1547,8 @@
         "range": "Range",
         "illustrative": "(illustrative)"
       },
-      "note": "This is a demo configurator. There is no price, order or reservation, and nothing is saved."
+      "note": "This is a demo configurator. There is no price, order or reservation, and nothing is saved.",
+      "credit": "3D model CarConcept from the Khronos Group glTF Sample Assets, licensed <license>CC BY 4.0</license>, optimized and compressed for this site. <source>View source</source>."
     },
     "charge": {
       "label": "Charging",
@@ -1576,8 +1595,8 @@
   "Orbit": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: ORBIT is a fictional product created for this portfolio. There are no accounts, charges or customers.",
-      "back": "See the case in the portfolio"
+      "label": "Concept project · ORBIT is a fictional product; there are no accounts or charges.",
+      "back": "View the case"
     },
     "nav": {
       "label": "ORBIT sections",
@@ -1785,8 +1804,8 @@
   "Origen": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: ORIGEN is a fictional café created for this portfolio. Nothing is sold or booked.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · ORIGEN is a fictional café; nothing is sold.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -1947,7 +1966,22 @@
           "title": "No rush",
           "body": "You come here to stay. A table, a conversation and a cup down to the last drop."
         }
-      }
+      },
+      "photos": {
+        "cup": {
+          "alt": "A cup of black coffee on a table",
+          "caption": "Black, no rush"
+        },
+        "green": {
+          "alt": "Frothy coffee in a green cup",
+          "caption": "Foam and a green cup"
+        },
+        "latte": {
+          "alt": "Coffee with milk served on a table",
+          "caption": "With milk, to share"
+        }
+      },
+      "photoCredit": "Public domain reference photographs (<license>CC0</license>); they are not ORIGEN, which is fictional. Credits:"
     },
     "visit": {
       "label": "Visit",
@@ -1997,8 +2031,8 @@
   "Wander": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: WANDER is a fictional studio created for this portfolio. The destinations are invented and nothing is sold or booked.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · WANDER is a fictional agency; invented destinations, nothing is booked.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2013,7 +2047,7 @@
     "hero": {
       "kicker": "Imaginary studio",
       "title": "Travel toward the <em>light</em> you haven't met yet",
-      "lede": "Four invented places, drawn like film scenes. Change the hour, pick your destinations and leave a sketched itinerary.",
+      "lede": "Four invented destinations, portrayed with reference landscape photography. Change the hour, pick your places and leave a sketched itinerary.",
       "ctaExplore": "Explore destinations",
       "ctaPlan": "Plan a trip",
       "scroll": "Scroll"
@@ -2152,15 +2186,20 @@
       }
     },
     "footer": {
-      "note": "WANDER is a fictional studio created as a design and development exercise. The destinations are invented, the scenes are original illustrations and there is no offer, no clients and no commercial results.",
+      "note": "WANDER is a fictional agency created as a design and development exercise. The destinations are invented, the photographs are public domain references with credit, and there is no offer, clients or commercial results.",
       "back": "Back to the case in the portfolio"
+    },
+    "credits": {
+      "title": "Photo credits",
+      "intro": "Public domain landscape photographs (<license>CC0</license>) used as visual reference. They do not show real places of the agency, which is fictional.",
+      "source": "Source"
     }
   },
   "Elevate": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: ELEVATE is a fictional platform created for this portfolio. There are no real courses, accounts or students.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · ELEVATE is a fictional platform; there are no real courses.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2365,8 +2404,8 @@
   "Ark": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: ARK is a fictional product created for this portfolio. Nodes, threats and numbers are generated by a local simulation. Nothing is monitored, scanned or blocked.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · ARK is fictional; everything you see is a local simulation.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2519,8 +2558,8 @@
   "Monograph": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: MONOGRAPH is a fictional publication created for this portfolio. The photographs are real and public domain (CC0), credited in the Credits section.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · MONOGRAPH is a fictional publication; credited CC0 photographs.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2636,8 +2675,8 @@
   "Aether": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: AETHER is a fictional studio created for this portfolio. The playground is a simulation: there is no artificial intelligence model behind it.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · AETHER is fictional; the playground is a simulation, with no AI model.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2775,8 +2814,8 @@
   "Nexlog": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: NEXLOG is a fictional company created for this portfolio. Shipments, hours and rates are samples and nothing is sent.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · NEXLOG is a fictional company; shipments and rates are samples.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",
@@ -2969,8 +3008,8 @@
   "Pulse": {
     "skip": "Skip to content",
     "demo": {
-      "label": "Demo site: PULSE is a fictional festival created for this portfolio. Artists, prices and times are invented and nothing is sold or reserved.",
-      "back": "View the case in the portfolio"
+      "label": "Concept project · PULSE is a fictional festival; nothing is sold or booked.",
+      "back": "View the case"
     },
     "nav": {
       "label": "Main",

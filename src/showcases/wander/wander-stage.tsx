@@ -2,13 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import { useRef, useState, type PointerEvent } from "react";
-import { WanderScene } from "./wander-art";
 import {
   wanderDestinations,
   wanderTimes,
   type WanderDestination,
   type WanderTime,
 } from "./wander-content";
+import { WanderPhoto } from "./wander-photo";
 import styles from "./wander.module.css";
 import { useWanderTrip } from "./wander-trip";
 
@@ -46,10 +46,11 @@ export function WanderStage() {
       data-time={time}
       onPointerMove={onPointerMove}
     >
-      <WanderScene
-        key={`${dest}-${time}`}
+      <WanderPhoto
+        key={dest}
         id={dest}
         className={styles.stageScene}
+        sizes="100vw"
       />
       <div className={styles.stageShade} aria-hidden="true" />
 

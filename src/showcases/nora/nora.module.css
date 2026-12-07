@@ -112,13 +112,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.2rem 1.25rem;
-  padding: 0.5rem var(--gutter);
+  gap: 0.1rem 1rem;
+  padding: 0.3rem var(--gutter);
   background: var(--bark);
   color: #e9e0d6;
-  font-size: 0.8125rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .strip a {
@@ -982,5 +983,63 @@
   .root *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Botanical reference photographs in arched frames */
+.botanicals {
+  padding: clamp(2.5rem, 6vw, 5rem) var(--gutter) clamp(2rem, 4vw, 3rem);
+}
+
+.botanicalArches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: clamp(0.75rem, 2.4vw, 2rem);
+  width: min(100%, 64rem);
+  margin-inline: auto;
+}
+
+.botanicalArches figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 0.75rem 0.75rem;
+  background: var(--porcelain-deep);
+}
+
+.botanicalArches figure[data-photo="succulent"] {
+  aspect-ratio: 3 / 4.7;
+}
+
+.botanicalArches img {
+  object-fit: cover;
+  filter: saturate(0.82) contrast(0.98) brightness(1.03);
+}
+
+.botanicalCredit {
+  width: min(100%, 64rem);
+  margin: 1.25rem auto 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}
+
+.botanicalCredit a {
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 599px) {
+  .botanicalArches {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+
+  .botanicalArches figure,
+  .botanicalArches figure[data-photo="succulent"] {
+    width: min(100%, 17rem);
+    aspect-ratio: 3 / 4;
   }
 }

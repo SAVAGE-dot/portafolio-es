@@ -5,6 +5,10 @@ export const nexlogDisplay = Big_Shoulders({
   variable: "--font-nexlog-display",
   weight: ["700", "800", "900"],
   display: "swap",
+  // Next has no metrics for this family, so it cannot size a fallback; naming
+  // a condensed system face keeps the swap close and silences the warning.
+  adjustFontFallback: false,
+  fallback: ["Impact", "Arial Narrow", "sans-serif"],
 });
 
 export const nexlogText = IBM_Plex_Sans({

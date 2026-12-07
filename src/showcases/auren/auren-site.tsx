@@ -1,10 +1,12 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { cc0Url } from "../shared/photo-credits";
 import { AurenHeroArt } from "./auren-art";
 import { AurenAtelier } from "./auren-atelier";
-import { aurenProcessSteps } from "./auren-content";
+import { aurenPhotoIds, aurenPhotos, aurenProcessSteps } from "./auren-content";
 import { AurenExplorer } from "./auren-explorer";
 import { aurenDisplay, aurenText } from "./auren-fonts";
 import { AurenInquiry } from "./auren-inquiry";
@@ -119,6 +121,47 @@ export async function AurenSite({ locale }: AurenSiteProps) {
                   </li>
                 ))}
               </ol>
+            </div>
+          </section>
+
+          <section
+            className={styles.reference}
+            aria-label={t("reference.label")}
+          >
+            <div className={styles.wrap}>
+              <div className={styles.refGrid} data-reveal>
+                {aurenPhotoIds.map((id) => (
+                  <figure key={id} data-photo={id}>
+                    <Image
+                      src={aurenPhotos[id].src}
+                      alt={t(`reference.items.${id}`)}
+                      fill
+                      sizes="(min-width: 900px) 40vw, 100vw"
+                    />
+                  </figure>
+                ))}
+              </div>
+              <p className={styles.refCredit} data-reveal>
+                {t.rich("reference.credit", {
+                  license: (chunks) => (
+                    <a href={cc0Url} target="_blank" rel="noopener noreferrer">
+                      {chunks}
+                    </a>
+                  ),
+                })}{" "}
+                {aurenPhotoIds.map((id, index) => (
+                  <span key={id}>
+                    {index > 0 ? " · " : ""}
+                    <a
+                      href={aurenPhotos[id].page}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {aurenPhotos[id].credit}
+                    </a>
+                  </span>
+                ))}
+              </p>
             </div>
           </section>
 

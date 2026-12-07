@@ -1,3 +1,5 @@
+import type { ShowcasePhoto } from "../shared/photo-credits";
+
 /**
  * Structural data for the ORIGEN showcase. Sentences live in the `Origen`
  * message namespace. ORIGEN is a fictional café: nothing here is a real menu,
@@ -117,3 +119,33 @@ export const defaultOrigenDrink: OrigenCustomDrink = {
 export type OrigenSlipEntry =
   | { key: number; kind: "menu"; id: OrigenMenuId }
   | { key: number; kind: "custom"; drink: OrigenCustomDrink };
+
+/** CC0 reference photographs of coffee. They are not ORIGEN's own. */
+export const origenPhotoIds = ["cup", "green", "latte"] as const;
+export type OrigenPhotoId = (typeof origenPhotoIds)[number];
+
+const commons = "https://commons.wikimedia.org/wiki/File:";
+
+export const origenPhotos: Record<OrigenPhotoId, ShowcasePhoto> = {
+  cup: {
+    src: "/showcase/origen/cup.jpg",
+    width: 1920,
+    height: 1280,
+    credit: "Ross Parmly",
+    page: `${commons}Black_coffee_cup_(Unsplash).jpg`,
+  },
+  green: {
+    src: "/showcase/origen/green.jpg",
+    width: 1920,
+    height: 1280,
+    credit: "Clem Onojeghuo",
+    page: `${commons}Frothy_coffee_in_a_green_cup_(Unsplash).jpg`,
+  },
+  latte: {
+    src: "/showcase/origen/latte.jpg",
+    width: 1920,
+    height: 1280,
+    credit: "Nathan Dumlao",
+    page: `${commons}Coffee_and_Friends_(Unsplash).jpg`,
+  },
+};

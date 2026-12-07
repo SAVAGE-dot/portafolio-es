@@ -1,7 +1,10 @@
+import type { ShowcasePhoto } from "../shared/photo-credits";
+
 /**
  * Structural data for the WANDER showcase. Sentences live in the `Wander`
  * message namespace. WANDER is a fictional travel studio: the destinations are
- * invented places drawn as original SVG scenes, not photographs of real ones.
+ * invented. They are shown with CC0 reference photographs credited on the
+ * page, which do not claim to depict a real offer.
  */
 export const wanderSections = ["destinations", "planner", "notes"] as const;
 export type WanderSection = (typeof wanderSections)[number];
@@ -80,3 +83,37 @@ export function buildItinerary(input: {
   }
   return result;
 }
+
+const commons = "https://commons.wikimedia.org/wiki/File:";
+
+/** One reference photograph per destination (CC0, Wikimedia Commons). */
+export const wanderPhotos: Record<WanderDestination, ShowcasePhoto> = {
+  bruma: {
+    src: "/showcase/wander/bruma.jpg",
+    width: 1800,
+    height: 1200,
+    credit: "Vadim Sherbakov",
+    page: `${commons}Foggy_pine_(Unsplash).jpg`,
+  },
+  ambar: {
+    src: "/showcase/wander/ambar.jpg",
+    width: 1800,
+    height: 1200,
+    credit: "Joseph Argus",
+    page: `${commons}Sloping_Sand_(Unsplash).jpg`,
+  },
+  faro: {
+    src: "/showcase/wander/faro.jpg",
+    width: 1800,
+    height: 1013,
+    credit: "Dan Gold",
+    page: `${commons}La_Marina_Lighthouse_cliffside_(Unsplash).jpg`,
+  },
+  cima: {
+    src: "/showcase/wander/cima.jpg",
+    width: 1800,
+    height: 1200,
+    credit: "Sam X",
+    page: `${commons}Green_tent_on_a_snow_covered_mountain_(Unsplash).jpg`,
+  },
+};

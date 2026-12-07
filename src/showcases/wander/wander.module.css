@@ -101,13 +101,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.2rem 1.25rem;
-  padding: 0.5rem var(--gutter);
+  gap: 0.1rem 1rem;
+  padding: 0.3rem var(--gutter);
   background: #05080a;
   color: var(--fog);
-  font-size: 0.8125rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .strip a {
@@ -117,6 +118,8 @@
 
 /* Time-of-day palettes. The scenes read these variables. */
 .root [data-time="dawn"] {
+  --grade: saturate(1.05) brightness(1.03) sepia(0.14) hue-rotate(-6deg);
+  --wash: 0.34;
   --sky-top: #1f2d4a;
   --sky-mid: #d17f86;
   --sky-low: #ffd2a1;
@@ -129,6 +132,8 @@
 }
 
 .root [data-time="day"] {
+  --grade: saturate(1.1) contrast(1.04);
+  --wash: 0;
   --sky-top: #4f86b5;
   --sky-mid: #9cc7e0;
   --sky-low: #e9f3f4;
@@ -141,6 +146,8 @@
 }
 
 .root [data-time="dusk"] {
+  --grade: sepia(0.3) saturate(1.2) brightness(0.84) contrast(1.06);
+  --wash: 0.4;
   --sky-top: #26324f;
   --sky-mid: #b8627a;
   --sky-low: #f2a65a;
@@ -153,6 +160,8 @@
 }
 
 .root [data-time="night"] {
+  --grade: brightness(0.4) saturate(0.7) contrast(1.12) hue-rotate(10deg);
+  --wash: 0.55;
   --sky-top: #060b17;
   --sky-mid: #0e1b33;
   --sky-low: #1c3354;
@@ -394,6 +403,65 @@
   z-index: -2;
   width: 100%;
   height: 100%;
+}
+
+/* Photographs, graded by the time of day and washed with the sky colour */
+.photo {
+  overflow: hidden;
+  background: #05080a;
+}
+
+.photoImg {
+  object-fit: cover;
+  filter: var(--grade, none);
+}
+
+.photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    var(--sky-top, transparent),
+    var(--sky-low, transparent)
+  );
+  mix-blend-mode: soft-light;
+  opacity: var(--wash, 0);
+  pointer-events: none;
+}
+
+.credits {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 62rem;
+  margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(201, 211, 214, 0.22);
+}
+
+.credits h3 {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: #f4f1ea;
+}
+
+.credits p {
+  font-size: 0.8125rem;
+  color: var(--fog-dim);
+}
+
+.credits a {
+  color: var(--amber);
+  text-underline-offset: 3px;
+}
+
+.credits ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.5rem 1.5rem;
+  font-size: 0.8125rem;
+  color: var(--fog);
 }
 
 .heroShade {
@@ -723,6 +791,7 @@
 }
 
 .frameScene {
+  position: relative;
   width: 100%;
   height: auto;
   aspect-ratio: 3 / 2;
@@ -1138,5 +1207,18 @@
   .root *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .photoImg {
+    transition:
+      filter 0.9s ease,
+      transform 0.35s ease-out;
+  }
+
+  .stage .photoImg {
+    transform: scale(1.07)
+      translate(calc(var(--px, 0) * -14px), calc(var(--py, 0) * -8px));
   }
 }

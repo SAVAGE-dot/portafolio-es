@@ -121,17 +121,18 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.2rem 1.25rem;
-  padding: 0.5rem var(--gutter);
-  background: var(--yellow);
-  color: var(--asphalt);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  gap: 0.1rem 1rem;
+  padding: 0.3rem var(--gutter);
+  background: var(--asphalt);
+  color: var(--soft-dark);
+  font-size: 0.6875rem;
   line-height: 1.4;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .strip a {
+  color: var(--yellow);
   text-underline-offset: 3px;
 }
 

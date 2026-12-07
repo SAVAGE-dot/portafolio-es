@@ -1,10 +1,18 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { cc0Url } from "../shared/photo-credits";
 import { ShowcaseReveal } from "../shared/reveal";
 import { OrigenBadge, OrigenCup } from "./origen-art";
 import { OrigenBuilder } from "./origen-builder";
-import { origenHours, origenRules, origenTicker } from "./origen-content";
+import {
+  origenHours,
+  origenPhotoIds,
+  origenPhotos,
+  origenRules,
+  origenTicker,
+} from "./origen-content";
 import { origenDisplay, origenText } from "./origen-fonts";
 import { OrigenMenu } from "./origen-menu";
 import { OrigenNav } from "./origen-nav";
@@ -148,6 +156,42 @@ export async function OrigenSite({ locale }: OrigenSiteProps) {
                 </h2>
                 <p className={styles.lede}>{t("story.intro")}</p>
               </header>
+              <div className={styles.snaps} data-reveal>
+                {origenPhotoIds.map((id) => (
+                  <figure key={id} data-photo={id}>
+                    <div className={styles.snapFrame}>
+                      <Image
+                        src={origenPhotos[id].src}
+                        alt={t(`story.photos.${id}.alt`)}
+                        fill
+                        sizes="(min-width: 900px) 28vw, 80vw"
+                      />
+                    </div>
+                    <figcaption>{t(`story.photos.${id}.caption`)}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              <p className={styles.snapCredit}>
+                {t.rich("story.photoCredit", {
+                  license: (chunks) => (
+                    <a href={cc0Url} target="_blank" rel="noopener noreferrer">
+                      {chunks}
+                    </a>
+                  ),
+                })}{" "}
+                {origenPhotoIds.map((id, index) => (
+                  <span key={id}>
+                    {index > 0 ? " · " : ""}
+                    <a
+                      href={origenPhotos[id].page}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {origenPhotos[id].credit}
+                    </a>
+                  </span>
+                ))}
+              </p>
               <ol className={styles.rules} data-reveal>
                 {origenRules.map((id, index) => (
                   <li key={id} data-rule={id}>

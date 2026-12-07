@@ -104,13 +104,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.2rem 1.25rem;
-  padding: 0.5rem var(--gutter);
+  gap: 0.1rem 1rem;
+  padding: 0.3rem var(--gutter);
   background: var(--espresso);
   color: var(--cream);
-  font-size: 0.8125rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .strip a {
@@ -1073,5 +1074,72 @@
   .root *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Coffee reference photographs as snapshots */
+.snaps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2.25rem);
+  margin-block: clamp(1.75rem, 4vw, 3rem) 1rem;
+}
+
+.snaps figure {
+  margin: 0;
+  padding: 0.6rem 0.6rem 0.9rem;
+  background: var(--paper);
+  border: 2px solid var(--espresso);
+  box-shadow: 5px 5px 0 var(--espresso);
+  transform: rotate(-1.2deg);
+}
+
+.snaps figure[data-photo="green"] {
+  transform: rotate(1deg) translateY(0.75rem);
+}
+
+.snaps figure[data-photo="latte"] {
+  transform: rotate(-0.4deg);
+}
+
+.snapFrame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.snapFrame img {
+  object-fit: cover;
+  filter: sepia(0.28) saturate(1.1) contrast(1.04);
+}
+
+.snaps figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.snapCredit {
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.snapCredit a {
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 719px) {
+  .snaps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .snaps figure,
+  .snaps figure[data-photo="green"],
+  .snaps figure[data-photo="latte"] {
+    transform: none;
   }
 }

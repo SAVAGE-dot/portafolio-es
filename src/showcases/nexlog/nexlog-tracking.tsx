@@ -20,8 +20,12 @@ export function NexlogTracking() {
   const t = useTranslations("Nexlog.track");
   const { setRoute } = useNexlog();
   const inputId = useId();
-  const [value, setValue] = useState("");
-  const [result, setResult] = useState<Result | null>(null);
+  // Opens on the first sample so the waybill and timeline are visible at once.
+  const [value, setValue] = useState(shipments[0].code);
+  const [result, setResult] = useState<Result | null>({
+    code: shipments[0].code,
+    shipment: shipments[0],
+  });
 
   const lookup = (raw: string) => {
     const shipment = findShipment(raw);

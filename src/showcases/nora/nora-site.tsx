@@ -1,8 +1,11 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { cc0Url } from "../shared/photo-credits";
 import { ShowcaseReveal } from "../shared/reveal";
 import { NoraHeroArt } from "./nora-art";
+import { noraPhotoIds, noraPhotos } from "./nora-content";
 import { noraSans, noraSerif } from "./nora-fonts";
 import { NoraIngredients } from "./nora-ingredients";
 import { NoraLab } from "./nora-lab";
@@ -82,6 +85,45 @@ export async function NoraSite({ locale }: NoraSiteProps) {
             <p className={styles.label}>{t("statement.label")}</p>
             <p id="nora-statement" className={styles.statementText}>
               {t("statement.text")}
+            </p>
+          </section>
+
+          <section
+            className={styles.botanicals}
+            aria-label={t("reference.label")}
+          >
+            <div className={styles.botanicalArches} data-reveal>
+              {noraPhotoIds.map((id) => (
+                <figure key={id} data-photo={id}>
+                  <Image
+                    src={noraPhotos[id].src}
+                    alt={t(`reference.items.${id}`)}
+                    fill
+                    sizes="(min-width: 900px) 30vw, 80vw"
+                  />
+                </figure>
+              ))}
+            </div>
+            <p className={styles.botanicalCredit}>
+              {t.rich("reference.credit", {
+                license: (chunks) => (
+                  <a href={cc0Url} target="_blank" rel="noopener noreferrer">
+                    {chunks}
+                  </a>
+                ),
+              })}{" "}
+              {noraPhotoIds.map((id, index) => (
+                <span key={id}>
+                  {index > 0 ? " · " : ""}
+                  <a
+                    href={noraPhotos[id].page}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {noraPhotos[id].credit}
+                  </a>
+                </span>
+              ))}
             </p>
           </section>
 

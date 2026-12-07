@@ -116,19 +116,19 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.2rem 1.25rem;
-  padding: 0.5rem var(--gutter);
-  background: var(--volt);
-  color: var(--obsidian);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  gap: 0.1rem 1rem;
+  padding: 0.3rem var(--gutter);
+  background: #05060a;
+  color: #9aa0aa;
+  font-size: 0.6875rem;
   line-height: 1.4;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .strip a {
-  color: inherit;
-  font-weight: 600;
+  color: var(--volt);
+  text-underline-offset: 3px;
 }
 
 /* Header */
@@ -704,6 +704,32 @@
   display: block;
   width: 100%;
   height: auto;
+}
+
+.stage3d {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: grab;
+}
+
+.stage3d:active {
+  cursor: grabbing;
+}
+
+.stage[data-3d="on"] .stage3d {
+  opacity: 1;
+}
+
+.stage[data-3d="on"] .stageCar {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stage3d,
+  .stageCar {
+    transition: opacity 0.7s ease;
+  }
 }
 
 .stageTag {

@@ -2,12 +2,14 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { ShowcaseReveal } from "../shared/reveal";
-import { WanderScene } from "./wander-art";
+import { cc0Url } from "../shared/photo-credits";
 import {
   wanderDestinations,
   wanderNotes,
+  wanderPhotos,
   type WanderTime,
 } from "./wander-content";
+import { WanderPhoto } from "./wander-photo";
 import { wanderDisplay, wanderText } from "./wander-fonts";
 import { WanderNav } from "./wander-nav";
 import { WanderPlanner } from "./wander-planner";
@@ -74,7 +76,12 @@ export async function WanderSite({ locale }: WanderSiteProps) {
             data-time="dusk"
             aria-labelledby="wander-title"
           >
-            <WanderScene id="bruma" className={styles.heroScene} />
+            <WanderPhoto
+              id="bruma"
+              className={styles.heroScene}
+              priority
+              sizes="100vw"
+            />
             <div className={styles.heroShade} aria-hidden="true" />
             <div className={styles.bar} aria-hidden="true" />
             <div
@@ -121,7 +128,11 @@ export async function WanderSite({ locale }: WanderSiteProps) {
               <ul className={styles.film} data-reveal>
                 {wanderDestinations.map((id) => (
                   <li key={id} data-time={stripTimes[id]} data-frame={id}>
-                    <WanderScene id={id} className={styles.frameScene} />
+                    <WanderPhoto
+                      id={id}
+                      className={styles.frameScene}
+                      sizes="(min-width: 960px) 24vw, 50vw"
+                    />
                     <div>
                       <h3>{t(`stage.items.${id}.name`)}</h3>
                       <p>{t(`stage.items.${id}.tagline`)}</p>
@@ -171,6 +182,32 @@ export async function WanderSite({ locale }: WanderSiteProps) {
                 </li>
               ))}
             </ol>
+            <div className={styles.credits} data-reveal>
+              <h3>{t("credits.title")}</h3>
+              <p>
+                {t.rich("credits.intro", {
+                  license: (chunks) => (
+                    <a href={cc0Url} target="_blank" rel="noopener noreferrer">
+                      {chunks}
+                    </a>
+                  ),
+                })}
+              </p>
+              <ul>
+                {wanderDestinations.map((id) => (
+                  <li key={id}>
+                    {t(`stage.items.${id}.name`)}: {wanderPhotos[id].credit} ·{" "}
+                    <a
+                      href={wanderPhotos[id].page}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {t("credits.source")}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </section>
         </main>
 

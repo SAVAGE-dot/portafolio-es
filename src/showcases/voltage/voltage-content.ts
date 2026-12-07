@@ -26,6 +26,13 @@ export const voltageFinishes = [
 ] as const;
 export type VoltageFinish = (typeof voltageFinishes)[number]["id"];
 
+/** Links for the credit line of the 3D model shown in the configurator. */
+export const voltageModelCredit = {
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  source:
+    "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+} as const;
+
 export const voltageWheels = [
   { id: "aero", range: 720 },
   { id: "turbine", range: 700 },

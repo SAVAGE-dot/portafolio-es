@@ -1,3 +1,5 @@
+import type { ShowcasePhoto } from "../shared/photo-credits";
+
 /**
  * Structural data for the AUREN showcase. Sentences live in the `Auren`
  * message namespace. The studio and every project here are fictional.
@@ -93,3 +95,33 @@ export function sunState(hour: number) {
           : ("high" as const),
   };
 }
+
+/** CC0 reference photographs of light and material. They are not AUREN works. */
+export const aurenPhotoIds = ["slab", "frames", "angular"] as const;
+export type AurenPhotoId = (typeof aurenPhotoIds)[number];
+
+const commons = "https://commons.wikimedia.org/wiki/File:";
+
+export const aurenPhotos: Record<AurenPhotoId, ShowcasePhoto> = {
+  slab: {
+    src: "/showcase/auren/slab.jpg",
+    width: 1920,
+    height: 1280,
+    credit: "Samuel Zeller",
+    page: `${commons}Concrete_slab_architecture_(Unsplash).jpg`,
+  },
+  frames: {
+    src: "/showcase/auren/frames.jpg",
+    width: 1920,
+    height: 1355,
+    credit: "YIFEI CHEN",
+    page: `${commons}Architectural_Frames_(Unsplash).jpg`,
+  },
+  angular: {
+    src: "/showcase/auren/angular.jpg",
+    width: 1280,
+    height: 1920,
+    credit: "Mihail Ribkin",
+    page: `${commons}Angular_modern_architecture_(Unsplash).jpg`,
+  },
+};

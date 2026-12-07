@@ -710,7 +710,7 @@
         "tagline": "Sitio editorial para un estudio de arquitectura",
         "description": "AUREN: sitio editorial de arquitectura contemporánea con explorador de obra, taller de luz interactivo y diseño responsive, en español e inglés.",
         "brief": "Un estudio de arquitectura imaginario necesita un sitio que se lea como una publicación: pocas palabras, mucho aire y piezas que expliquen cómo la luz y el material cambian un edificio.",
-        "artDirection": "Editorial contemporáneo: papel cálido, tinta casi negra, travertino y un único acento terracota. Titulares serif en contraste con un texto geométrico sobrio, y composiciones de fachadas dibujadas en vector.",
+        "artDirection": "Editorial contemporáneo: papel cálido, tinta casi negra, travertino y un único acento terracota. Titulares serif en contraste con un texto geométrico sobrio, composiciones de fachadas dibujadas en vector y una banda de fotografías de referencia con tratamiento cálido.",
         "interactions": {
           "first": {
             "title": "Explorador de obra",
@@ -732,7 +732,7 @@
         "quality": {
           "accessibility": "HTML semántico, foco visible, objetivos táctiles de 44 píxeles y etiquetas en cada campo. Los pares de color principales superan 4.5:1.",
           "motion": "Aparición progresiva de secciones y un desplazamiento sutil de la composición principal. Con movimiento reducido se desactiva todo y el contenido nunca depende de la animación.",
-          "performance": "Sin librerías de animación ni imágenes de mapa de bits: todo el arte es SVG. Las fuentes y la hoja de estilos se cargan solo en esta ruta.",
+          "performance": "Sin librerías de animación. El arte propio es SVG y las tres fotografías de referencia se sirven optimizadas con next/image. Las fuentes y la hoja de estilos se cargan solo en esta ruta.",
           "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y estructura de encabezados continua."
         }
       },
@@ -740,7 +740,7 @@
         "tagline": "Cuidado de la piel minimalista, contado con calma",
         "description": "Sitio de cosmética minimalista con buscador de ritual, estante filtrable, ingredientes explorables y bandeja de demostración.",
         "brief": "Ejercicio de diseño para una marca de cosmética imaginaria. El reto: transmitir calma y claridad con muy pocos elementos, sin recurrir a promesas ni a una tienda simulada, y con interacciones que ayuden a decidir en lugar de saturar.",
-        "artDirection": "Porcelana, rubor y salvia con una sola tipografía geométrica ligera y un acento serif cursivo. Cabecera centrada, formas de arco, mucho aire y movimiento lento. Se evita deliberadamente la rejilla editorial de AUREN.",
+        "artDirection": "Porcelana, rubor y salvia con una sola tipografía geométrica ligera y un acento serif cursivo. Cabecera centrada, formas de arco, fotografías botánicas de referencia en marcos arqueados, mucho aire y movimiento lento. Se evita deliberadamente la rejilla editorial de AUREN.",
         "interactions": {
           "first": {
             "title": "Buscador de ritual",
@@ -762,13 +762,13 @@
         "quality": {
           "accessibility": "Grupos de opciones con etiquetas, foco visible, objetivos táctiles de 44 píxeles, pestañas con teclado y foco que sigue a cada pregunta.",
           "motion": "Texto que se rellena al desplazarse y una composición con deriva suave, ambos solo si el navegador lo admite y el movimiento no está reducido.",
-          "performance": "Todo el arte es SVG y no hay librerías de animación. El estado de cada herramienta vive en el navegador y las fuentes solo se cargan en esta ruta.",
+          "performance": "El arte propio es SVG, las tres fotografías botánicas se sirven optimizadas con next/image y no hay librerías de animación. El estado de cada herramienta vive en el navegador y las fuentes solo se cargan en esta ruta.",
           "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y encabezados continuos."
         }
       },
       "voltage": {
         "tagline": "Un concepto eléctrico, contado con tensión y claridad",
-        "description": "Sitio cinematográfico de automoción eléctrica con flujo de aire en canvas, capítulos horizontales, configurador y simulador de carga.",
+        "description": "Sitio cinematográfico de automoción eléctrica con flujo de aire en canvas, capítulos horizontales, configurador con modelo 3D y simulador de carga.",
         "brief": "Ejercicio de diseño para un cupé eléctrico imaginario. El reto: transmitir velocidad y precisión técnica sin caer en el tópico del coche en carretera, con interacciones que expliquen el producto y con cifras claramente marcadas como ilustrativas.",
         "artDirection": "Obsidiana y grafito con un único acento eléctrico. Tipografía angular, esquinas cortadas y una cabecera de panel de instrumentos. Composición oscura, cinematográfica y horizontal, en contraste con el aire y la calma de NŌRA y la rejilla editorial de AUREN.",
         "interactions": {
@@ -792,7 +792,7 @@
         "quality": {
           "accessibility": "Controles con etiqueta, foco visible, objetivos táctiles de 44 píxeles, región desplazable accesible por teclado y resultados anunciados con regiones vivas.",
           "motion": "Canvas, ruedas y deriva del titular solo cuando el movimiento no está reducido. Con movimiento reducido el flujo se dibuja una vez y no hay animaciones.",
-          "performance": "Canvas 2D en lugar de WebGL: son unos cientos de segmentos, así que no se justifica una escena 3D. Se pausa fuera de pantalla y en pestañas ocultas. El arte es SVG.",
+          "performance": "Canvas 2D para el flujo de aire. El modelo 3D del configurador (1,8 MB) se carga solo al acercarse a la sección; si WebGL no está disponible queda el SVG. Todo se pausa fuera de pantalla y en pestañas ocultas.",
           "seo": "Metadatos y alternativas de idioma propios, contenido completo en español e inglés y encabezados continuos."
         }
       },
@@ -830,7 +830,7 @@
         "tagline": "Una cafetería retro con carta viva y bebidas a tu medida",
         "description": "Sitio de una cafetería imaginaria con carta interactiva, taller para personalizar bebidas con vista previa y una comanda de demostración.",
         "brief": "Ejercicio de diseño para una cafetería ficticia de aire vintage. El reto: que el retro no sea disfraz, sino una carta que se toca, una taza que cambia con cada elección y una comanda que deja claro que no se pide nada.",
-        "artDirection": "Cartelería de los años sesenta: toldo a rayas, sol radial, sellos y sombras duras en crema, espresso, ladrillo, mostaza y verde petróleo. Titulares en Abril Fatface y texto mecanografiado en Courier Prime, lejos de la sobriedad de AUREN o NŌRA.",
+        "artDirection": "Cartelería de los años sesenta: toldo a rayas, sol radial, sellos y sombras duras en crema, espresso, ladrillo, mostaza y verde petróleo, con instantáneas de café en marcos de papel. Titulares en Abril Fatface y texto mecanografiado en Courier Prime, lejos de la sobriedad de AUREN o NORA.",
         "interactions": {
           "first": {
             "title": "Carta interactiva",
@@ -852,15 +852,15 @@
         "quality": {
           "accessibility": "Grupos de opciones con fieldset y legend, botones con estado pulsado, comanda con details nativo, foco visible y objetivos táctiles de 44 píxeles.",
           "motion": "Vapor, giros y rótulo solo con movimiento permitido. Con movimiento reducido todo queda quieto y completo.",
-          "performance": "Sin librerías de animación ni imágenes de mapa de bits. Toda la ilustración es SVG y solo es cliente lo interactivo.",
+          "performance": "Sin librerías de animación. La ilustración es SVG, las tres fotografías de referencia se sirven optimizadas con next/image y solo es cliente lo interactivo.",
           "seo": "Metadatos y alternativas de idioma propios, la carta completa se renderiza en el servidor y los encabezados son continuos."
         }
       },
       "wander": {
         "tagline": "Turismo cinematográfico: destinos inmersivos y un viaje a tu ritmo",
-        "description": "Sitio de una agencia de viajes imaginaria con escenas a pantalla completa, cambio de hora del día, paralaje y un planificador que arma un borrador de itinerario.",
-        "brief": "Ejercicio de diseño para una agencia de viajes ficticia. El reto: que el paisaje sea el protagonista sin depender de fotografías de terceros, con escenas ilustradas con luz, bruma y grano de película, y un planificador que responda de verdad.",
-        "artDirection": "Cine nocturno: barras de pantalla ancha, cursivas Bodoni y un acento ámbar sobre noche y niebla. Los destinos son lugares inventados, dibujados en capas con bruma atmosférica, viñeta y grano, lejos de la calidez de ORIGEN o la claridad de NŌRA.",
+        "description": "Sitio de una agencia de viajes imaginaria con fotografía a pantalla completa, cambio de hora del día, paralaje y un planificador que arma un borrador de itinerario.",
+        "brief": "Ejercicio de diseño para una agencia de viajes ficticia. El reto: que el paisaje sea el protagonista con fotografía cinematográfica de dominio público, graduada según la hora del día, y un planificador que responda de verdad.",
+        "artDirection": "Cine nocturno: barras de pantalla ancha, cursivas Bodoni y un acento ámbar sobre noche y niebla. Los destinos son lugares inventados, retratados con fotografías de referencia graduadas con luz, viñeta y grano, lejos de la calidez de ORIGEN o la claridad de NORA.",
         "interactions": {
           "first": {
             "title": "Destinos inmersivos",
@@ -881,8 +881,8 @@
         },
         "quality": {
           "accessibility": "Controles con fieldset y legend, botones con estado pulsado, región de resultados con aria-live, foco visible y objetivos táctiles de 44 píxeles.",
-          "motion": "Paralaje, bruma, faro y entrada solo con movimiento permitido. Con movimiento reducido todas las escenas quedan fijas y completas.",
-          "performance": "Sin librerías de animación ni fotografías: las escenas son SVG con gradientes y un filtro de grano, y el paralaje usa variables CSS sin volver a renderizar.",
+          "motion": "Paralaje y fundidos de color por hora solo con movimiento permitido. Con movimiento reducido las fotografías quedan fijas.",
+          "performance": "Cuatro fotografías recomprimidas y servidas con next/image, con prioridad solo la portada. Sin librerías de animación: la gradación horaria usa filtros CSS y el paralaje variables CSS.",
           "seo": "Metadatos y alternativas de idioma propios, descripciones de los cuatro destinos en el HTML del servidor y encabezados continuos."
         }
       },
@@ -1076,8 +1076,8 @@
   "Auren": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Experiencia digital de demostración. AUREN es una marca ficticia.",
-      "back": "Volver al caso en el portafolio"
+      "label": "Proyecto conceptual · AUREN es una marca ficticia.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -1249,13 +1249,22 @@
     "footer": {
       "note": "AUREN es una marca ficticia creada como estudio independiente de diseño y desarrollo web. No representa a un cliente ni a un estudio real.",
       "back": "Volver al caso en el portafolio"
+    },
+    "reference": {
+      "label": "Referencias de luz y materia",
+      "credit": "Fotografías de referencia en dominio público (<license>CC0</license>); no son obras de AUREN. Créditos:",
+      "items": {
+        "slab": "Losa de hormigón en una obra de arquitectura contemporánea",
+        "frames": "Marcos arquitectónicos repetidos en perspectiva",
+        "angular": "Arquitectura moderna de líneas angulares"
+      }
     }
   },
   "Nora": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: NŌRA es una marca ficticia creada para este portafolio. No hay tienda ni pedidos.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · NŌRA es una marca ficticia; no hay tienda.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Secciones de NŌRA",
@@ -1441,13 +1450,22 @@
     "footer": {
       "note": "NŌRA es una marca ficticia, creada como ejercicio de diseño y desarrollo. No hay cliente real, producto a la venta ni resultados comerciales.",
       "back": "Volver al caso en el portafolio"
+    },
+    "reference": {
+      "label": "Referencias botánicas",
+      "credit": "Fotografías de referencia en dominio público (<license>CC0</license>); no son productos de NŌRA. Créditos:",
+      "items": {
+        "blossom": "Flores blancas en primer plano",
+        "succulent": "Centro de una suculenta en macro",
+        "cosmos": "Flor blanca delicada"
+      }
     }
   },
   "Voltage": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: VOLTAGE y el V-One son una marca y un concepto ficticios. No hay vehículo, reservas ni pedidos.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · VOLTAGE y el V-One son ficticios; no hay vehículo.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Secciones de VOLTAGE",
@@ -1514,11 +1532,11 @@
       "wheels": {
         "aero": {
           "name": "Aero",
-          "hint": "Cerradas, más lisas"
+          "hint": "Llanta de acabado liso"
         },
         "turbine": {
           "name": "Turbina",
-          "hint": "Radios abiertos"
+          "hint": "Llanta de acabado abierto"
         }
       },
       "lightsOn": "Encender luces",
@@ -1529,7 +1547,8 @@
         "range": "Autonomía",
         "illustrative": "(ilustrativa)"
       },
-      "note": "Es un configurador de demostración. No hay precio, pedido ni reserva, y no se guarda nada."
+      "note": "Es un configurador de demostración. No hay precio, pedido ni reserva, y no se guarda nada.",
+      "credit": "Modelo 3D «CarConcept» de los glTF Sample Assets de Khronos Group, con licencia <license>CC BY 4.0</license>, optimizado y comprimido para este sitio. <source>Ver fuente</source>."
     },
     "charge": {
       "label": "Carga",
@@ -1576,8 +1595,8 @@
   "Orbit": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: ORBIT es un producto ficticio creado para este portafolio. No hay cuentas, cobros ni clientes.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · ORBIT es un producto ficticio; no hay cuentas ni cobros.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Secciones de ORBIT",
@@ -1785,8 +1804,8 @@
   "Origen": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: ORIGEN es una cafetería ficticia creada para este portafolio. No se vende ni se reserva nada.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · ORIGEN es una cafetería ficticia; no se vende nada.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -1947,7 +1966,22 @@
           "title": "Sin prisa",
           "body": "Aquí se viene a quedarse. Una mesa, una conversación y la taza hasta el fondo."
         }
-      }
+      },
+      "photos": {
+        "cup": {
+          "alt": "Taza de café negro sobre una mesa",
+          "caption": "Negro, sin prisa"
+        },
+        "green": {
+          "alt": "Café con espuma en una taza verde",
+          "caption": "Espuma y taza verde"
+        },
+        "latte": {
+          "alt": "Café con leche servido en una mesa",
+          "caption": "Con leche, para compartir"
+        }
+      },
+      "photoCredit": "Fotografías de referencia en dominio público (<license>CC0</license>); no son de ORIGEN, que es ficticio. Créditos:"
     },
     "visit": {
       "label": "Visita",
@@ -1997,8 +2031,8 @@
   "Wander": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: WANDER es una agencia ficticia creada para este portafolio. Los destinos son inventados y no se vende ni se reserva nada.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · WANDER es una agencia ficticia; destinos inventados, nada se reserva.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2013,7 +2047,7 @@
     "hero": {
       "kicker": "Agencia imaginaria",
       "title": "Viaja hacia la <em>luz</em> que aún no conoces",
-      "lede": "Cuatro lugares inventados, dibujados como escenas de película. Cambia la hora, elige tus destinos y deja un itinerario esbozado.",
+      "lede": "Cuatro destinos inventados, retratados con fotografía de paisaje de referencia. Cambia la hora, elige tus destinos y deja un itinerario esbozado.",
       "ctaExplore": "Explorar destinos",
       "ctaPlan": "Planear un viaje",
       "scroll": "Desliza"
@@ -2152,15 +2186,20 @@
       }
     },
     "footer": {
-      "note": "WANDER es una agencia ficticia creada como ejercicio de diseño y desarrollo. Los destinos son inventados, las escenas son ilustraciones originales y no hay oferta, clientes ni resultados comerciales.",
+      "note": "WANDER es una agencia ficticia creada como ejercicio de diseño y desarrollo. Los destinos son inventados, las fotografías son de referencia (dominio público, con crédito) y no hay oferta, clientes ni resultados comerciales.",
       "back": "Volver al caso en el portafolio"
+    },
+    "credits": {
+      "title": "Créditos fotográficos",
+      "intro": "Fotografías de paisaje en dominio público (<license>CC0</license>) usadas como referencia visual. No muestran lugares reales de la agencia, que es ficticia.",
+      "source": "Fuente"
     }
   },
   "Elevate": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: ELEVATE es una plataforma ficticia creada para este portafolio. No hay cursos reales, cuentas ni estudiantes.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · ELEVATE es una plataforma ficticia; no hay cursos reales.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2365,8 +2404,8 @@
   "Ark": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: ARK es un producto ficticio creado para este portafolio. Los nodos, amenazas y cifras los genera una simulación local. No se monitorea, escanea ni bloquea nada.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · ARK es ficticio; todo lo que ves es una simulación local.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2519,8 +2558,8 @@
   "Monograph": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: MONOGRAPH es una publicación ficticia creada para este portafolio. Las fotografías son reales y de dominio público (CC0), acreditadas en la sección Créditos.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · MONOGRAPH es una publicación ficticia; fotografías CC0 acreditadas.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2636,8 +2675,8 @@
   "Aether": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: AETHER es un estudio ficticio creado para este portafolio. El playground es una simulación: detrás no hay ningún modelo de inteligencia artificial.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · AETHER es ficticio; el playground es una simulación, sin modelo de IA.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2775,8 +2814,8 @@
   "Nexlog": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: NEXLOG es una empresa ficticia creada para este portafolio. Los envíos, las horas y las tarifas son de muestra y no se envía nada.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · NEXLOG es una empresa ficticia; envíos y tarifas de muestra.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",
@@ -2969,8 +3008,8 @@
   "Pulse": {
     "skip": "Saltar al contenido",
     "demo": {
-      "label": "Sitio de demostración: PULSE es un festival ficticio creado para este portafolio. Artistas, precios y horarios son inventados y no se vende ni reserva nada.",
-      "back": "Ver el caso en el portafolio"
+      "label": "Proyecto conceptual · PULSE es un festival ficticio; nada se vende ni se reserva.",
+      "back": "Ver el caso"
     },
     "nav": {
       "label": "Principal",

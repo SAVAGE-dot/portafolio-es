@@ -1,3 +1,5 @@
+import type { ShowcasePhoto } from "../shared/photo-credits";
+
 /**
  * Structural data for the NŌRA showcase. Sentences live in the `Nora` message
  * namespace. The brand and every product here are fictional.
@@ -78,3 +80,33 @@ export function buildRoutine({
     ? [cleanse, "rocio", treat, seal]
     : [cleanse, treat, seal];
 }
+
+/** CC0 reference photographs of botanicals. They are not NORA products. */
+export const noraPhotoIds = ["blossom", "succulent", "cosmos"] as const;
+export type NoraPhotoId = (typeof noraPhotoIds)[number];
+
+const commons = "https://commons.wikimedia.org/wiki/File:";
+
+export const noraPhotos: Record<NoraPhotoId, ShowcasePhoto> = {
+  blossom: {
+    src: "/showcase/nora/blossom.jpg",
+    width: 1920,
+    height: 1200,
+    credit: "Christian Widell",
+    page: `${commons}White_flowers_in_close-up_(Unsplash).jpg`,
+  },
+  succulent: {
+    src: "/showcase/nora/succulent.jpg",
+    width: 1800,
+    height: 1200,
+    credit: "Erol Ahmed",
+    page: `${commons}Succulent_center_in_macro_(Unsplash).jpg`,
+  },
+  cosmos: {
+    src: "/showcase/nora/cosmos.jpg",
+    width: 1920,
+    height: 1280,
+    credit: "Surachet Khaoropwongchai",
+    page: `${commons}Wistful_white_flower_(Unsplash).jpg`,
+  },
+};
