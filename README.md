@@ -48,10 +48,10 @@ App Router con dos layouts raíz, `src/app/(portfolio)/[locale]` y `src/app/(sho
 
 ## Pruebas
 
-Playwright cubre idioma, tema antes de la hidratación y su persistencia, menú móvil, anclajes, hero, Engineering Core, escena de scroll, movimiento reducido, índice de capítulos, métricas, índice de proyectos y filtros, casos profesionales, productos independientes, fichas personales, la galería y los sitios de Experiencias digitales, contacto sin datos privados y el 404 localizado. La integración continua está en `.github/workflows/ci.yml`.
+Playwright cubre idioma, tema antes de la hidratación y su persistencia, menú móvil, anclajes, hero, Engineering Core, escena de scroll, movimiento reducido, índice de capítulos, métricas, índice de proyectos y filtros, casos profesionales, productos independientes, fichas personales, la galería y los doce sitios de Experiencias digitales (metadatos, aislamiento de estilos, interacciones, formularios sin envío, alternativas sin WebGL ni JavaScript, registro con ruta, caso y miniatura, `robots.txt`, `sitemap.xml` y 404), contacto sin datos privados y el 404 localizado. La integración continua está en `.github/workflows/ci.yml`.
 
 ## Publicación prevista
 
 La producción prevista es una VPS propia, con Docker Compose, el output `standalone` de Next.js, Nginx y Let's Encrypt. El subdominio aún no está confirmado. Vercel es una alternativa opcional. Esta fase no añade archivos de infraestructura ni un dominio.
 
-`NEXT_PUBLIC_SITE_URL` permanece vacío hasta una aprobación explícita. No se despliegan secretos ni datos de contacto privados.
+**Requisito obligatorio del despliegue:** `NEXT_PUBLIC_SITE_URL` debe definirse con el origen https aprobado y estar presente en el momento del `build` (Next.js lo incorpora al compilar). Sin él, `sitemap.xml` sale vacío, `robots.txt` no declara el sitemap y canonical y `hreflang` quedan relativos, así que no se debe publicar sin él. Permanece vacío en local y hasta una aprobación explícita del dominio. No se despliegan secretos ni datos de contacto privados.

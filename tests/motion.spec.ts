@@ -28,6 +28,27 @@ async function sceneReady(page: Page) {
   );
 }
 
+/**
+ * Waits until a smooth anchor scroll has come to rest. A second anchor
+ * activated while the first is still animating can be dropped by Chromium on a
+ * saturated machine, which is a browser race and not what the test asserts.
+ */
+async function scrollSettled(page: Page) {
+  let last = -1;
+  let steady = 0;
+  await expect
+    .poll(
+      async () => {
+        const y = await page.evaluate(() => Math.round(window.scrollY));
+        steady = y === last ? steady + 1 : 0;
+        last = y;
+        return steady;
+      },
+      { intervals: [120], timeout: 15_000 },
+    )
+    .toBeGreaterThanOrEqual(3);
+}
+
 async function triggerCount(page: Page) {
   return Number(await page.locator(root).getAttribute("data-motion-triggers"));
 }
@@ -227,6 +248,7 @@ test("the chapter index jumps to real anchors and tracks the current chapter", a
     .click();
   await expect(page).toHaveURL(/#experience$/);
   await expect(page.locator("#experience")).toBeInViewport();
+  await scrollSettled(page);
   await expect(
     index.getByRole("link", { name: new RegExp(es.Experience.chapter) }),
   ).toHaveAttribute("aria-current", "location");

@@ -534,6 +534,9 @@ test.describe("ORBIT interactions", () => {
     await page.goto("/es/showcase/orbit");
     const palette = page.locator("[data-palette]");
     await expect(palette).toBeHidden();
+    // The shortcut listener attaches after hydration and the trigger button
+    // only renders once hydrated, so wait for it before pressing the keys.
+    await expect(page.locator("[data-palette-open]")).toBeAttached();
 
     await page.keyboard.press("Control+k");
     await expect(palette).toBeVisible();
@@ -560,10 +563,25 @@ test.describe("ORBIT interactions", () => {
       .getByRole("button", { name: new RegExp(es.Orbit.palette.open) })
       .click();
     await expect(palette).toBeVisible();
+    // The native `close` event is queued after the dialog hides and resets the
+    // query, so let it run before typing again.
+    await palette.evaluate((element) => {
+      (window as unknown as { paletteClosed: Promise<void> }).paletteClosed =
+        new Promise<void>((resolve) => {
+          element.addEventListener("close", () => setTimeout(resolve, 0), {
+            once: true,
+          });
+        });
+    });
     await page.keyboard.press("Escape");
     await expect(palette).toBeHidden();
+    await page.evaluate(
+      () =>
+        (window as unknown as { paletteClosed: Promise<void> }).paletteClosed,
+    );
 
     await page.keyboard.press("Control+k");
+    await expect(palette).toBeVisible();
     await palette.getByRole("combobox").fill("zzzz");
     await expect(palette.getByText(es.Orbit.palette.empty)).toBeVisible();
   });

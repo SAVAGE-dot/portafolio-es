@@ -58,7 +58,9 @@ Las cuatro categorías del portafolio son soluciones empresariales, productos in
   - **5D.6A — Revisión y mejoras visuales.** Entregada localmente, sin publicar. Avisos conceptuales discretos, modelo 3D en VOLTAGE, fotografía en WANDER, AUREN, NŌRA y ORIGEN, y Big Shoulders resuelto.
   - **5D.6B — Funcionalidad, responsive y accesibilidad.** Entregada localmente, sin publicar. Lint de AETHER resuelto, barridos automatizados con axe, teclado, formularios y fallbacks, y correcciones de contraste y nombres accesibles.
   - **5D.6C — Rendimiento y SEO.** Entregada localmente, sin publicar. Una página estática por marca (CSS y fuentes aisladas), AETHER sin error ni chunk de three sin WebGL, Open Graph/Twitter, `robots.txt` y `sitemap.xml`. Requiere `NEXT_PUBLIC_SITE_URL` al desplegar.
-  - **5D.6D — Pruebas automatizadas y cierre.** Pendiente de autorización.
+  - **5D.6D — Pruebas automatizadas y cierre.** Entregada localmente, sin publicar. Pruebas de las doce experiencias, guardia del registro (ruta, caso y miniatura), 404, `robots.txt`, `sitemap.xml` y alternativas sin WebGL. Con esto queda cerrada la Fase 5D.
+
+**Requisito obligatorio del despliegue:** definir `NEXT_PUBLIC_SITE_URL` (origen https aprobado) antes de `next build`. Sin esa variable el sitemap sale vacío y canonical y `hreflang` quedan relativos.
 
 Durante las fases de implementación (5D.3 a 5D.5) no se toman capturas, no se abren navegadores para revisión visual, no se ejecutan E2E, auditorías ni Lighthouse; solo `typecheck` y `build`. Las revisiones completas quedan reservadas para 5D.6.
 

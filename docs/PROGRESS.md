@@ -1,6 +1,18 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.6C (`typecheck`, `lint`, `build`, Lighthouse 13.7 sobre el build de producción). La Fase 5 no está completa: 5C y 5D.6D siguen pendientes.
+Actualizado al cerrar la Fase 5D.6D, con la que queda cerrada la Fase 5D (`typecheck`, `lint`, `format:check`, `build` y E2E completos contra producción local). La Fase 5 no está completa: la 5C (transiciones de ruta) sigue pendiente.
+
+## Fase 5D.6D - Pruebas automatizadas y cierre
+
+- **Pruebas nuevas** (Playwright, sin dependencias nuevas): `tests/showcase-brands.spec.ts` (9 experiencias × 9 comprobaciones: metadatos ES/EN y Open Graph, aislamiento del shell y de otras marcas, hoja de estilos y fuentes propias, el portafolio no carga la marca, cambio de idioma, caso creativo ficticio, menú móvil, sin JavaScript, movimiento reducido y sin desbordes a 375/768/1280), `tests/showcase-interactions.spec.ts` (ORIGEN, WANDER, ELEVATE, ARK, MONOGRAPH, AETHER, NEXLOG y PULSE: filtros, carta y comanda, constructor, planificador, catálogo y ruta, terminal con historial, mapa, visor, cotización, horario con cruces y entradas; los formularios y estados de demostración no envían peticiones) y `tests/registry.spec.ts`.
+- **Guardia del registro:** cada experiencia registrada tiene archivo de ruta (y no hay rutas huérfanas), textos y espacio de nombres en ES/EN, respuesta 200 del sitio y del caso en ambos idiomas, miniatura y enlace al caso en la galería.
+- **Rutas, SEO y alternativas:** 404 para slugs, idiomas y rutas desconocidos; `robots.txt` y `sitemap.xml` válidos (vacío sin `NEXT_PUBLIC_SITE_URL`; completo, con `hreflang` de las 12 experiencias, si está definida); AETHER, VOLTAGE y ORBIT sin WebGL sin errores de consola.
+- **Resultados:** `typecheck`, `lint` (0 errores), `format:check` y `build` correctos; E2E completos: 251 de 251 en la segunda corrida (la primera tuvo 1 fallo intermitente, ver abajo). Las pruebas nuevas pasaron a la primera salvo 4 errores de las propias pruebas (selectores), sin ningún fallo de producto.
+- **Corregido (real, de prueba):** `motion.spec.ts` (índice de capítulos) activaba un segundo ancla con el primer desplazamiento suave aún en curso y, con la CPU saturada (8 workers), Chromium descartaba el segundo salto (5 de 16 corridas). Ahora espera a que el desplazamiento se asiente (`scrollSettled`); la aserción no cambió y pasa 24 de 24 con 8 workers. El producto no cambió.
+- **Corregido (real, de prueba), 2:** la prueba de la paleta de ORBIT pulsaba `Ctrl+K` antes de la hidratación (el atajo se registra en un efecto) y tecleaba justo después de `Escape`, cuando el evento nativo `close` (asíncrono) aún podía vaciar la búsqueda (5 a 6 fallos de cada 24-40 con 8 workers). Ahora espera al botón hidratado y al evento `close`; 40 de 40 con 8 workers. Sin cambios en el producto: un usuario no teclea en el mismo milisegundo.
+- **Limitaciones que se conservan:** las de 5D.6C (TBT del héroe WebGL y de AETHER, CLS de VOLTAGE y ARK con fuentes lentas, GLB de VOLTAGE sin Draco) y el aviso `THREE.Clock` de R3F. Activar un segundo ancla durante un desplazamiento suave en curso puede ser ignorado por Chromium con la CPU saturada.
+- **Requisito obligatorio del despliegue:** `NEXT_PUBLIC_SITE_URL` (origen https aprobado) antes de `next build`; registrado en README, `.env.example`, ROADMAP y ARCHITECTURE. No se publica sin ella.
+- **Pendiente real:** 5C (transiciones de ruta), formulario de contacto, dominio y despliegue, imagen de vista previa Open Graph (requiere material aprobado).
 
 ## Fase 5D.6C - Rendimiento y SEO
 
