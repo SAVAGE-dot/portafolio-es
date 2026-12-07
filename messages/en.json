@@ -549,7 +549,39 @@
     "eyebrow": "Contact",
     "headline": "Let's build something meaningful.",
     "body": "This page opens a conversation about professional opportunities, software development, and technical collaborations.",
-    "location": "Lima, Peru"
+    "location": "Lima, Peru",
+    "form": {
+      "title": "Write to me",
+      "intro": "Tell me what you need. Your message arrives by email, is only used to answer you, and this site does not keep it in any database.",
+      "name": "Name",
+      "email": "Email address",
+      "topic": "Reason",
+      "topics": {
+        "opportunity": "Professional opportunity",
+        "project": "Software project",
+        "collaboration": "Technical collaboration",
+        "other": "Other"
+      },
+      "message": "Message",
+      "messageHint": "Between 20 and 2000 characters. Up to 2 links.",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "errorsTitle": "Check these fields",
+      "errors": {
+        "required": "This field is required.",
+        "tooShort": "It is too short.",
+        "tooLong": "It is too long.",
+        "invalid": "The value is not valid.",
+        "tooManyLinks": "Include at most 2 links."
+      },
+      "status": {
+        "success": "Message sent. Thank you: I will reply to the address you gave.",
+        "unavailable": "Sending is not available right now. Please try again later.",
+        "rateLimited": "You have sent too many messages. Wait a while and try again.",
+        "tooFast": "Wait a moment and send again.",
+        "failed": "The message could not be sent. Please try again in a few minutes."
+      }
+    }
   },
   "NotFound": {
     "title": "Page not found",

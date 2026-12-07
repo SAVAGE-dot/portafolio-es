@@ -72,6 +72,8 @@ Una experiencia se publica solo cuando tiene sitio funcional, caso y miniatura. 
 
 Formulario con validación en servidor, límite de tasa, protección contra spam y credenciales solo de servidor. El canal público requiere aprobación previa.
 
+**Entregada en local (sin push):** Server Action con validación Zod, campo trampa, tiempo mínimo, límite de enlaces, límite de tasa en memoria y envío por Resend con credenciales solo de servidor (ver docs/PROGRESS.md). Pendiente al desplegar: variables de correo, dominio verificado en Resend, IP real tras Nginx y, si crece el tráfico, un almacén compartido para el límite de tasa.
+
 ## Fase 7 — Calidad
 
 SEO, accesibilidad, pruebas, rendimiento y ajuste responsive. Los objetivos de Lighthouse y Core Web Vitals se miden entonces; no se declaran antes.

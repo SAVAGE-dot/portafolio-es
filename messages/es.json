@@ -549,7 +549,39 @@
     "eyebrow": "Contacto",
     "headline": "Construyamos algo que genere impacto.",
     "body": "Este espacio abre la conversación sobre oportunidades profesionales, desarrollo de software y colaboraciones técnicas.",
-    "location": "Lima, Perú"
+    "location": "Lima, Perú",
+    "form": {
+      "title": "Escríbeme",
+      "intro": "Cuéntame qué necesitas. Tu mensaje llega por correo, solo se usa para responderte y este sitio no lo guarda en ninguna base de datos.",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "topic": "Motivo",
+      "topics": {
+        "opportunity": "Oportunidad profesional",
+        "project": "Proyecto de software",
+        "collaboration": "Colaboración técnica",
+        "other": "Otro"
+      },
+      "message": "Mensaje",
+      "messageHint": "Entre 20 y 2000 caracteres. Hasta 2 enlaces.",
+      "submit": "Enviar mensaje",
+      "sending": "Enviando…",
+      "errorsTitle": "Revisa estos campos",
+      "errors": {
+        "required": "Este campo es obligatorio.",
+        "tooShort": "Es demasiado corto.",
+        "tooLong": "Es demasiado largo.",
+        "invalid": "El valor no es válido.",
+        "tooManyLinks": "Incluye como máximo 2 enlaces."
+      },
+      "status": {
+        "success": "Mensaje enviado. Gracias: te responderé al correo que indicaste.",
+        "unavailable": "El envío no está disponible por ahora. Inténtalo más tarde.",
+        "rateLimited": "Has enviado demasiados mensajes. Espera un rato e inténtalo de nuevo.",
+        "tooFast": "Espera un momento y vuelve a enviar.",
+        "failed": "No se pudo enviar el mensaje. Inténtalo de nuevo en unos minutos."
+      }
+    }
   },
   "NotFound": {
     "title": "Página no encontrada",

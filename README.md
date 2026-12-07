@@ -50,6 +50,18 @@ App Router con dos layouts raíz, `src/app/(portfolio)/[locale]` y `src/app/(sho
 
 Playwright cubre idioma, tema antes de la hidratación y su persistencia, menú móvil, anclajes, hero, Engineering Core, escena de scroll, movimiento reducido, índice de capítulos, métricas, índice de proyectos y filtros, casos profesionales, productos independientes, fichas personales, la galería y los doce sitios de Experiencias digitales (metadatos, aislamiento de estilos, interacciones, formularios sin envío, alternativas sin WebGL ni JavaScript, registro con ruta, caso y miniatura, `robots.txt`, `sitemap.xml` y 404), contacto sin datos privados y el 404 localizado. La integración continua está en `.github/workflows/ci.yml`.
 
+## Formulario de contacto
+
+`/es/contact` y `/en/contact` envían el mensaje desde el servidor con una Server Action (`src/features/contact/actions.ts`): validación con Zod, campo trampa, tiempo mínimo de relleno, límite de enlaces, límite de tasa en memoria por visitante y diario, y envío por Resend. Funciona también sin JavaScript.
+
+Variables de entorno, solo de servidor y leídas en cada petición (nunca con prefijo `NEXT_PUBLIC_`; `.env.example` las documenta):
+
+- `RESEND_API_KEY`: clave de Resend.
+- `CONTACT_TO_EMAIL`: destino del mensaje (uno o hasta cinco, separados por comas).
+- `CONTACT_FROM_EMAIL`: remitente verificado en Resend.
+
+Sin las tres, el formulario responde «no disponible» y no envía nada. El límite de tasa vive en la memoria del proceso: sirve para un solo contenedor (el destino previsto); varias instancias necesitarían un almacén compartido. Tras Nginx, `x-forwarded-for` debe llevar la IP real del visitante. El canal público (correo visible) sigue sin aprobarse y no se muestra.
+
 ## Publicación prevista
 
 La producción prevista es una VPS propia, con Docker Compose, el output `standalone` de Next.js, Nginx y Let's Encrypt. El subdominio aún no está confirmado. Vercel es una alternativa opcional. Esta fase no añade archivos de infraestructura ni un dominio.

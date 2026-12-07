@@ -1,6 +1,15 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5C (transiciones de ruta, microinteracciones y ajustes de arte). La Fase 5D sigue cerrada. Quedan pendientes las Fases 6 a 8, el formulario de contacto, el dominio y el despliegue.
+Actualizado al entregar la Fase 6 (formulario de contacto). Las Fases 5C y 5D siguen cerradas. Quedan pendientes las Fases 7 y 8, la configuración de correo en el servidor, el dominio y el despliegue.
+
+## Fase 6 - Contacto
+
+- **Alcance:** formulario en `/es/contact` y `/en/contact` con envío real desde el servidor. Dependencias nuevas: `zod` 4.6.7 y `resend` 6.42.0. No se tocaron los showcases.
+- **Servidor (`src/features/contact/actions.ts`, `src/lib/contact/*`):** Server Action con `useActionState`; funciona sin JavaScript. Orden: campo trampa (`website`, éxito silencioso), límite de intentos (20 por 10 min y visitante), validación Zod con códigos de error (nombre 2-80 sin caracteres de control, correo, tema, mensaje 20-2000 con máximo 2 enlaces), tiempo mínimo de relleno (1,5 s, `tooFast`), configuración, límites de envío (3 por hora y visitante, 60 por día global) y envío por Resend en texto plano con `reply_to` del visitante y asunto de una sola línea. Next ya rechaza envíos de otro origen.
+- **Configuración:** `RESEND_API_KEY`, `CONTACT_TO_EMAIL` (hasta 5, separados por comas) y `CONTACT_FROM_EMAIL`, solo de servidor y leídas en cada petición; documentadas en `.env.example` y el README sin valores. Sin ellas el formulario responde «no disponible» y no envía.
+- **Interfaz:** campos con etiqueta, pistas y errores enlazados con `aria-describedby`/`aria-invalid`, resumen de errores con `role="alert"` y foco, estado con `role="status"`, valores conservados tras un error, mensajes ES/EN con el mismo contenido. No se muestra ningún correo ni teléfono.
+- **Comprobaciones:** `typecheck` sin errores, `lint` con 0 errores (4 avisos previos ajenos), `build` correcto y `tests/contact.spec.ts` 13/13 (reglas de validación, límite de tasa, correo, paridad ES/EN, errores enlazados, `unavailable`, campo trampa, `tooFast`, sin JavaScript, 375 px sin scroll horizontal). Verificación puntual con un servidor Resend simulado (`qa/`, no versionado): 3 envíos correctos con destinatario, remitente, `reply_to`, asunto y texto esperados; el 4.º devuelve `rateLimited`; ni el HTML ni el JS contienen la clave ni el destinatario. Sin capturas, auditorías, Lighthouse ni E2E completo, por instrucción.
+- **Límites:** el limitador está en memoria (una sola instancia, se reinicia con el proceso) y tras Nginx `x-forwarded-for` debe llevar la IP real; no hay CAPTCHA; no se probó contra Resend real (falta clave y dominio verificado); el canal público de contacto sigue sin aprobarse.
 
 ## Fase 5C - Microinteracciones y dirección artística
 
