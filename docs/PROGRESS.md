@@ -1,6 +1,17 @@
 # Progreso
 
-Actualizado al cerrar la Fase 5D.6D, con la que queda cerrada la Fase 5D (`typecheck`, `lint`, `format:check`, `build` y E2E completos contra producción local). La Fase 5 no está completa: la 5C (transiciones de ruta) sigue pendiente.
+Actualizado al entregar las transiciones de ruta de la Fase 5C (`typecheck`, `lint`, `build` y las pruebas específicas de transiciones). La Fase 5D sigue cerrada. De la 5C quedan pendientes las microinteracciones y los ajustes de arte, que no forman parte de esta entrega.
+
+## Fase 5C - Transiciones de ruta
+
+- **Mecanismo (sin dependencias nuevas):** `ViewTransition` de React 19.3 sobre la API de View Transitions. La animación vive en la raíz del documento (`src/styles/view-transitions.css`), de modo que el navegador solo captura el viewport. Nombrar páginas completas habría capturado la altura entera de la portada con la escena de scroll. Cada página del portafolio monta un marcador oculto de 1 px (`PageTransition`) para que un cambio de ruta inicie la transición; los cambios de hash o de parámetros no la inician.
+- **Dirección:** `src/i18n/transition-link.tsx` envuelve el `Link` de `next-intl` y calcula el tipo por profundidad de ruta: hacia dentro `nav-forward`, hacia arriba `nav-back`, misma profundidad y atrás/adelante del navegador usan el fundido por defecto. Se refleja en `data-transition`. Los imports de `@/i18n/navigation` no cambian.
+- **Aspecto:** el contenido saliente se desvanece (140 ms) y el entrante sube 12 px (260 ms); hacia dentro/atrás se añade una deriva horizontal de 28 px. La cabecera está nombrada (`site-header`) y no se mueve. El fondo del tema queda detrás del fundido, sin destello blanco.
+- **Idioma:** otro idioma es otro layout raíz, así que es una carga de documento y no una navegación blanda. El selector pasó a un `<a>` simple (evita pedir la página a Next para luego recargar) y `@view-transition { navigation: auto }` anima el cambio con un fundido simple, sin movimiento. Ambos documentos deben aceptarlo, de modo que portafolio↔showcase nunca se anima.
+- **Aislamiento:** los showcases siguen siendo documentos separados sin esta hoja de estilos, sin marcador y sin elementos nombrados (verificado por prueba, incluido el CSS enlazado).
+- **Movimiento reducido y alternativas:** con `prefers-reduced-motion` las animaciones de transición quedan en `none` y el cambio es inmediato. Sin la API (o sin JavaScript) la navegación funciona igual.
+- **Pruebas:** `tests/transitions.spec.ts` (12 pruebas): dirección hacia dentro/atrás/misma profundidad en ES y EN, historial atrás/adelante, cabecera, idioma, ancla interna sin transición, un marcador por página, movimiento reducido, sin API, menú móvil a 375 px bajo la cabecera nombrada, aislamiento de showcases y hoja de estilos del portafolio. Resultados: 48 de 48 (4 repeticiones, 4 workers). `navigation`+`smoke` 19 de 19 y las 2 pruebas de motion que cruzan ruta e idioma, correctas. `typecheck`, `lint` (0 errores) y `build` correctos. No se ejecutaron las 251 pruebas completas, Lighthouse ni capturas por instrucción.
+- **Limitación conocida:** Next encola una navegación detrás de un prefetch aún en curso; en una máquina muy cargada puede confirmarla fuera de la transición que llevaba el tipo (1 de cada ~4 repeticiones con 4 workers en una prueba) y esa vez se usa el fundido por defecto. La dirección declarada (`data-transition`) es siempre correcta. Las transiciones requieren Chromium 125 o equivalente reciente; sin ellas, la navegación es la normal.
 
 ## Fase 5D.6D - Pruebas automatizadas y cierre
 

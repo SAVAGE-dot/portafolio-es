@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { ExperiencesPage } from "@/features/experiences/experiences-page";
@@ -23,5 +24,10 @@ export async function generateMetadata(
 }
 
 export default function Experiences() {
-  return <ExperiencesPage />;
+  return (
+    <>
+      <PageTransition />
+      <ExperiencesPage />
+    </>
+  );
 }

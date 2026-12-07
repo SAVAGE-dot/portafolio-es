@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
-import { Link, usePathname } from "@/i18n/navigation";
+import { getPathname, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
 type LocaleSwitcherProps = {
@@ -15,7 +15,7 @@ export function LocaleSwitcher({ className = "" }: LocaleSwitcherProps) {
   const pathname = usePathname();
   const search = useSearchParams();
   const query = search.toString();
-  const href = query ? `${pathname}?${query}` : pathname;
+  const suffix = query ? `?${query}` : "";
 
   return (
     <nav
@@ -27,10 +27,12 @@ export function LocaleSwitcher({ className = "" }: LocaleSwitcherProps) {
         const short = entry === "es" ? t("esShort") : t("enShort");
 
         return (
-          <Link
+          // A plain anchor on purpose: another locale is another root layout, so
+          // Next would fetch the page and then fall back to a document load. The
+          // browser navigates directly and the `@view-transition` rule animates it.
+          <a
             key={entry}
-            href={href}
-            locale={entry}
+            href={`${getPathname({ href: pathname, locale: entry })}${suffix}`}
             hrefLang={entry}
             lang={entry}
             aria-current={active ? "true" : undefined}
@@ -42,7 +44,7 @@ export function LocaleSwitcher({ className = "" }: LocaleSwitcherProps) {
             }`}
           >
             {short}
-          </Link>
+          </a>
         );
       })}
     </nav>

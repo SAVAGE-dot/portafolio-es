@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -39,5 +40,10 @@ export default async function Experience(
     notFound();
   }
 
-  return <ExperienceCase slug={slug} />;
+  return (
+    <>
+      <PageTransition />
+      <ExperienceCase slug={slug} />
+    </>
+  );
 }

@@ -1,0 +1,143 @@
+/*
+ * Route transitions of the portfolio (Phase 5C).
+ *
+ * The animation runs on the document root, so the browser snapshots only the
+ * viewport. `PageTransition` mounts a marker per page; React turns a route
+ * change into a browser view transition and tags it with the types set by
+ * `src/i18n/transition-link.tsx`:
+ *
+ *   (none)         browser back/forward, same-depth links: fade through
+ *   nav-forward    going deeper: content leaves left, arrives from the right
+ *   nav-back       going up: the mirror
+ *   locale-change  full document navigations between portfolio pages, such
+ *                  as the language switch (a different `[locale]` root layout
+ *                  is a real page load): plain crossfade, no movement
+ *
+ * The header is named so it never moves. Showcases are separate roots without
+ * this stylesheet, so they keep their own identity and their own documents.
+ * Browsers without the View Transitions API navigate normally.
+ */
+
+:root {
+  --route-exit: 140ms;
+  --route-enter: 260ms;
+  --route-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --route-ease-in: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/*
+ * Document navigations (language switch, links with JavaScript off) cannot use
+ * React. Both documents must opt in, so a portfolio page leaving for a showcase
+ * or the other way round is never animated and the showcases stay untouched.
+ */
+@view-transition {
+  navigation: auto;
+  types: locale-change;
+}
+
+/* The page behind the fade is the theme background, never a white flash. */
+::view-transition-group(root) {
+  background-color: var(--background);
+}
+
+/* Let clicks reach the live page while a transition runs. */
+::view-transition {
+  pointer-events: none;
+}
+
+/* The header is the fixed reference point of every transition. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+/* The marker is a hidden 1px element: it must never paint a pair of its own. */
+::view-transition-group(.page-marker),
+::view-transition-image-pair(.page-marker),
+::view-transition-old(.page-marker),
+::view-transition-new(.page-marker) {
+  animation: none;
+}
+
+/* Default: the old page leaves, the new one rises in. */
+::view-transition-old(root) {
+  animation: var(--route-exit) var(--route-ease-in) both route-out;
+}
+::view-transition-new(root) {
+  animation:
+    var(--route-enter) var(--route-ease-out) var(--route-exit) both route-in,
+    var(--route-enter) var(--route-ease-out) var(--route-exit) both route-rise;
+}
+
+/* Deeper and back: a short horizontal drift that encodes direction. */
+:root:active-view-transition-type(nav-forward) {
+  --route-shift: 28px;
+}
+:root:active-view-transition-type(nav-back) {
+  --route-shift: -28px;
+}
+:root:active-view-transition-type(nav-forward, nav-back)::view-transition-old(
+    root
+  ) {
+  animation:
+    var(--route-exit) var(--route-ease-in) both route-out,
+    var(--route-exit) var(--route-ease-in) both route-drift-out;
+}
+:root:active-view-transition-type(nav-forward, nav-back)::view-transition-new(
+    root
+  ) {
+  animation:
+    var(--route-enter) var(--route-ease-out) var(--route-exit) both route-in,
+    var(--route-enter) var(--route-ease-out) var(--route-exit) both
+      route-drift-in;
+}
+
+/* Language switch: the same page in another language, so only a crossfade. */
+:root:active-view-transition-type(locale-change)::view-transition-old(root) {
+  animation: none;
+}
+:root:active-view-transition-type(locale-change)::view-transition-new(root) {
+  animation: 220ms ease-out both route-in;
+}
+
+@keyframes route-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes route-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes route-rise {
+  from {
+    transform: translateY(12px);
+  }
+}
+@keyframes route-drift-in {
+  from {
+    transform: translateX(var(--route-shift, 0));
+  }
+}
+@keyframes route-drift-out {
+  to {
+    transform: translateX(calc(var(--route-shift, 0) * -1));
+  }
+}
+
+/* Reduced motion: the page swaps at once, with no fade and no movement. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-image-pair(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

@@ -15,7 +15,10 @@ export async function SiteHeader() {
   const t = await getTranslations("Nav");
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background">
+    <header
+      className="sticky top-0 z-40 border-b border-border bg-background"
+      style={{ viewTransitionName: "site-header" }}
+    >
       <Container className="relative flex h-[var(--header-height)] items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr]">
         <Link href="/" className="flex min-w-0 items-center gap-3">
           <BrandMark className="size-8 shrink-0" title={t("home")} />

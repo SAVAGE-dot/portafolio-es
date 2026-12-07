@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { ContactPage } from "@/features/contact/contact-page";
@@ -23,5 +24,10 @@ export async function generateMetadata(
 }
 
 export default function Contact() {
-  return <ContactPage />;
+  return (
+    <>
+      <PageTransition />
+      <ContactPage />
+    </>
+  );
 }

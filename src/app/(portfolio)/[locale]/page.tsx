@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { HomePage } from "@/features/home/home-page";
@@ -23,5 +24,10 @@ export async function generateMetadata(
 }
 
 export default function Home() {
-  return <HomePage />;
+  return (
+    <>
+      <PageTransition />
+      <HomePage />
+    </>
+  );
 }
