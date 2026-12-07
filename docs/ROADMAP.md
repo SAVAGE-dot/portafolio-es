@@ -83,3 +83,6 @@ SEO, accesibilidad, pruebas, rendimiento y ajuste responsive. Los objetivos de L
 ## Fase 8 — Publicación
 
 VPS como destino principal: Docker Compose, Next.js `standalone`, Nginx, Let's Encrypt y un subdominio todavía por confirmar. GitHub Actions para el despliegue. Vercel solo como alternativa opcional. Requiere aprobación explícita y no se configura en fases anteriores.
+
+**Preparación local entregada (sin VPS, push ni despliegue):** Dockerfile multietapa con standalone, compose.yaml (solo 127.0.0.1:3020, límites y rotación de logs), plantilla Nginx independiente, CSP en Report-Only validada en local y docs/DEPLOY.md. Pendiente con aprobación: crear el DNS, clonar y desplegar en /opt/portafolio-es, instalar la plantilla y el certificado, probar docker build y
+ginx -t reales, confirmar la CSP en producción y pasarla a nforce, correo con Resend, y GitHub Actions de despliegue (aún no configurado).

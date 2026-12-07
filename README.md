@@ -69,16 +69,17 @@ location / {
     proxy_pass http://127.0.0.1:3020;
     proxy_set_header Host $host;
     proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-For $remote_addr;
     proxy_set_header X-Forwarded-Host $host;
     proxy_set_header X-Forwarded-Proto $scheme;
 }
 ```
 
-La app añade `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy` y `Permissions-Policy`, y oculta `X-Powered-By`. No hay CSP todavía: los scripts en línea de Next la harían depender de nonces y se decide en la Fase 8.
+La app añade `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy` y `Permissions-Policy`, y oculta `X-Powered-By`. La CSP se describe en docs/DEPLOY.md y en
+ext.config.ts (sale en Report-Only; se impone con CSP_MODE=enforce).
 
-## Publicación prevista
+## Publicación
 
-La producción prevista es una VPS propia, con Docker Compose, el output `standalone` de Next.js, Nginx y Let's Encrypt. El subdominio aún no está confirmado. Vercel es una alternativa opcional. Esta fase no añade archivos de infraestructura ni un dominio.
+Producción prevista: un VPS con Docker Compose, el output `standalone` de Next.js, Nginx y Let's Encrypt, en `https://ernestosilva.premiseperu.com` (propuesto, a falta de aprobar). Archivos: `Dockerfile`, `compose.yaml`, `.dockerignore` y `deploy/nginx/`. Instrucciones de despliegue, actualización y rollback en [`docs/DEPLOY.md`](docs/DEPLOY.md). Vercel es una alternativa opcional.
 
-**Requisito obligatorio del despliegue:** `NEXT_PUBLIC_SITE_URL` debe definirse con el origen https aprobado y estar presente en el momento del `build` (Next.js lo incorpora al compilar). Sin él, `sitemap.xml` sale vacío, `robots.txt` no declara el sitemap y canonical y `hreflang` quedan relativos, así que no se debe publicar sin él. Permanece vacío en local y hasta una aprobación explícita del dominio. No se despliegan secretos ni datos de contacto privados.
+**Requisito obligatorio:** `NEXT_PUBLIC_SITE_URL` (origen https sin barra final) debe estar definido al compilar, porque Next.js lo incorpora al `build`. El `Dockerfile` y `compose.yaml` se detienen si falta. Sin él, `sitemap.xml` sale vacío, `robots.txt` no declara el sitemap y canonical y `hreflang` quedan relativos. Los secretos de Resend solo existen en ejecución, en el `.env` del servidor, y nunca entran en la imagen.

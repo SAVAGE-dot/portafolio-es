@@ -1,0 +1,41 @@
+# Production stack for the portfolio. Run from /opt/portafolio-es:
+#   docker compose up -d --build
+# Compose reads the untracked `.env` next to this file (see .env.example).
+name: portafolio-es
+
+services:
+  web:
+    image: portafolio-es:latest
+    build:
+      context: .
+      args:
+        # Mandatory: baked into the build (canonical URLs, sitemap, metadata).
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?Set NEXT_PUBLIC_SITE_URL in .env (https origin, no trailing slash)}
+        CSP_MODE: ${CSP_MODE:-report-only}
+    container_name: portafolio-es
+    init: true
+    restart: unless-stopped
+    # Only loopback on the host; Nginx is the single public entry point.
+    ports:
+      - "127.0.0.1:3020:3000"
+    # Private values exist only at runtime and are never part of the image.
+    environment:
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      CONTACT_TO_EMAIL: ${CONTACT_TO_EMAIL:-}
+      CONTACT_FROM_EMAIL: ${CONTACT_FROM_EMAIL:-}
+    # Shared 2 vCPU / 8 GB host without swap: cap this stack so it cannot
+    # starve the services that already live there.
+    mem_limit: 768m
+    memswap_limit: 768m
+    cpus: 1.0
+    pids_limit: 256
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    # Log rotation: at most 3 x 10 MB.
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

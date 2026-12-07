@@ -1,6 +1,17 @@
 # Progreso
 
-Actualizado al entregar la Fase 7 (calidad final). Las Fases 5C, 5D y 6 siguen cerradas. Queda pendiente la Fase 8: configuración de correo en el servidor, dominio y despliegue.
+Actualizado con la preparación local de la Fase 8 (producción). Las Fases 5C, 5D, 6 y 7 siguen cerradas. Queda pendiente conectar con el VPS, el push y el despliegue, que requieren aprobación.
+
+## Fase 8 - Preparación local para producción
+
+- **Alcance:** solo preparación local; sin conexión al VPS, push ni despliegue. Sin dependencias nuevas.
+- **Entregables:** `Dockerfile` multietapa (deps, build, runtime con `output: "standalone"`, usuario `node`, `HEALTHCHECK` sobre `/robots.txt`), `compose.yaml` (reinicio `unless-stopped`, puerto interno 3000 publicado solo en `127.0.0.1:3020`, 768 MB, 1 CPU, 256 procesos, `cap_drop: ALL`, `no-new-privileges`, logs `json-file` 3 × 10 MB), `.dockerignore`, `deploy/nginx/ernestosilva.premiseperu.com.conf` y `docs/DEPLOY.md` (despliegue, actualización y rollback).
+- **`NEXT_PUBLIC_SITE_URL` obligatorio:** `compose.yaml` falla sin él y el `Dockerfile` valida que sea un origen https sin ruta ni barra final (probado con 5 valores: solo el correcto pasa). Las variables de Resend son solo de ejecución y no están en la imagen.
+- **Nginx:** bloque independiente con nombres `portafolio_*`, redirección a HTTPS, reto ACME, HSTS corto, `limit_req` general y más estricto para POST, `client_max_body_size 256k` y cabeceras de proxy sobrescritas desde lo que ve Nginx (`X-Real-IP`, `X-Forwarded-For`, `Host`, `X-Forwarded-Host`, `X-Forwarded-Proto`), compatibles con las Server Actions y con el límite de tasa. `listen 443 ssl http2` por compatibilidad con Nginx 1.24 de Ubuntu 24.04.
+- **CSP:** `default-src 'self'` con `unsafe-inline` en scripts y estilos (un nonce obligaría a renderizar cada página por petición), `wasm-unsafe-eval`, `blob:`/`data:` donde WebGL y el cargador glTF lo necesitan, `object-src 'none'`, `frame-ancestors 'none'`, `base-uri` y `form-action` en `'self'`. Sale en `Report-Only` por defecto y se impone con `CSP_MODE=enforce` al compilar.
+- **Validación de la CSP (servidor `standalone` local, Chromium):** en Report-Only sobre las 78 rutas del sitemap hubo 4 avisos reales, solo en VOLTAGE (`wasm-eval` de Meshopt y `connect-src blob:`); tras corregirlos, 0 avisos en las rutas afectadas y en las pruebas posteriores. En modo `enforce` (10 rutas: inicio, contacto ES/EN, VOLTAGE, AETHER, ARK, PULSE, experiencias, proyectos) 0 violaciones y 0 errores de consola; el formulario envía con éxito con el servidor `standalone`, el destinatario y la clave no aparecen en el HTML y robots/canonical salen con el dominio.
+- **Comprobaciones:** `pnpm check` correcto (0 errores de lint, 4 avisos previos), `next start` sigue funcionando con `standalone` (usado por Playwright), `docker compose config` válido con las variables de prueba y con error claro sin `NEXT_PUBLIC_SITE_URL`. Sin capturas, auditorías, Lighthouse ni E2E completos, por instrucción.
+- **No verificado:** no hay demonio de Docker en esta máquina, así que `docker build` y el contenedor real no se han ejecutado (se validó el build `standalone` con `node server.js` y la configuración de Compose); tampoco hay Nginx local, por lo que `nginx -t` y la emisión del certificado quedan para el VPS. La CSP real de producción debe confirmarse en el navegador con la consola limpia antes de imponerla. Correo real con Resend sin probar.
 
 ## Fase 7 - Calidad
 
